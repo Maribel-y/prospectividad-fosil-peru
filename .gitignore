@@ -26,3 +26,6 @@ renv/staging/
 # Respaldos locales de resultados anteriores
 respaldo_*/
 respaldo_v4_2026-09-24/
+
+# Borradores de Word (no forman parte del código)
+*.docx

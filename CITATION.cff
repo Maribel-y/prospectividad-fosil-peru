@@ -1,13 +1,32 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "prospectividad-fosil-peru: Code for national-scale paleontological prospectivity modelling in Peru"
+title: "prospectividad-fosil-peru: Code for national-scale palaeontological prospectivity modelling in Peru"
 authors:
   - family-names: "Yana-Yucra"
     given-names: "Dina Maribel"
     orcid: "https://orcid.org/0009-0003-6218-2735"
+    affiliation: "Universidad Nacional del Altiplano"
+  - family-names: "Torres-Cruz"
+    given-names: "Fred"
+    orcid: "https://orcid.org/0000-0003-0834-6834"
+    affiliation: "Universidad Nacional del Altiplano"
+  - family-names: "Vilca-Solorzano"
+    given-names: "Richar Andre"
+    orcid: "https://orcid.org/0009-0003-2385-5263"
+    affiliation: "Universidad Nacional del Altiplano"
+  - family-names: "Mamani-Flores"
+    given-names: "Adderly"
+    orcid: "https://orcid.org/0000-0002-5141-1366"
     affiliation: "Universidad Nacional del Altiplano"
 version: "v1.1.1"
 doi: "10.5281/zenodo.22947851"
 date-released: "2026-09-24"
 license: MIT
 repository-code: "https://github.com/Maribel-y/prospectividad-fosil-peru"
+keywords:
+  - palaeontological prospectivity
+  - presence-only data
+  - sampling bias
+  - spatial cross-validation
+  - machine learning
+  - Peru
