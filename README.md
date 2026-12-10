@@ -2,7 +2,7 @@
 
 Code and derived products for national-scale paleontological prospectivity modelling in Peru (2 km grid), with an explicit treatment of sampling bias: when fixing an access covariate to a constant removes the bias from a map, and why standard spatial-block validation prefers the biased map.
 
-Version **1.2.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
+Version **1.2.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Vladimiro Ibañez-Quispe, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
 
 Companion manuscript: submitted to *Computers & Geosciences*. The pre-specified simulation protocol is `PROTOCOLO_v5.md`.
 
@@ -159,4 +159,4 @@ Code: [MIT](LICENSE). Derived tables and figures follow the terms of their sourc
 
 Cite as (see `CITATION.cff`):
 
-Yana-Yucra, D. M., Torres-Cruz, F., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850
+Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850
