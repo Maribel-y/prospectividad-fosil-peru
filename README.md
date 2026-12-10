@@ -162,4 +162,4 @@ Code: [MIT](LICENSE). Derived tables and figures follow the terms of their sourc
 
 Cite as (see `CITATION.cff`):
 
-Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850
+Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25073648
