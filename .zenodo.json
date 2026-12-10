@@ -1,0 +1,43 @@
+{
+  "title": "prospectividad-fosil-peru: Code for national-scale paleontological prospectivity modelling in Peru",
+  "upload_type": "software",
+  "version": "1.2.0",
+  "license": "MIT",
+  "access_right": "open",
+  "description": "Code and derived results for national-scale paleontological prospectivity modelling in Peru: fossil-locality inventory (PBDB and GBIF), geological, relief, exposure and accessibility covariates, models with spatial block cross-validation, neutralisation of the access covariates with and without interaction constraints, distance-matched AUC, and a simulation with known truth (27 scenarios, 50 replicates). Full reproduction with <code>sh reproducir.sh</code>.",
+  "creators": [
+    {
+      "name": "Yana-Yucra, Dina Maribel",
+      "affiliation": "Universidad Nacional del Altiplano, Puno, Peru",
+      "orcid": "0009-0003-6218-2735"
+    },
+    {
+      "name": "Torres-Cruz, Fred",
+      "affiliation": "Universidad Nacional del Altiplano, Puno, Peru",
+      "orcid": "0000-0003-0834-6834"
+    },
+    {
+      "name": "Ibañez-Quispe, Vladimiro",
+      "affiliation": "Universidad Nacional del Altiplano, Puno, Peru",
+      "orcid": "0000-0002-0277-4945"
+    },
+    {
+      "name": "Vilca-Solorzano, Richar Andre",
+      "affiliation": "Universidad Nacional del Altiplano, Puno, Peru",
+      "orcid": "0009-0003-2385-5263"
+    },
+    {
+      "name": "Mamani-Flores, Adderly",
+      "affiliation": "Universidad Nacional del Altiplano, Puno, Peru",
+      "orcid": "0000-0002-5141-1366"
+    }
+  ],
+  "keywords": [
+    "paleontological prospectivity",
+    "presence-only data",
+    "sampling bias",
+    "interaction constraints",
+    "spatial cross-validation",
+    "Peru"
+  ]
+}
