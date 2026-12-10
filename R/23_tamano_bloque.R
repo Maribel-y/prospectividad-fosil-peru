@@ -7,7 +7,7 @@
 #   (2) random folds overestimate relative to spatial blocking
 #   (3) neutralising access lowers the validated AUC and moves the map
 # ============================================================
-source(file.path(path.expand("~/Desktop/dinos"), "R/comun_modelado.R"))
+source(file.path(if (dir.exists("R")) "R" else ".", "comun_modelado.R"))
 K <- 5; REP <- 5
 LADOS <- c(50, 100, 150, 200) * 1000
 

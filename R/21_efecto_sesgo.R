@@ -7,7 +7,7 @@
 # Optional arguments: processed-data dir and tables dir (defaults: project).
 # ============================================================
 suppressPackageStartupMessages(library(data.table))
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 a <- commandArgs(TRUE)
 PROC <- if (length(a) >= 1) a[1] else file.path(RUTA, "datos/procesados")
 TAB  <- if (length(a) >= 2) a[2] else file.path(RUTA, "salidas/tablas")

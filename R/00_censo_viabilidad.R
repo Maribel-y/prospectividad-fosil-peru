@@ -1,14 +1,15 @@
 # ============================================================
-# Fase 0 — Censo de viabilidad e inventario
-# Proyecto: Prospectividad paleontológica del Perú
-# Salida: N efectivo de localidades independientes
+# Phase 0 — Feasibility census and inventory
+# Project: Paleontological prospectivity of Peru
+# Output: effective N of independent localities
 # ============================================================
 
 suppressPackageStartupMessages({
   library(data.table); library(terra); library(rgbif)
 })
 
-RUTA  <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
+source(file.path(RUTA, "R", "funciones_era.R"))                          # era and Quaternary
 CORTE <- Sys.Date()
 PROJ  <- "+proj=laea +lat_0=-10 +lon_0=-75 +datum=WGS84 +units=m"
 
@@ -24,7 +25,8 @@ pbdb_std <- data.table(
   clase     = as.character(pbdb[["class"]]),
   max_ma    = as.numeric(pbdb$max_ma),
   formacion = as.character(pbdb$formation)
-)[!is.na(lon) & !is.na(lat)]
+)
+pbdb_std <- cbind(pbdb_std, asignar_era_pbdb(pbdb_std$max_ma))[!is.na(lon) & !is.na(lat)]
 message("PBDB con coordenadas: ", nrow(pbdb_std))
 
 # ---- 2. GBIF ------------------------------------------------
@@ -40,7 +42,7 @@ if (!file.exists(f_gbif)) {
   })
   gbif <- rbindlist(pags, fill = TRUE)
   fwrite(gbif, f_gbif)
-} else gbif <- fread(f_gbif)
+} else gbif <- fread(f_gbif, integer64 = "character")   # the GBIF key does not fit in 32 bits
 message("GBIF descargado: ", nrow(gbif))
 
 col <- function(dt, nm) if (nm %in% names(dt)) as.character(dt[[nm]]) else NA_character_
@@ -53,25 +55,34 @@ gbif_std <- data.table(
   clase     = col(gbif, "class"),
   max_ma    = NA_real_,
   formacion = col(gbif, "formation")
-)[!is.na(lon) & !is.na(lat)]
+)
+# GBIF does carry age in Darwin Core stratigraphic fields (previously ignored)
+era_gbif <- asignar_era_gbif(gbif)
+gbif_std <- cbind(gbif_std, era_gbif[, .(era, es_cuaternario, motivo_era)])
 
-# ---- 3. Unificación ----------------------------------------
+# Record-by-record audit (all GBIF records, before filtering)
+aud <- cbind(data.table(id = gbif_std$id, lon = gbif_std$lon, lat = gbif_std$lat,
+                        formacion = gbif_std$formacion), era_gbif)
+fwrite(aud, file.path(RUTA, "salidas/tablas", "auditoria_eras_gbif.csv"))
+aud_res <- aud[, .(registros = .N), by = .(motivo_era, era, es_cuaternario)][order(-registros)]
+fwrite(aud_res, file.path(RUTA, "salidas/tablas", "auditoria_eras_gbif_resumen.csv"))
+cat("\n===== ERA EN GBIF (auditoría) =====\n"); print(aud_res)
+gbif_std <- gbif_std[!is.na(lon) & !is.na(lat)]
+
+# ---- 3. Merging ---------------------------------------------
 occ <- rbindlist(list(pbdb_std, gbif_std), fill = TRUE)
-occ[, era := fifelse(is.na(max_ma), NA_character_,
-              fifelse(max_ma < 66,  "Cenozoico",
-              fifelse(max_ma < 252, "Mesozoico", "Paleozoico")))]
 message("Ocurrencias unificadas: ", nrow(occ))
 
-# ---- 4. Filtro al territorio nacional ------------------------
+# ---- 4. Filter to the national territory ---------------------
 peru <- geodata::gadm("PER", level = 0, path = file.path(RUTA, "datos/crudos"))
 pts  <- vect(occ, geom = c("lon", "lat"), crs = "EPSG:4326")
 dentro <- is.related(pts, peru, "intersects")
 occ <- occ[dentro]
 message("Dentro del Perú: ", nrow(occ), "  (descartadas: ", sum(!dentro), ")")
 
-# ---- 5. Deduplicación espacial -------------------------------
-# El N efectivo son localidades independientes, no ocurrencias:
-# muchos fósiles comparten un mismo sitio de colecta.
+# ---- 5. Spatial deduplication --------------------------------
+# The effective N counts independent localities, not occurrences:
+# many fossils share the same collecting site.
 dedup <- function(dt, dist_m) {
   u <- unique(dt[, .(lon, lat)])
   if (nrow(u) < 2) return(nrow(u))
@@ -90,11 +101,14 @@ censo <- data.table(
 )
 cat("\n===== CENSO DE VIABILIDAD  (corte:", format(CORTE), ") =====\n"); print(censo)
 
-# ---- 6. N efectivo por estrato -------------------------------
-por_era <- occ[!is.na(era), .(ocurrencias = .N), by = era]
-por_era[, N_2km := sapply(era, function(e) dedup(occ[era == e], 2000))]
+# ---- 6. Effective N per stratum ------------------------------
+occ[, estrato := fifelse(is.na(era), "Sin era", fifelse(es_cuaternario, "Cuaternario", era))]
+por_era <- occ[, .(ocurrencias = .N), by = .(estrato, fuente)]
+por_era <- dcast(por_era, estrato ~ fuente, value.var = "ocurrencias", fill = 0)
+por_era[, ocurrencias := PBDB + GBIF]
+por_era[, N_2km := sapply(estrato, function(e) dedup(occ[estrato == e], 2000))]
 setorder(por_era, -ocurrencias)
-cat("\n===== POR ERA (solo PBDB tiene edad) =====\n"); print(por_era)
+cat("\n===== POR ERA (Cuaternario aparte; PBDB y GBIF) =====\n"); print(por_era)
 
 por_fuente <- occ[, .(ocurrencias = .N, N_2km = dedup(.SD, 2000)), by = fuente]
 cat("\n===== POR FUENTE =====\n"); print(por_fuente)

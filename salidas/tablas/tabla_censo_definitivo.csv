@@ -1,3 +1,4 @@
 version,ocurrencias,N_1km,N_2km
 Solo territorio estricto,10290,714,617
-Con costeras recuperadas,10904,758,655
+Con costeras recuperadas (con Cuaternario),10904,758,655
+"Con costeras recuperadas, sin Cuaternario (principal)",8762,669,580

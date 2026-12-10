@@ -1,21 +1,22 @@
 # ============================================================
-# Métrica frente a mapa, con el MISMO modelo y los MISMOS pliegues
+# Metric versus map, with the SAME model and the SAME folds
 #
-# El 41,4 % de cambio en el decil prioritario compara dos proyecciones
-# del mismo modelo (observacional y neutralizada), mientras que el 0,042
-# de AUC procede de la ablación (modelo con y sin covariables de acceso).
-# Este guion evalúa las tres variantes sobre idénticos pliegues y fondo:
-#   obs : modelo con acceso, proyectado con los valores reales de acceso
-#   neu : el mismo modelo, con el acceso fijado a la mediana de las
-#         presencias de ENTRENAMIENTO (sin fuga hacia el pliegue de prueba)
-#   sin : modelo ajustado sin covariables de acceso (ablación)
-# y añade la validación aleatoria del modelo con acceso (H3).
-# Se repite con REP semillas para separar el efecto del ruido de muestreo
-# del fondo, que es lo que explica las pequeñas diferencias entre las
-# cifras de los guiones 08 y 09 (0,859 / 0,857 / 0,855).
+# The 41.4 % change in the priority decile compares two projections
+# of the same model (observational and neutralised), whereas the 0.042
+# AUC comes from the ablation (model with and without access covariates).
+# This script evaluates the three variants on identical folds and background:
+#   obs : model with access, projected with the observed access values
+#   neu : the same model, with access fixed at the median of the
+#         TRAINING presences (no leakage into the test fold)
+#   sin : model fitted without access covariates (ablation)
+# and adds the random validation of the model with access (H3).
+# It is repeated with REP seeds to separate the effect from the sampling noise
+# of the background, which explains the small differences between the
+# figures of scripts 08 and 09 (0.859 / 0.857 / 0.855).
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(xgboost)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
+source(file.path(RUTA, "R", "funciones_woe.R"))                          # out-of-block WoE
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 K <- 5; N_FONDO <- 10000; REP <- 10
@@ -38,8 +39,8 @@ gbm <- function(form, ent){ y <- ent$pres
                         colsample_bytree=0.8,scale_pos_weight=sum(y==0)/sum(y==1),nthread=8),
             data=xgb.DMatrix(model.matrix(form,ent),label=y), nrounds=300, verbose=0) }
 prep <- function(col, k){
-  tr <- D[get(col)!=k][!(pres==1 & unidad_ignea)]; te <- D[get(col)==k]
-  wm <- woe_map(tr); tr[, woe_uni := apl(wm,uni)]; te[, woe_uni := apl(wm,uni)]
+  tr <- D[get(col)!=k][!(pres==1 & unidad_no_fosilifera)]; te <- D[get(col)==k]
+  wm <- woe_map(tr); te[, woe_uni := apl(wm,uni)]; tr[, woe_uni := woe_oof(tr, "pres")]
   list(tr=tr, te=te, ent=rbind(tr[pres==1], tr[pres==0][sample(.N,min(.N,N_FONDO))])) }
 met <- function(y,p,pref) setNames(list(auc(y,p), tss(y,p), pr_auc(y,p)), paste0(pref, c("_AUC","_TSS","_PR")))
 
@@ -49,7 +50,7 @@ for (r in 1:REP) {
   D[, fold_aleatorio := sample(rep_len(1:K, .N))]
   for (k in 1:K) {
     s <- prep("fold", k); te <- s$te; y <- te$pres
-    m_con <- gbm(F_CON, s$ent); m_sin <- gbm(F_SIN, s$ent)   # mismo fondo para ambos
+    m_con <- gbm(F_CON, s$ent); m_sin <- gbm(F_SIN, s$ent)   # same background for both
     p_obs <- predict(m_con, xgb.DMatrix(model.matrix(F_CON, te)))
     te_n <- copy(te); for (v in ACC) te_n[[v]] <- median(s$tr[[v]][s$tr$pres==1], na.rm=TRUE)
     p_neu <- predict(m_con, xgb.DMatrix(model.matrix(F_CON, te_n)))
@@ -69,7 +70,7 @@ for (r in 1:REP) {
 R <- rbindlist(filas)
 fwrite(R, file.path(RUTA,"salidas/tablas/tabla_metrica_vs_mapa_reps.csv"))
 
-# media por repetición (sobre pliegues) y luego media y sd entre repeticiones
+# mean per repetition (over folds), then mean and sd across repetitions
 porrep <- R[, lapply(.SD, mean), by=rep, .SDcols=-c("rep","fold")]
 porrep[, `:=`(dif_neu_obs = neu_AUC - obs_AUC, dif_sin_obs = sin_AUC - obs_AUC,
               dif_ale_obs = ale_AUC - obs_AUC, difTSS_ale_obs = ale_TSS - obs_TSS)]
@@ -81,7 +82,7 @@ res <- data.table(indicador = vars,
                   max = sapply(vars, function(v) max(porrep[[v]])))
 cat("\n===== MÉTRICA FRENTE A MAPA (", REP, "repeticiones x", K, "pliegues espaciales ) =====\n")
 print(res[, lapply(.SD, function(x) if (is.numeric(x)) round(x,4) else x)])
-# diferencia pareada obs vs neu dentro de cada pliegue y repetición
+# paired obs vs neu difference within each fold and repetition
 d <- R$neu_AUC - R$obs_AUC
 cat("\nAUC neutralizado - observacional, pareado por pliegue (n =", length(d), "): media",
     round(mean(d),4), "| rango", round(min(d),4), "a", round(max(d),4), "\n")

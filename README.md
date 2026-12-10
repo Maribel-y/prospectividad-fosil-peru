@@ -1,184 +1,162 @@
-# Sampling bias does not only inflate metrics, it moves the map: national-scale palaeontological prospectivity modelling in Peru
+# prospectividad-fosil-peru
 
-[![Status](https://img.shields.io/badge/Status-Manuscript_under_review-7B1FA2?style=flat-square)](#status)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22947851-1682D4?style=flat-square)](https://doi.org/10.5281/zenodo.22947851)
-[![License: MIT](https://img.shields.io/badge/License-MIT-337AB7?style=flat-square)](LICENSE)
-[![R](https://img.shields.io/badge/R-4.6.1-276DC3?style=flat-square&logo=r&logoColor=white)](https://www.r-project.org/)
-[![renv](https://img.shields.io/badge/Environment-renv_lockfile-4B8BBE?style=flat-square)](renv.lock)
-[![Data: PBDB + GBIF](https://img.shields.io/badge/Data-PBDB_%2B_GBIF-0B7A75?style=flat-square)](https://paleobiodb.org/)
+Code and derived products for national-scale paleontological prospectivity modelling in Peru (2 km grid), with an explicit treatment of sampling bias: when fixing an access covariate to a constant removes the bias from a map, and why standard spatial-block validation prefers the biased map.
 
-Open, reproducible pipeline that builds a national inventory of Peruvian fossil
-localities from public databases and models palaeontological prospectivity with
-explicit control of sampling bias. Accessibility covariates (roads, populated places,
-rivers) are kept in the fit and **neutralised at prediction**, and the effect of that
-correction is measured on the map itself, not only on the validation metric.
+Version **1.2.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
 
-![Study area and fossil inventory](salidas/figuras/fig_area_estudio_en.png)
+Companion manuscript: submitted to *Computers & Geosciences*. The pre-specified simulation protocol is `PROTOCOLO_v5.md`.
 
-## Status
+## Requirements
 
-The full pipeline (v1.1.1) produces every number, table and figure of the manuscript,
-which is currently under peer review. Inventory cut-off date: 18 August 2026.
-Numbers from earlier versions of this repository should not be cited.
-
-## Questions
-
-1. **Metric versus map.** Does neutralising the sampling bias at prediction change
-   which areas a field team would visit, and does the validated metric detect it?
-2. **Machine learning versus geology.** Do MaxEnt, random forest and gradient boosting
-   clearly outperform a mandatory Weights-of-Evidence geological baseline under spatial
-   block validation?
-3. **Validation optimism.** How much does random cross-validation overestimate
-   performance compared with 50-200 km spatial blocks?
-4. **Stratification.** Does a model stratified to the Mesozoic prioritise different
-   areas from the aggregate model?
-
-## Results at a glance
-
-| | |
-|---|---|
-| Independent fossil localities / 2 km presence cells | 655 / 699 (of 323,084 land cells) |
-| AUC, gradient boosting, 100 km spatial blocks (10 repetitions) | 0.866 (geological baseline 0.759) |
-| Optimism of random cross-validation | +0.030 AUC (+0.063 with 200 km blocks) |
-| Correlation of the map with distance to roads | −0.60 observational → −0.12 neutralised |
-| Top-decile cells that change when the bias is neutralised | 37.9% |
-| Validated AUC of the neutralised projection | −0.052, lower in all 50 folds |
-| Robust national priority set | 1,991 cells, 7,964 km² (0.62% of Peru) |
-| Mesozoic model, gradient boosting AUC | 0.827 (baseline 0.736) |
-
-The validated metric penalises the corrected map because the held-out presences share
-the access bias of the training ones. The result holds for blocks of 50 to 200 km.
-
-![Effect of sampling bias on the national map](salidas/figuras/comp3_sesgo_en.png)
-
-Relative prospectivity (bias neutralised) and between-fold variability:
-
-![National products](salidas/figuras/comp4_productos_en.png)
-
-Mesozoic stratum and field prioritisation:
-
-![Prioritisation](salidas/figuras/comp5_priorizacion_en.png)
-
-## Data
-
-| Source | Use | Access |
-|---|---|---|
-| [Paleobiology Database](https://paleobiodb.org/) | Fossil occurrences (6,933 records) | Public API, CC BY 4.0 |
-| [GBIF](https://www.gbif.org/) | Fossil specimens with coordinates (4,465 records, 26 datasets) | `rgbif`, licence of each dataset |
-| INGEMMET / [GEOCATMIN](https://geocatmin.ingemmet.gob.pe/arcgis/rest/services) | Geological maps 1:50,000 and 1:100,000 | REST API |
-| [ESA WorldCover](https://esa-worldcover.org/) | Sentinel-2 annual NDVI p90 (bare-rock fraction) | CC BY 4.0 |
-| SRTM (via `geodata`) | Elevation, slope, roughness | Automatic download |
-| OpenStreetMap (via `geodata`) | Roads and populated places | ODbL |
-| [HydroRIVERS](https://www.hydrosheds.org/products/hydrorivers) | Major watercourses | Automatic download |
-| GADM 4.1 | National boundary | Automatic download, not redistributed |
-
-Source data are **not versioned**: the scripts download them. Only the cleaned
-inventory (`datos/procesados/ocurrencias_final.csv`) and the category dictionaries
-are included. The GBIF datasets used are listed with their DOIs in
-`salidas/gbif_datasets_citados.json`. The INGEMMET palaeontological collection
-(~20,000 specimens) is not integrated, because it requires an institutional request.
-
-## Running
-
-Requirements: R ≥ 4.6, Python 3, GDAL (`gdal_translate`) and `curl`.
+- R 4.6.1 and [`renv`](https://rstudio.github.io/renv/); the 70 CRAN packages are pinned in `renv.lock`.
+- Python 3 (INGEMMET download scripts), GDAL (`gdal_translate`) and `curl` (Sentinel-2 step).
+- Internet access for the download steps, and about 700 MB of disk for `datos/` (not versioned).
 
 ```r
-renv::restore()        # 70 packages pinned in renv.lock
+renv::restore()        # once, from the project root
 ```
+
+## Run
+
+From the project root:
 
 ```sh
-sh reproducir.sh       # whole pipeline, in order (about one hour on a laptop)
-sh reproducir.sh 07    # resume from step 07
+sh reproducir.sh          # whole pipeline, in order, logs in salidas/log_*.log
+sh reproducir.sh 07       # resume from step label 07
+Rscript tests/test_funciones_criticas.R   # unit tests (needs renv::restore() done); exit status 0 = all pass
 ```
 
-Every stochastic step fixes its seed inside the script. Hyperparameters are in
-`salidas/tablas/tabla_hiperparametros.csv`; the order and purpose of each script
-are commented in `reproducir.sh`.
+Every stochastic step fixes its seed inside its script. The simulation (`R/34_simulacion.R`, 27 scenarios x 50 replicates) writes checkpoints in `bloque3_trabajo/` (not versioned) and takes about 22 minutes.
 
-| Stage | Scripts |
-|---|---|
-| Inventory and grid | `00_*` – `01_*` |
-| Covariates (relief, Sentinel-2 exposure, geology, access) | `02_*` – `05_*` |
-| Geological baseline and model comparison | `06_*` – `09_*`, `14_*` |
-| Final prediction, bias neutralisation, priority sets | `10_*`, `15_*`, `16_*`, `21_*` |
-| Metric versus map, ablation, transferability | `18_*` – `20_*`, `22_*` – `26_*` |
-| Figures and GBIF derived dataset | `11_*` – `13_*`, `17_*`, `27_*`, `28_*` |
+## Quickstart / User guide and tutorial
 
-## Repository structure
+All commands run from the project root (the folder that holds `R/`, `datos/` and `reproducir.sh`). The scripts find the root by themselves; set `DINOS_RUTA=/path/to/project` only if you call them from elsewhere.
 
-```
-R/            analysis scripts, in execution order (plus Python downloaders)
-datos/        raw and processed data (regenerated by the scripts; not versioned)
-salidas/      figures (salidas/figuras) and tables (salidas/tablas) of the article
-reproducir.sh runs the whole pipeline
-renv.lock     pinned R environment
+**1. Install the pinned R environment (once).**
+
+```sh
+Rscript -e 'install.packages("renv"); renv::restore()'
 ```
 
-## Technical notes
+**2. Run the unit tests (about 2 s, no data needed).**
 
-Four pitfalls found during development, documented because they produce results
-that look correct:
+```sh
+Rscript tests/test_funciones_criticas.R
+```
 
-1. ArcGIS `maxAllowableOffset` is read in the units of `outSR`. With `outSR=4326`
-   these are **degrees**: use `0.001`, not `100`.
-2. `terra` 1.9-34: `makeValid()` collapses the whole layer (157,105 polygons to 18)
-   and leaves the attributes detached. It is not used here.
-3. Multi-layer GeoTIFFs with categorical layers store missing cells with the sentinel
-   `-2147483648`, which R reads as a valid category and which inflates coverage.
-   Native `.grd` files are used instead.
-4. The GEOCATMIN field `AMBIENTE_S` uses the domain `DGR_AMBIETE_SED`:
-   `1` = continental, `2` = transitional, `3` = marine.
+The script prints one `[PASS]`/`[FAIL]` line per check and ends with `54 passed, 0 failed`; its exit status is 0 only if every check passes.
+
+**3. Reproduce the synthetic simulation (Sect. 2.12 and 3.9; Tables 5-6, Figs. 2C and 3A-B).**
+
+The simulated truth, sampling bias and positional error are generated inside `R/34_simulacion.R`; no fossil occurrence is used. The script does read the real 2 km grid with its covariates, `datos/procesados/tabla_modelado.csv` (written by step `07`), because the simulation is run on the real correlations between access, relief, exposure and geology of Peru. That table is not distributed in this repository (see "Protection of fossil localities"), so build it first with steps `00` to `07` of the pipeline (step 4 below). The PBDB and GBIF files are needed because steps `00`-`01` build the grid together with its presence columns; the simulation itself ignores those columns.
+
+```sh
+# quick check: 1 scenario x 2 replicates, prints timing and an estimate for the full run
+DINOS_SIM_MODO=banco Rscript R/34_simulacion.R
+
+# full pre-specified run: 27 scenarios x 50 replicates; uses all cores but one by default
+# (about 22 min with 11 cores on an Apple M2 Pro); set DINOS_SIM_NUCLEOS=<n> to change it
+Rscript R/34_simulacion.R
+
+```
+
+Outputs: `salidas/tablas/simulacion_corridas.csv`, `simulacion_resumen.csv`, `simulacion_engano_auc.csv`, `simulacion_invariancia.csv`, `bloque3_trabajo/simulacion_engano_por_corrida.csv`. The simulation panels of Figs. 2 and 3 are drawn by `R/36_figuras_cageo_q1.R` together with the Peruvian panels, so that script runs after the whole pipeline (step 4). Per-scenario checkpoints are kept in `bloque3_trabajo/checkpoints/`, so an interrupted full run resumes where it stopped. `R/37_simulacion_auc_emparejado.R` repeats the same runs with the same seeds and adds the distance-matched AUC in every held-out fold (about 16 minutes; checkpoints in `bloque3_trabajo/checkpoints_emparejado/`); it was added after the protocol and writes `simulacion_auc_emparejado_corridas.csv` and `simulacion_auc_emparejado_engano.csv` without touching the other outputs. The shipped `salidas/tablas/simulacion_*.csv` hold the values reported in the manuscript and are overwritten by the full run; keep a copy first (or use `git diff`) to compare your run with them.
+
+**4. Reproduce the whole Peruvian case study.**
+
+Place the PBDB and GBIF extractions in `datos/crudos/` (see "Input data you must provide"), then:
+
+```sh
+sh reproducir.sh       # all steps in order; one log per script in salidas/log_*.log
+sh reproducir.sh 07    # resume from a step label after an interruption
+```
+
+Every table and figure of the manuscript is rewritten in `salidas/`; the table in "Where each manuscript item comes from" maps each item to its script and output file.
+
+## Input data you must provide
+
+`reproducir.sh` downloads geology (INGEMMET/GEOCATMIN), relief, OpenStreetMap, HydroRIVERS, GADM, WorldCover and Sentinel-2 layers. It does **not** download the two occurrence extractions. Place them before step `00`:
+
+| File in `datos/crudos/` | Source | Content |
+|---|---|---|
+| `pbdb_peru_2026-08-18.csv` | [Paleobiology Database](https://paleobiodb.org) data service | Peru occurrences retrieved 18 August 2026 (needs `occurrence_no`, `lng`, `lat`, `max_ma`, `formation`, `accepted_name`, `class`, `latlng_basis`, `latlng_precision`) |
+| `gbif_peru.csv` | [GBIF](https://www.gbif.org) | `basisOfRecord = FOSSIL_SPECIMEN`, `hasCoordinate = true`, country Peru, retrieved 18 August 2026 (Darwin Core columns, including `earliest*`/`latest*` geological-time fields, `coordinateUncertaintyInMeters`, `year`, `datasetKey`) |
+
+Later extractions will differ from the 18 August 2026 cut-off, so the numbers in the manuscript are reproduced exactly only with data retrieved on that date. `salidas/gbif_derived_dataset.csv` and `salidas/gbif_datasets_citados.json` list the GBIF datasets (key, record count, DOI, licence) used.
+
+## Protection of fossil localities
+
+Exact coordinates of fossil localities are not published in this repository, to avoid exposing sites to uncontrolled collecting and because PBDB and GBIF records keep the licence of their source datasets (GBIF: CC0, CC BY or CC BY-NC per dataset).
+
+- Everything under `salidas/` is aggregated to the 2 km analysis grid (cell index and cell-centre coordinates in a projected system) or is a summary statistic. No file carries per-occurrence longitude/latitude.
+- `datos/crudos/`, `datos/procesados/` (except the small category dictionaries `dic_*.csv`) and every `ocurrencias_*.csv` are excluded by `.gitignore`.
+- Two diagnostic tables are written locally by steps `00` and `00b` with per-record coordinates (`salidas/tablas/auditoria_eras_gbif.csv`, `salidas/tablas/tabla_descartadas_diagnostico.csv`). They are excluded by `.gitignore` and are not in the archive.
+- To rebuild the occurrence-level inventory, download the original records from PBDB and GBIF under their terms (previous section) and run the pipeline.
+
+## Repository layout
+
+```
+R/                     analysis scripts, in run order (reproducir.sh), plus shared modules
+tests/                 unit tests for the three critical modules
+salidas/tablas/        derived tables (2 km cells or aggregates)
+salidas/figuras/       final figures of the manuscript (English)
+datos/procesados/      category dictionaries only (everything else is regenerated)
+PROTOCOLO_v5.md        protocol of the pre-specified simulation (criteria fixed before the run)
+reproducir.sh          full pipeline
+renv.lock, renv/       pinned R environment
+```
+
+Shared modules sourced by the scripts: `00_config.R` (project root, projection, boundary), `funciones_era.R` (era and Quaternary flag), `regla_litologia.R` (a-priori non-fossiliferous lithology rule), `funciones_woe.R` (weights of evidence outside the block), `comun_modelado.R` and `comun_bloque2.R` (shared modelling and block-2 helpers).
+
+## Where each manuscript item comes from
+
+Figure and table numbers follow the companion manuscript. Paths are relative to the project root; tables are in `salidas/tablas/`, figures in `salidas/figuras/`.
+
+| Manuscript item | Script(s) in `R/` | Output |
+|---|---|---|
+| Sect. 2.2 Fossil inventory, census | `00_censo_viabilidad.R`, `00b_revisar_descartados.R`, `00c_recuperar_costeras.R`, `01_grilla_presencias.R`, `funciones_era.R` | `tabla_censo_viabilidad.csv`, `tabla_censo_por_fuente.csv`, `tabla_censo_por_era.csv`, `tabla_censo_definitivo.csv`, `tabla_censo_por_era_definitivo.csv`, `tabla_motivo_era_definitivo.csv`, `tabla_unidad_analisis.csv` |
+| GBIF datasets used (Data availability) | `27_gbif_derived_dataset.R` | `salidas/gbif_derived_dataset.csv`, `salidas/gbif_datasets_citados.json` |
+| Sect. 2.3 Lithology rule | `regla_litologia.R`, `07_datos_modelado.R` | `regla_no_fosilifera_unidades.csv`, `tabla_presencias_sospechosas.csv`, `tabla_n_presencias.csv` |
+| Sect. 2.4, Table 1 (12 covariates) | `02`-`05c`, `33_tabla_covariables.R` | `tabla_12_covariables.csv`, `tabla_cobertura_geologica.csv`, `tabla_cobertura_50k_area_vs_celdas.csv` |
+| Sect. 2.5 Weights of evidence | `funciones_woe.R`, `06_modelo_base_geologico.R`, `15_sensibilidad.R` | `tabla_modelo_base.csv`, `woe_unidad.csv`, `woe_era.csv`, `woe_ambiente.csv`, `tabla_estabilidad_woe.csv` |
+| Sect. 2.6-2.7 Models, spatial validation | `07_datos_modelado.R`, `08_entrenamiento.R`, `09_hipotesis.R`, `comun_modelado.R` | `tabla_comparacion_modelos.csv`, `tabla_hipotesis.csv`, `tabla_hiperparametros.csv` (static) |
+| Table 2 (observational models, 10 seeds x 5 folds) | `14_metricas_revisor.R` | `tabla_comparacion_modelos_rep.csv`, `tabla_metricas_por_pliegue.csv`, `tabla_test_pareado.csv` |
+| Table 3 (observational vs neutralised, national) | `30_aditivo_vs_interacciones.R` | `tabla_30_aditivo_resumen.csv`, `tabla_30_aditivo_invariancia.csv`, `tabla_30_aditivo_pliegues.csv`, `tabla_30_aditivo_mapa_nacional.csv` |
+| Table 3 (Mesozoic rows) | `32_controles_datos_reales.R` (block d) | `tabla_32d_mesozoico_pliegues.csv`, `tabla_32d_mesozoico_invariancia_mapa.csv`, `tabla_32d_mesozoico_bootstrap.csv`, `tabla_32d_mesozoico_incertidumbre.csv` |
+| Table 4 (distance-matched AUC) | `31_auc_emparejado_acceso.R` | `tabla_31_auc_emparejado_resumen.csv`, `tabla_31_penalizacion_neutralizar.csv`, `tabla_31_auc_emparejado_pliegues.csv` |
+| Sect. 3.6 Sensitivity controls | `32_controles_datos_reales.R` | `tabla_32a_*.csv` (precision), `tabla_32b_*.csv` (roads, collection year), `tabla_32c_*.csv` (Quaternary) |
+| Sect. 3.7 Transfer and ablation | `19_ablacion.R`, `20_validacion_regional.R`, `26_pliegue_debil.R` | `tabla_ablacion*.csv`, `tabla_validacion_regional*.csv`, `tabla_validacion_departamento*.csv`, `tabla_rendimiento_por_pliegue.csv` |
+| Sect. 3.9, Tables 5-6 (simulation) | `34_simulacion.R`, `37_simulacion_auc_emparejado.R` | `simulacion_resumen.csv` (Table 5), `simulacion_engano_auc.csv` and `simulacion_auc_emparejado_engano.csv` (Table 6), `simulacion_corridas.csv`, `simulacion_auc_emparejado_corridas.csv`, `simulacion_invariancia.csv` |
+| Fig. 1 (study area, inventory and sampling bias) | `36_figuras_cageo_q1.R` (inputs from `01`, `04`, `05b`, `07`) | `fig1_study_area_bias.pdf`, `.png` |
+| Fig. 2 (mechanism, Peru and simulation invariance) | `36_figuras_cageo_q1.R` (tables of `30`, `32` block d, `34`) | `fig2_invariance_mechanism.pdf`, `.png` |
+| Fig. 3 (biased AUC picks the worse map; Peru matched AUC) | `36_figuras_cageo_q1.R` (tables of `31`, `34`) | `fig3_auc_trap_simulation_peru.pdf`, `.png` |
+| Sect. 3.3, Fig. 4 (national map, rank shift, model comparison) | `10_prediccion_final.R`, `21_efecto_sesgo.R`, `30_aditivo_vs_interacciones.R`, `36_figuras_cageo_q1.R` | `fig4_peru_prospectivity_shift.pdf`, `.png`, `tabla_efecto_sesgo.csv`, `tabla_metrica_vs_mapa.csv` (`18_metrica_vs_mapa.R`) |
+| Sect. 3.8, Fig. 5 (Mesozoic map and priority sets) | `10_prediccion_final.R`, `16_priorizacion_robusta.R`, `25_dependencia_imputacion.R`, `36_figuras_cageo_q1.R` | `fig5_mesozoic_vs_national.pdf`, `.png`, `tabla_priorizacion_nacional.csv`, `tabla_priorizacion_mesozoico.csv`, `tabla_priorizacion_robusta.csv`, `tabla_dependencia_imputacion.csv` |
+| Supplement: Fig. S1 (uncertainty and spatial folds) | `10_prediccion_final.R`, `36_figuras_cageo_q1.R` | `figS1_uncertainty_blocks.pdf`, `.png` |
+| Supplement: Fig. S3 (baseline, ROC by fold, importance) | `13_figuras_diagnostico.R`, `17b_figuras_compuestas_en.R` | `comp2_modelo_en.png`, `importancia.csv` |
+| Supplement: Fig. S2 (calibration) | `24_calibracion.R` | `figS_calibracion.png`, `tabla_calibracion*.csv` |
+| Supplement: block size | `23_tamano_bloque.R` | `tabla_tamano_bloque*.csv` |
+| Supplement: localities vs presence cells | `22_localidades_vs_celdas.R` | `tabla_localidades_vs_celdas.csv` |
+| Supplement: protocol vs results (Sect. 5.8) | `34_simulacion.R`, `PROTOCOLO_v5.md` | `PROTOCOLO_v5.md` |
+
+## Tests
+
+`tests/test_funciones_criticas.R` uses base-R assertions only and builds its own synthetic inputs; it reads no project data. It covers:
+
+- `regla_litologia.R`: intrusive units excluded (by name and by dominant 1:50 000 type); metamorphic basement excluded unless the name starts with Grupo, Formación or Miembro; anthropogenic deposits excluded; generic labels (`Sin denominación`, `NN`) judged by name only; sedimentary, volcanic and metasedimentary units accepted.
+- `funciones_woe.R`: out-of-block weights equal an exact leave-one-block-out recomputation, do not change when the labels of a cell's own block are altered, are finite (no NaN/Inf), and the function stops when one block holds all presences.
+- `funciones_era.R`: era from PBDB `max_ma` and from the GBIF `earliest*`/`latest*` fields (Cenozoico, Mesozoico, Paleozoico, Precambrico, none), Quaternary flag, and contradictory or unreadable fields.
 
 ## Known limitations
 
-- The output is a **relative prospectivity score**, not a calibrated probability
-  (PR-AUC 0.054; see the calibration figure `salidas/figuras/figS_calibracion.png`).
-- Transfer to regions without a collecting history is weak (AUC 0.59-0.68 when a whole
-  natural region is held out).
-- The 1:50,000 geological map covers 61% of Peru; the rest uses the 1:100,000 map and
-  imputation, and the boundary between both leaves straight-edged artefacts.
-- The between-fold variability layer is a partial measure of uncertainty.
-- Occurrence `id`s were written without `bit64` and cannot be used to trace the
-  original record.
+- The 1:50 000 geological map covers 58.7 % of the grid cells; the rest uses the 1:100 000 map with imputation.
+- The INGEMMET palaeontological collection (about 20 000 specimens) is not integrated.
+- Scores are relative prioritisation indices, not calibrated probabilities.
 
-Palaeontological heritage is protected by law in Peru (Ley N.° 31204) and collecting
-requires authorisation. The priority maps are a planning tool, not a guide for
-informal extraction.
+## Licence and citation
 
-## Authors
+Code: [MIT](LICENSE). Derived tables and figures follow the terms of their sources: PBDB (CC BY 4.0), GBIF (licence of each dataset), INGEMMET (derived works with attribution), ESA WorldCover (CC BY 4.0), OpenStreetMap (ODbL). GADM boundaries are not redistributed.
 
-| Author | Role (CRediT) | Links |
-|---|---|---|
-| Dina Maribel Yana-Yucra (corresponding) | Conceptualisation, methodology, software, formal analysis, data curation, visualisation, writing | [GitHub](https://github.com/Maribel-y) · [ORCID](https://orcid.org/0009-0003-6218-2735) |
-| Fred Torres-Cruz | Software | [ORCID](https://orcid.org/0000-0003-0834-6834) |
-| Richar Andre Vilca-Solorzano | Writing – original draft, review and editing | [GitHub](https://github.com/Andre031222) · [ORCID](https://orcid.org/0009-0003-2385-5263) |
-| Adderly Mamani-Flores | Supervision, review and editing | [ORCID](https://orcid.org/0000-0002-5141-1366) |
+Cite as (see `CITATION.cff`):
 
-Universidad Nacional del Altiplano, Puno, Peru.
-
-### Contributors
-
-<table>
-  <tr>
-    <td align="center"><a href="https://github.com/Maribel-y"><img src="https://github.com/Maribel-y.png?size=100" width="80" alt="Maribel-y"/><br/><sub><b>Maribel-y</b></sub></a><br/><sub>Lead author · maintainer</sub></td>
-    <td align="center"><a href="https://github.com/Andre031222"><img src="https://github.com/Andre031222.png?size=100" width="80" alt="Andre031222"/><br/><sub><b>Andre031222</b></sub></a><br/><sub>Co-author · code and documentation</sub></td>
-  </tr>
-</table>
-
-## Licence
-
-Code: [MIT](LICENSE). Derived data (tables and maps in `salidas/` and
-`datos/procesados/`) follow the terms of their sources: PBDB (CC BY 4.0), GBIF (licence
-of each dataset; part of the records are CC BY-NC 4.0), INGEMMET (derivative works with
-attribution), ESA WorldCover (CC BY 4.0) and OpenStreetMap (ODbL). GADM boundaries are
-not redistributed.
-
-## Citation
-
-If you use this code, please cite the software archive (see also [`CITATION.cff`](CITATION.cff)):
-
-> Yana-Yucra, D. M., Torres-Cruz, F., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026).
-> *prospectividad-fosil-peru* (v1.1.1) [Software]. Zenodo.
-> https://doi.org/10.5281/zenodo.22947851
-
-The article reference will be added here after the editorial decision.
+Yana-Yucra, D. M., Torres-Cruz, F., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850

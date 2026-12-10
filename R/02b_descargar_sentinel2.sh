@@ -1,24 +1,24 @@
 #!/bin/sh
 # ============================================================
-# Descarga el percentil 90 anual de NDVI de Sentinel-2 (2021) que
-# publica ESA WorldCover (compuestos de 10 m, mosaicos de 1 grado;
-# datos abiertos CC-BY 4.0, sin cuenta). Solo se lee la banda 1
-# (NDVI p90) en su primer resumen interno, de ~20 m (6000 x 6000 px
-# por grado): suficiente para resolver afloramientos de decenas de
-# metros sin descargar los 10 m nativos.
+# Downloads the annual 90th percentile of Sentinel-2 NDVI (2021)
+# published by ESA WorldCover (10 m composites, 1-degree tiles;
+# open data CC-BY 4.0, no account needed). Only band 1
+# (NDVI p90) is read, at its first internal overview of ~20 m (6000 x 6000 px
+# per degree): enough to resolve outcrops tens of
+# metres wide without downloading the native 10 m data.
 #
-# Cada mosaico se reduce de inmediato a conteos por celda de 2 km
-# (guion 02c_conteos_mosaico.R) y el ráster de 20 m se borra, de modo
-# que en disco solo quedan los conteos (datos/crudos/sentinel2_conteos).
-# Si existe $OUT/necesarios.txt (guion 02a) solo se procesan esos mosaicos.
-# Uso: sh R/02b_descargar_sentinel2.sh   (desde la raíz del proyecto)
+# Each tile is immediately reduced to counts per 2 km cell
+# (script 02c_conteos_mosaico.R) and the 20 m raster is deleted, so
+# that only the counts remain on disk (datos/crudos/sentinel2_conteos).
+# If $OUT/necesarios.txt exists (script 02a), only those tiles are processed.
+# Usage: sh R/02b_descargar_sentinel2.sh   (from the project root)
 # ============================================================
 export OUT=datos/crudos/sentinel2_conteos
 export TMPD="${TMPDIR:-/tmp}/s2_ndvi20"
 export BASE=/vsicurl/https://esa-worldcover-s2.s3.eu-central-1.amazonaws.com/ndvi/2021
 mkdir -p "$OUT" "$TMPD"
 
-# Mosaicos de 1 grado dentro de los 26 mosaicos de 3 grados de WorldCover
+# 1-degree tiles inside the 26 three-degree WorldCover tiles
 for t in $(cat datos/crudos/worldcover/mosaicos.txt); do
   lat=$(echo "$t" | cut -c2-3); lon=$(echo "$t" | cut -c5-7)
   for dy in 0 1 2; do for dx in 0 1 2; do

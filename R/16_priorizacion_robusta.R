@@ -1,8 +1,8 @@
-# Priorización robusta: celdas que permanecen en el 1 % superior sea cual
-# sea la constante empleada para neutralizar el sesgo de accesibilidad.
+# Robust prioritisation: cells that remain in the top 1 % whatever
+# constant is used to neutralise the accessibility bias.
 suppressPackageStartupMessages({library(data.table); library(terra); library(xgboost)})
 set.seed(42)
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 ACC <- c("dist_vias_km","dist_poblados_km","dist_rios_km")

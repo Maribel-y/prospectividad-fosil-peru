@@ -1,0 +1,9 @@
+medida,valor,pct
+Área del límite nacional (km2),1292462.6,100
+Suma de áreas de polígonos 1:50 000 (km2),789696.8,61.1
+"Unión de polígonos 1:50 000 dentro del límite, rejilla de 100 m (km2)",758726.8,58.7
+"Unión de polígonos 1:50 000 total, rejilla de 100 m (km2)",783705.9,60.64
+Celdas terrestres de 2 km,323084,100
+Celdas de 2 km con centro en 1:50 000 (todas),195990,60.66
+Celdas terrestres de 2 km con centro en 1:50 000,189746,58.73
+Celdas terrestres de 2 km con fuente final 1:50 000 (05b),189746,58.73

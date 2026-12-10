@@ -11,7 +11,7 @@
 # training. Relates transferability to how densely each department has
 # been sampled (presences per 1 000 km2).
 # ============================================================
-source(file.path(path.expand("~/Desktop/dinos"), "R/comun_modelado.R"))
+source(file.path(if (dir.exists("R")) "R" else ".", "comun_modelado.R"))
 REP <- 10; MIN_DEP <- 15; BUFFER <- 10000
 D[, banda := round(y/20000)]
 cresta <- D[, .(xc = median(x[elevacion >= quantile(elevacion, 0.9, na.rm=TRUE)], na.rm=TRUE)), by=banda]
@@ -36,8 +36,13 @@ for (r in 1:REP) for (nm in names(escenarios)) {
   m_all <- gbm(F_ALL, s$ent)
   p_obs <- pred(m_all, F_ALL, te); p_neu <- pred(m_all, F_ALL, neutralizar(te, s$tr))
   p_gt  <- pred(gbm(F_GT, s$ent), F_GT, te)
+  # v5: geology alone and geology + relief (without exposure) are added; they
+  # were missing from Table 11. "geotopo" = geology + relief + exposure.
+  p_geo <- pred(gbm(F_GEO, s$ent), F_GEO, te)
+  p_gt0 <- pred(gbm(F_GT0, s$ent), F_GT0, te)
   filas[[length(filas)+1]] <- as.data.table(c(list(rep=r, scenario=nm, n_test_pres=sum(y)),
-    metricas(y, base_glm(s$tr, te), dv, "base"), metricas(y,p_gt,dv,"geotopo"),
+    metricas(y, base_glm(s$tr, te), dv, "base"), metricas(y,p_geo,dv,"geo"),
+    metricas(y,p_gt0,dv,"geotopo0"), metricas(y,p_gt,dv,"geotopo"),
     metricas(y,p_obs,dv,"all_obs"), metricas(y,p_neu,dv,"all_neu"),
     list(desp_obs_neu = desplazamiento(p_obs, p_neu))))
   cat("rep", r, "-", nm, "done\n")

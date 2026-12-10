@@ -7,7 +7,7 @@
 # above 1 means the product leans on the poorer geological source.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 geo <- rast(file.path(RUTA, "datos/procesados/covar_geologia_2km.grd"))
 P <- fread(file.path(RUTA, "datos/procesados/predicciones.csv"))
 P[, fuente := values(geo$fuente_geol)[celda]]

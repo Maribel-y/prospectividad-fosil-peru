@@ -1,17 +1,18 @@
 # ============================================================
-# Fase 4 (parte B) — Entrenamiento y comparación de modelos
+# Phase 4 (part B) — Model training and comparison
 #
-# MaxEnt, Random Forest y Gradient Boosting frente al modelo base
-# geológico, todos bajo los mismos bloques espaciales de 100 km.
-# Dos diseños: nacional (fondo aleatorio + covariables de accesibilidad)
-# y mesozoico (target-group background: las demás localidades fósiles
-# replican el esfuerzo de colecta).
+# MaxEnt, Random Forest and Gradient Boosting against the geological
+# baseline, all under the same 100 km spatial blocks.
+# Two designs: national (random background + accessibility covariates)
+# and Mesozoic (target-group background: the other fossil localities
+# replicate the collecting effort).
 # ============================================================
 suppressPackageStartupMessages({
   library(data.table); library(terra); library(ranger); library(xgboost); library(maxnet)
 })
 set.seed(42)
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
+source(file.path(RUTA, "R", "funciones_woe.R"))                          # out-of-block WoE
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 K <- 5; N_FONDO <- 10000
@@ -19,7 +20,7 @@ K <- 5; N_FONDO <- 10000
 COVAR <- c("era","amb","log_edad","edad_na","elevacion","pendiente","rugosidad","exposicion",
            "dist_vias_km","dist_poblados_km","dist_rios_km","woe_uni")
 
-# ---- Métricas -------------------------------------------------
+# ---- Metrics --------------------------------------------------
 auc <- function(y, p) { r <- rank(p); n1 <- sum(y==1); n0 <- sum(y==0)
                         (sum(r[y==1]) - n1*(n1+1)/2)/(n1*n0) }
 tss <- function(y, p) { u <- unique(quantile(p, seq(0.5,0.999,0.001), na.rm=TRUE))
@@ -35,39 +36,34 @@ boyce <- function(y, p, nclas = 10) {
   suppressWarnings(cor(1:k, pe, method="spearman", use="complete.obs"))
 }
 
-# WoE de unidad estimado solo en entrenamiento (evita fuga de información)
-woe_map <- function(train, resp) {
-  N <- nrow(train); Dn <- sum(train[[resp]])
-  w <- train[, .(n = .N, d = sum(get(resp))), by = uni]
-  w[, Wmas := log(((d + 0.5)/Dn)/((n - d + 0.5)/(N - Dn)))]
-  setNames(w$Wmas, w$uni)
-}
-aplicar_woe <- function(mapa, uni) { v <- mapa[uni]; fifelse(is.na(v), 0, as.numeric(v)) }
+# Unit WoE (funciones_woe.R): test with the map of the training fold;
+# training cells weighted outside their 100 km block (without their own label).
 
 X <- function(dt) model.matrix(~ era + amb + log_edad + edad_na + elevacion + pendiente +
                                  rugosidad + exposicion + dist_vias_km + dist_poblados_km + dist_rios_km +
                                  woe_uni - 1, data = dt)
 
-# ---- Un pliegue, los cuatro modelos ---------------------------
+# ---- One fold, the four models --------------------------------
 correr_fold <- function(k, resp, diseno, excluir_sosp) {
   tr <- D[fold != k]; te <- D[fold == k]
-  if (excluir_sosp) tr <- tr[!(get(resp) == 1 & unidad_ignea)]
+  if (excluir_sosp) tr <- tr[!(get(resp) == 1 & unidad_no_fosilifera)]
   if (sum(te[[resp]]) < 3 || sum(tr[[resp]]) < 10) return(NULL)
 
   wm <- woe_map(tr, resp)
-  tr[, woe_uni := aplicar_woe(wm, uni)]; te[, woe_uni := aplicar_woe(wm, uni)]
+  te[, woe_uni := aplicar_woe(wm, uni)]; tr[, woe_uni := woe_oof(tr, resp)]
 
   presencias <- tr[get(resp) == 1]
   fondo <- if (diseno == "tgb") {
-    # target-group background: otras localidades fósiles (mismo esfuerzo de colecta)
-    rbind(tr[pres == 1 & get(resp) == 0], tr[pres == 0][sample(.N, min(.N, 2000))])
+    # target-group background: other fossil localities of known non-Mesozoic era
+    # (the 60 cells without any era are left out of the background; PROTOCOLO_v5.md)
+    rbind(tr[pres == 1 & get(resp) == 0 & pres_sin_era == 0], tr[pres == 0][sample(.N, min(.N, 2000))])
   } else {
     tr[get(resp) == 0][sample(.N, min(.N, N_FONDO))]
   }
   ent <- rbind(presencias, fondo); y <- ent[[resp]]
 
   pred <- list()
-  # Modelo base geológico (referencia)
+  # Geological baseline model (reference)
   mb <- suppressWarnings(glm(as.formula(paste(resp, "~ era + amb + woe_uni")),
                              data = tr, family = binomial))
   pred[["Base geológico"]] <- suppressWarnings(predict(mb, newdata = te, type = "response"))
@@ -84,7 +80,7 @@ correr_fold <- function(k, resp, diseno, excluir_sosp) {
                case.weights = ifelse(y == 1, sum(y == 0)/sum(y == 1), 1))
   pred[["Random Forest"]] <- predict(rf, as.data.frame(te[, ..COVAR]), num.threads = 8)$predictions[, "1"]
   # Gradient Boosting
-  # xgboost 3.x cambió la interfaz de xgboost(); xgb.train sobre DMatrix es estable
+  # xgboost 3.x changed the xgboost() interface; xgb.train on a DMatrix is stable
   dtr <- xgb.DMatrix(data = X(ent), label = y)
   gb <- xgb.train(params = list(objective = "binary:logistic", max_depth = 5,
                                 eta = 0.05, subsample = 0.8, colsample_bytree = 0.8,
@@ -115,7 +111,7 @@ comparar <- function(resp, diseno, etiqueta, excluir_sosp = TRUE) {
 res <- rbindlist(list(
   comparar("pres",     "aleatorio", "MODELO NACIONAL (todas las localidades)"),
   comparar("pres_mes", "tgb",       "MODELO ESTRATIFICADO AL MESOZOICO"),
-  comparar("pres",     "aleatorio", "NACIONAL — sensibilidad: con las 15 sospechosas", FALSE)
+  comparar("pres",     "aleatorio", "NACIONAL — sensibilidad: con las 31 sospechosas", FALSE)
 ))
 fwrite(res, file.path(RUTA,"salidas/tablas/tabla_comparacion_modelos.csv"))
 cat("\nComparación escrita.\n")

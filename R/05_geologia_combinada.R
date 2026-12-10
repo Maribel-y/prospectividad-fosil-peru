@@ -1,20 +1,20 @@
 # ============================================================
-# Fase 2 (parte B-2) — Capa geológica nacional combinada
+# Phase 2 (part B-2) — Combined national geological layer
 #
-# El Mapa Integrado 1:50 000 (INGEMMET, ago-2025) es el más rico en
-# atributos —edad numérica, litología, ambiente sedimentario— pero solo
-# cubre el 61 % del territorio. La Carta Geológica 1:100 000 cubre el
-# país entero, con menos atributos. Se combinan: 50k como capa primaria
-# y 100k como relleno, imputando edad y ambiente por nombre de unidad
-# a partir del diccionario que aporta el propio 50k.
+# The Integrated Map 1:50 000 (INGEMMET, Aug 2025) is the richest in
+# attributes —numeric age, lithology, sedimentary environment— but only
+# covers 61 % of the territory. The Geological Map 1:100 000 covers the
+# whole country, with fewer attributes. They are combined: 50k as the primary layer
+# and 100k as infill, imputing age and environment by unit name
+# from the dictionary provided by the 50k map itself.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 g <- rast(file.path(RUTA,"datos/procesados/grilla_2km.tif"))
 geo50 <- vect(file.path(RUTA,"datos/procesados/geologia_50k.gpkg"))
 
-# El gpkg se escribió antes de derivar los atributos: se recalculan aquí
-# con el mismo criterio del script 03 (dominio DGR_AMBIETE_SED del servicio).
+# The gpkg was written before the attributes were derived: they are recomputed here
+# with the same criterion as script 03 (DGR_AMBIETE_SED domain of the service).
 if (!"edad_media" %in% names(geo50)) {
   x <- as.data.table(values(geo50))
   x[, edad_media := (as.numeric(E_MAX_MA) + as.numeric(E_MIN_MA))/2]
@@ -38,7 +38,7 @@ norm <- function(x) {
   gsub("\\s+"," ", gsub("[^a-z0-9 ]"," ", x))
 }
 
-# ---- Diccionario de unidades a partir del 50k ----------------
+# ---- Unit dictionary from the 50k map ------------------------
 d50 <- as.data.table(values(geo50))
 d50[, u := norm(UNIDAD)]
 dic <- d50[!is.na(edad_media), .(
@@ -69,10 +69,10 @@ geo100$era <- fifelse(is.na(d100$edad_dic), NA_character_,
 geo100$fuente_geol <- "100k"
 geo50$fuente_geol  <- "50k"
 
-# ---- Rasterizado por prioridad --------------------------------
-# terra no fusiona los diccionarios de categorías al hacer cover(), así que
-# las capas categóricas se codifican a enteros con niveles COMPARTIDOS entre
-# ambas cartas; las etiquetas se reponen al final.
+# ---- Rasterisation by priority --------------------------------
+# terra does not merge category dictionaries in cover(), so
+# categorical layers are encoded as integers with levels SHARED between
+# both maps; labels are restored at the end.
 categ <- c("era","ambiente","UNIDAD")
 niveles <- lapply(categ, function(f) {
   v <- unique(c(as.character(values(geo50)[[f]]), as.character(values(geo100)[[f]])))

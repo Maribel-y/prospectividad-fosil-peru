@@ -9,7 +9,7 @@
 # and compares both with the no-skill reference (training prevalence),
 # through the Brier score and a reliability curve by predicted decile.
 # ============================================================
-source(file.path(path.expand("~/Desktop/dinos"), "R/comun_modelado.R"))
+source(file.path(if (dir.exists("R")) "R" else ".", "comun_modelado.R"))
 K <- 5; REP <- 5
 logit <- function(p) qlogis(pmin(pmax(p, 1e-6), 1 - 1e-6))
 

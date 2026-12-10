@@ -1,5 +1,6 @@
-era,ocurrencias,N_2km
-Paleozoico,565,32
-Cenozoico,4472,322
-Mesozoico,1578,104
-"",3966,218
+estrato,ocurrencias,localidades,N_2km
+Paleozoico,614,66,35
+Cenozoico,5694,517,369
+Cuaternario,2142,113,103
+Mesozoico,1860,141,126
+Sin era,594,107,79

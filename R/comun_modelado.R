@@ -1,6 +1,7 @@
 # Shared helpers for scripts 19 and 20: data, formulas, metrics and GBM fit.
 suppressPackageStartupMessages({library(data.table); library(xgboost)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
+source(file.path(RUTA, "R", "funciones_woe.R"))                          # out-of-block WoE
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 N_FONDO <- 10000
@@ -27,15 +28,14 @@ boyce <- function(y, p, nclas = 10) {
   if (sum(!is.na(pe)) < 3) return(NA_real_)
   suppressWarnings(cor(1:k, pe, method="spearman", use="complete.obs"))
 }
-woe_map <- function(tr){ N<-nrow(tr); Dn<-sum(tr$pres)
-  w <- tr[, .(n=.N,d=sum(pres)), by=uni]; w[, Wmas := log(((d+0.5)/Dn)/((n-d+0.5)/(N-Dn)))]
-  setNames(w$Wmas,w$uni) }
-apl <- function(m,u){ v<-m[u]; fifelse(is.na(v),0,as.numeric(v)) }
+# woe_map(), aplicar_woe() and woe_oof() come from funciones_woe.R
+apl <- aplicar_woe
 
-# Split by a logical vector (TRUE = test); WoE estimated on training only
+# Split by a logical vector (TRUE = test). Test cells get the WoE map fitted on
+# the training fold; training cells get out-of-block WoE (never their own label)
 dividir <- function(es_test){
-  tr <- D[!es_test][!(pres==1 & unidad_ignea)]; te <- D[es_test]
-  wm <- woe_map(tr); tr[, woe_uni := apl(wm,uni)]; te[, woe_uni := apl(wm,uni)]
+  tr <- D[!es_test][!(pres==1 & unidad_no_fosilifera)]; te <- D[es_test]
+  wm <- woe_map(tr); te[, woe_uni := apl(wm,uni)]; tr[, woe_uni := woe_oof(tr)]
   list(tr=tr, te=te, ent=rbind(tr[pres==1], tr[pres==0][sample(.N,min(.N,N_FONDO))])) }
 gbm <- function(f, ent){ y <- ent$pres
   xgb.train(params=list(objective="binary:logistic",max_depth=5,eta=0.05,subsample=0.8,

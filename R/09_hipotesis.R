@@ -1,16 +1,17 @@
 # ============================================================
-# Contraste directo de las hipótesis H2 y H3 del anteproyecto
+# Direct test of hypotheses H2 and H3 of the research proposal
 #
-# H2: el ML supera al modelo base solo si se controla el sesgo de
-#     accesibilidad  -> ablación de las covariables de accesibilidad.
-# H3: la validación cruzada aleatoria sobrestima el desempeño frente
-#     al bloqueo espacial -> mismos modelos, pliegues aleatorios.
+# H2: ML outperforms the baseline only if the accessibility
+#     bias is controlled  -> ablation of the accessibility covariates.
+# H3: random cross-validation overestimates performance compared with
+#     spatial blocking -> same models, random folds.
 # ============================================================
 suppressPackageStartupMessages({
   library(data.table); library(terra); library(ranger); library(xgboost); library(maxnet)
 })
 set.seed(42)
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
+source(file.path(RUTA, "R", "funciones_woe.R"))                          # out-of-block WoE
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 K <- 5; N_FONDO <- 10000
@@ -27,10 +28,10 @@ woe_map <- function(train){ N <- nrow(train); Dn <- sum(train$pres)
 
 correr <- function(k, covar, columna_fold) {
   tr <- D[get(columna_fold) != k]; te <- D[get(columna_fold) == k]
-  tr <- tr[!(pres == 1 & unidad_ignea)]
+  tr <- tr[!(pres == 1 & unidad_no_fosilifera)]
   if (sum(te$pres) < 3) return(NULL)
   wm <- woe_map(tr)
-  tr[, woe_uni := fifelse(is.na(wm[uni]), 0, as.numeric(wm[uni]))]
+  tr[, woe_uni := woe_oof(tr, "pres")]
   te[, woe_uni := fifelse(is.na(wm[uni]), 0, as.numeric(wm[uni]))]
   ent <- rbind(tr[pres==1], tr[pres==0][sample(.N, min(.N, N_FONDO))]); y <- ent$pres
   f <- as.formula(paste("~", paste(covar, collapse=" + "), "- 1"))
@@ -58,7 +59,7 @@ resumen <- function(covar, columna_fold, etiqueta) {
              GB_AUC = round(mean(r$GB_AUC),3), GB_TSS = round(mean(r$GB_TSS),3))
 }
 
-# H3 necesita pliegues aleatorios (sin estructura espacial)
+# H3 needs random folds (no spatial structure)
 D[, fold_aleatorio := sample(rep_len(1:K, .N))]
 
 cat("===== H2: ¿aporta el control explícito del sesgo de accesibilidad? =====\n")

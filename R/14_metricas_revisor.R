@@ -6,7 +6,7 @@
 # repetitions, a 95 % interval across repetitions, and the number of
 # the REP x K folds in which the difference is positive.
 # ============================================================
-source(file.path(path.expand("~/Desktop/dinos"), "R/comun_modelado.R"))
+source(file.path(if (dir.exists("R")) "R" else ".", "comun_modelado.R"))
 suppressPackageStartupMessages({library(ranger); library(maxnet)})
 K <- 5; REP <- 10
 V_ALL <- c(GEO, TOPO, EXPO, ACC)
@@ -15,8 +15,8 @@ ajustar <- function(tr, te, resp, diseno) {
   wm <- { N <- nrow(tr); Dn <- sum(tr[[resp]])
           w <- tr[, .(n = .N, d = sum(get(resp))), by = uni]
           w[, Wmas := log(((d+0.5)/Dn)/((n-d+0.5)/(N-Dn)))]; setNames(w$Wmas, w$uni) }
-  tr[, woe_uni := apl(wm, uni)]; te[, woe_uni := apl(wm, uni)]
-  fondo <- if (diseno == "tgb") rbind(tr[pres == 1 & get(resp) == 0], tr[pres == 0][sample(.N, min(.N, 2000))])
+  te[, woe_uni := apl(wm, uni)]; tr[, woe_uni := woe_oof(tr, resp)]
+  fondo <- if (diseno == "tgb") rbind(tr[pres == 1 & get(resp) == 0 & pres_sin_era == 0], tr[pres == 0][sample(.N, min(.N, 2000))])
            else tr[get(resp) == 0][sample(.N, min(.N, N_FONDO))]
   ent <- rbind(tr[get(resp) == 1], fondo); y <- ent[[resp]]; set(ent, j = "pres", value = y)
   Xe <- as.data.frame(ent[, ..V_ALL]); Xt <- as.data.frame(te[, ..V_ALL])
@@ -36,7 +36,7 @@ for (dis in list(c("pres", "aleatorio", "National"), c("pres_mes", "tgb", "Mesoz
   for (r in 1:REP) { set.seed(r)
     for (k in 1:K) {
       resp <- dis[1]
-      tr <- D[fold != k][!(get(resp) == 1 & unidad_ignea)]; te <- D[fold == k]
+      tr <- D[fold != k][!(get(resp) == 1 & unidad_no_fosilifera)]; te <- D[fold == k]
       if (sum(te[[resp]]) < 3) next
       p <- ajustar(tr, te, resp, dis[2]); y <- te[[resp]]
       filas[[length(filas)+1]] <- rbindlist(lapply(names(p), function(m) data.table(

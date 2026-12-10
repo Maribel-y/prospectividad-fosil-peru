@@ -1,36 +1,36 @@
 # ============================================================
-# Covariable de exposición de roca a partir de Sentinel-2.
+# Rock exposure covariate from Sentinel-2.
 #
-# Fuente principal: percentil 90 anual de NDVI de Sentinel-2 (2021),
-# compuesto de ESA WorldCover a ~20 m (guiones 02b y 02c_conteos_mosaico).
-# Un píxel con NDVI p90 < 0,20 no alcanza cobertura vegetal apreciable
-# en ningún momento del año: es superficie persistentemente desnuda
-# (roca, regolito o sedimento suelto). A diferencia de la clase
-# "desnudo / vegetación escasa" de WorldCover, el criterio distingue el
-# afloramiento andino rodeado de pajonal estacional, que en época de
-# lluvias sí reverdece, y a 20 m resuelve afloramientos de decenas de
-# metros que a 74 m quedan diluidos en píxeles mixtos.
+# Main source: annual 90th percentile of Sentinel-2 NDVI (2021),
+# ESA WorldCover composite at ~20 m (scripts 02b and 02c_conteos_mosaico).
+# A pixel with NDVI p90 < 0.20 never reaches appreciable vegetation cover
+# at any time of the year: it is persistently bare surface
+# (rock, regolith or loose sediment). Unlike the WorldCover class
+# "bare / sparse vegetation", the criterion separates the
+# Andean outcrop surrounded by seasonal grassland, which does green up
+# in the rainy season, and at 20 m it resolves outcrops tens of
+# metres wide that are diluted in mixed pixels at 74 m.
 #
-# Del denominador se excluyen agua (80), nieve y hielo (70), zonas
-# urbanas (50) y manglar (95) según WorldCover 2021.
+# Water (80), snow and ice (70), urban areas (50) and mangrove (95)
+# are excluded from the denominator, following WorldCover 2021.
 #
-# Capas de salida (fracción 0-1 por celda de 2 km):
-#   exposicion      NDVI p90 < 0,20   (covariable del modelo)
-#   exposicion_015  NDVI p90 < 0,15   (sensibilidad al umbral)
-#   exposicion_025  NDVI p90 < 0,25   (sensibilidad al umbral)
-#   desnudo_wc      clase 60 de WorldCover (alternativa por clasificación)
+# Output layers (fraction 0-1 per 2 km cell):
+#   exposicion      NDVI p90 < 0.20   (model covariate)
+#   exposicion_015  NDVI p90 < 0.15   (threshold sensitivity)
+#   exposicion_025  NDVI p90 < 0.25   (threshold sensitivity)
+#   desnudo_wc      WorldCover class 60 (classification-based alternative)
 # ============================================================
 suppressPackageStartupMessages(library(terra))
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 g    <- rast(file.path(RUTA, "datos/procesados/grilla_2km.tif"))
 
-# ---- Sentinel-2: suma de conteos de todos los mosaicos ----------
+# ---- Sentinel-2: sum of counts over all tiles -------------------
 f <- list.files(file.path(RUTA, "datos/crudos/sentinel2_conteos"), "^conteos_.*\\.tif$", full.names = TRUE)
 cat("mosaicos con conteos:", length(f), "\n")
 tot <- NULL
 for (x in f) {
   y <- extend(rast(x), g$tierra)
-  y <- resample(y, g$tierra, method = "near")        # misma malla: solo alinea extensiones
+  y <- resample(y, g$tierra, method = "near")        # same grid: only aligns extents
   y <- subst(y, NA, 0)
   tot <- if (is.null(tot)) y else tot + y
 }
@@ -40,7 +40,7 @@ names(expo) <- c("exposicion", "exposicion_015", "exposicion_025")
 cat("celdas sin ningún píxel válido (lagos, glaciares):",
     global(tot$validos == 0 & !is.na(g$tierra), "sum", na.rm = TRUE)[[1]], "\n")
 
-# ---- WorldCover clase 60, como alternativa ----------------------
+# ---- WorldCover class 60, as an alternative ---------------------
 tmp <- file.path(tempdir(), "wc_bin"); dir.create(tmp, showWarnings = FALSE)
 bins <- vapply(list.files(file.path(RUTA, "datos/crudos/worldcover"), "_74m\\.tif$", full.names = TRUE),
   function(f) {

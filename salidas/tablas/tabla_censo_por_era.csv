@@ -1,4 +1,6 @@
-era,ocurrencias,N_2km
-Cenozoico,4216,309
-Mesozoico,1739,106
-Paleozoico,596,34
+estrato,GBIF,PBDB,ocurrencias,N_2km
+Cenozoico,1792,3481,5273,350
+Cuaternario,1274,759,2033,95
+Mesozoico,299,1715,2014,129
+Paleozoico,49,596,645,37
+Sin era,557,0,557,74

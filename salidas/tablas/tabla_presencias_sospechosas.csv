@@ -1,16 +1,32 @@
-celda,x,y,uni,era,amb
-262516,-455667.409941312,345367.682376007,Plutón Rushos,Cenozoico,Sin dato
-340522,-347625.306907614,121419.71139023,Batolito de la Costa,Mesozoico,Sin dato
-529935,-145546.558640883,-422453.932432371,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-530632,-143545.778955073,-424453.467887601,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-532027,-137543.439897646,-428452.538798061,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-532717,-149548.118012501,-430452.074253291,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-534812,-135542.660211836,-436450.680618982,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-549442,-107531.744610507,-478440.925178815,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-553626,-91525.5071240335,-490438.137910196,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-555708,-103530.185238889,-496436.744275886,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-559887,-97527.8461814612,-508433.957007267,Batolito de San Nicolás,Cenozoico,Sin dato
-562686,-67516.1508943229,-516432.098828188,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-584984,-15495.8790632831,-580417.233395553,Batolito de San Nicolás,Paleozoico_o_mas,Sin dato
-630330,196586.767632495,-710387.037985512,"Complejo Basal de la Costa - gneis, esquisto",Sin dato,Sin dato
-630348,232600.801977061,-710387.037985512,Batolito Atico Camaná,Paleozoico_o_mas,Sin dato
+celda,x,y,uni,motivo_no_fosilifera,era,amb
+176129,-621732.123863478,593310.078824545,Unidad Tamarindo,intrusivo,Mesozoico,Sin dato
+184482,-619731.344177668,569315.653361784,Depósito antropógeno,antropogenico,Cenozoico,Continental
+185174,-627734.462920905,567316.117906553,Depósito antropógeno,antropogenico,Cenozoico,Continental
+185864,-639739.141035761,565316.582451323,Depósito antropógeno,antropogenico,Cenozoico,Continental
+187242,-667750.05663709,561317.511540863,Depósito antropógeno,antropogenico,Cenozoico,Continental
+246469,-533697.817687872,391356.9978463,Depósito antropógeno,antropogenico,Cenozoico,Continental
+340522,-347625.306907614,121419.71139023,Batolito de la Costa,intrusivo,Mesozoico,Sin dato
+387250,-155550.457069929,-12549.1641101901,Complejo del Marañón,basamento_metamorfico,Cenozoico,Sin dato
+400521,-61513.8118368952,-50540.337759563,Unidad Manto,intrusivo,Cenozoico,Sin dato
+408152,-111533.303982126,-72535.2277670946,Complejo del Marañón,basamento_metamorfico,Cenozoico,Sin dato
+409530,-139544.219583455,-76534.2986775549,Depósito antropógeno,antropogenico,Cenozoico,Continental
+444382,-35503.6759213753,-176511.071439062,Complejo Metamórfico Huaytapallana,basamento_metamorfico,Cenozoico,Sin dato
+457526,-195566.050786113,-214502.245088435,Súper Unidad Santa Rosa,intrusivo,Mesozoico,Sin dato
+480510,-163553.575813166,-280486.91511103,Súper Unidad Patap,intrusivo,Mesozoico,Sin dato
+501422,-99528.6258672704,-340472.978767935,Súper Unidad Catahuasi,intrusivo,Cenozoico,Sin dato
+529935,-145546.558640883,-422453.932432371,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+530632,-143545.778955073,-424453.467887601,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+532027,-137543.439897646,-428452.538798061,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+532717,-149548.118012501,-430452.074253291,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+534812,-135542.660211836,-436450.680618982,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+553626,-91525.5071240335,-490438.137910196,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+554317,-101529.40555308,-492437.673365426,Complejo Basal de la Costa,basamento_metamorfico,Paleozoico_o_mas,Sin dato
+555708,-103530.185238889,-496436.744275886,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+559887,-97527.8461814612,-508433.957007267,Batolito de San Nicolás,intrusivo,Cenozoico,Sin dato
+562686,-67516.1508943229,-516432.098828188,Batolito de San Nicolás,intrusivo,Paleozoico_o_mas,Sin dato
+566865,-61513.8118368952,-528429.311559569,Complejo Basal de la Costa,basamento_metamorfico,Paleozoico_o_mas,Sin dato
+589165,-5491.98063423694,-592414.446126934,Complejo Basal de la Costa,basamento_metamorfico,Paleozoico_o_mas,Sin dato
+629632,192585.208260876,-708387.502530282,Complejo Basal de la Costa,basamento_metamorfico,Paleozoico_o_mas,Sin dato
+630330,196586.767632495,-710387.037985512,"Complejo Basal de la Costa - gneis, esquisto",basamento_metamorfico,Sin dato,Sin dato
+630348,232600.801977061,-710387.037985512,Batolito Atico Camaná,intrusivo,Paleozoico_o_mas,Sin dato
+631027,198587.547318304,-712386.573440743,Complejo Basal de la Costa,basamento_metamorfico,Paleozoico_o_mas,Sin dato

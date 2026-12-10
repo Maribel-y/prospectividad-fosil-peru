@@ -1,9 +1,9 @@
-# Diagnóstico de las ocurrencias que caen fuera del límite terrestre del Perú
+# Diagnosis of occurrences that fall outside the land boundary of Peru
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 
 pbdb <- fread(file.path(RUTA,"datos/crudos/pbdb_peru_2026-08-18.csv"))
-gbif <- fread(file.path(RUTA,"datos/crudos/gbif_peru.csv"))
+gbif <- fread(file.path(RUTA,"datos/crudos/gbif_peru.csv"), integer64 = "character")
 occ <- rbindlist(list(
   data.table(fuente="PBDB", id=as.character(pbdb$occurrence_no),
              lon=as.numeric(pbdb$lng), lat=as.numeric(pbdb$lat),
@@ -23,7 +23,7 @@ cat("Descartadas:", nrow(fuera), "\n\n")
 pf <- vect(fuera, geom=c("lon","lat"), crs="EPSG:4326")
 fuera[, dist_km := round(as.numeric(distance(pf, peru))/1000, 2)]
 
-# ¿En qué país caen?
+# Which country do they fall in?
 mundo <- geodata::world(path=file.path(RUTA,"datos/crudos"))
 ext <- extract(mundo, pf)
 fuera[, pais := ext[[2]]]

@@ -4,7 +4,7 @@
 # the departments that contribute most presences to each fold.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 R <- fread(file.path(RUTA, "salidas/tablas/tabla_metricas_por_pliegue.csv"))
 D <- fread(file.path(RUTA, "datos/procesados/tabla_modelado.csv"), select = c("celda","x","y","pres","fold"))
 dep <- project(readRDS(file.path(RUTA, "datos/crudos/gadm/gadm41_PER_1_pk.rds")),

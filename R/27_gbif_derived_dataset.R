@@ -7,7 +7,7 @@
 # Upload the output at https://www.gbif.org/derived-dataset/register
 # ============================================================
 suppressPackageStartupMessages(library(data.table))
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 raw <- fread(file.path(RUTA, "datos/crudos/gbif_peru.csv"),
              select = c("datasetKey", "decimalLongitude", "decimalLatitude"))
 fin <- unique(fread(file.path(RUTA, "datos/procesados/ocurrencias_final.csv"))[fuente == "GBIF", .(lon, lat)])

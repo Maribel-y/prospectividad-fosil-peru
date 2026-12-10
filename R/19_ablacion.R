@@ -11,7 +11,7 @@
 # desp_* = % of the top decile of each variant that is not in the top
 # decile of the proposed map (priority-set displacement).
 # ============================================================
-source(file.path(path.expand("~/Desktop/dinos"), "R/comun_modelado.R"))
+source(file.path(if (dir.exists("R")) "R" else ".", "comun_modelado.R"))
 K <- 5; REP <- 10
 filas <- list()
 for (r in 1:REP) {

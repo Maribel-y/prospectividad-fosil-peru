@@ -1,0 +1,9 @@
+indicador,valor
+"rho vías, mapa observacional (sin Cuaternario)",-0.58582014103991
+"rho vías, mapa neutralizado (sin Cuaternario)",0.0921170409826325
+"rho vías, mapa observacional (con Cuaternario)",-0.601851017961968
+"rho vías, mapa neutralizado (con Cuaternario)",0.0234733265497783
+"cambio del decil superior obs -> neu (sin Cuaternario, %)",43.6118848653668
+"cambio del decil superior obs -> neu (con Cuaternario, %)",36.5532823671423
+solape decil superior neutralizado sin vs con Cuaternario (%),65.9413785632486
+solape 1 % superior neutralizado sin vs con Cuaternario (%),79.9133395233674

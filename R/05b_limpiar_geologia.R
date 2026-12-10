@@ -1,14 +1,14 @@
 # ============================================================
-# Limpieza de la capa geológica combinada.
+# Cleaning of the combined geological layer.
 #
-# Al escribir un GeoTIFF multicapa con capas categóricas, las celdas sin
-# dato quedaron con el centinela entero de GDAL (-2147483648) en vez de
-# NoData, y R las leía como una categoría más (inflaba la cobertura al
-# 99,8 %). Aquí se convierten en ausencia real y el resultado se guarda
-# en formato nativo de terra (.grd), que conserva categorías y NA.
+# When a multilayer GeoTIFF with categorical layers was written, cells without
+# data kept the GDAL integer sentinel (-2147483648) instead of
+# NoData, and R read them as one more category (inflating coverage to
+# 99.8 %). Here they are converted to true missing values and the result is saved
+# in terra's native format (.grd), which keeps categories and NA.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 CENTINELA <- -2147483648
 
 r <- rast(file.path(RUTA,"datos/procesados/covar_geologia_2km.tif"))

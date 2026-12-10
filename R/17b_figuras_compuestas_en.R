@@ -1,10 +1,10 @@
 # ============================================================
-# Figuras compuestas en INGLÉS para la versión en inglés del manuscrito.
-# Mismo contenido que 17_figuras_compuestas.R; rótulos traducidos y
-# archivos con sufijo _en.
+# Composite figures in ENGLISH for the English version of the manuscript.
+# Same content as 17_figuras_compuestas.R; translated labels and
+# files with the _en suffix.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-source("R/00_config.R")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))
 peru <- limite_nacional()
 FIG <- file.path(RUTA, "salidas/figuras")
 g   <- rast(file.path(RUTA,"datos/procesados/grilla_2km.tif"))
@@ -39,7 +39,7 @@ mapa_decil <- function(r, paleta="YlOrRd", barra=TRUE, etiquetas=c("low","high")
   }
 }
 
-# ---- Lámina 1: inventario y diseño de validación ----------------
+# ---- Plate 1: inventory and validation design -------------------
 png(file.path(FIG,"comp1_datos_en.png"), width=2000, height=1350, res=210)
 par(mfrow=c(1,2), mar=c(0.5,0.5,3,0.5), oma=c(0,0,0,0))
 lienzo(); plot(peru, col="grey96", border="grey55", add=TRUE)
@@ -61,7 +61,7 @@ legend(xmin(e)-0.03*dx, ymin(e)+0.12*dy, bty="n", pch=15, cex=0.62, pt.cex=1.1,
 panel("(b)", "Spatial blocks of 100 km")
 dev.off(); cat("comp1_en lista\n")
 
-# ---- Lámina 2: modelo base y desempeño --------------------------
+# ---- Plate 2: baseline model and performance --------------------
 png(file.path(FIG,"comp2_modelo_en.png"), width=2100, height=1500, res=210)
 layout(matrix(c(1,2,1,3), nrow=2, byrow=TRUE), widths=c(1.05,1))
 par(mar=c(0.5,0.5,3,0.5))
@@ -86,7 +86,7 @@ barplot(rev(imp$Gain[1:8]), horiz=TRUE, names.arg=rev(nombres_en[imp$Feature[1:8
 panel("(c)", "Covariate importance")
 dev.off(); cat("comp2 lista\n")
 
-# ---- Lámina 3: el efecto del sesgo ------------------------------
+# ---- Plate 3: the effect of bias --------------------------------
 # (a) observational, (b) neutralised, (c) change in percentile rank
 # (neutralised - observational), (d) cells entering and leaving the top
 # decile. Figures in the caption are computed, not typed.
@@ -124,12 +124,12 @@ legend(xmin(e)-0.03*dx, ymin(e)+0.14*dy, bty="n", pch=15, cex=0.62, pt.cex=1.1, 
                 sprintf("Leaves when neutralised (%s)", fmt(sum(t_obs & !t_neu)))))
 panel("(d)", "Top-decile turnover")
 mtext(sprintf(paste("Correlation with distance to roads: %.2f in (a) versus %.2f in (b). %.1f %% of the top decile changes location,",
-                    "\nand the validated AUC of the corrected projection is %.3f lower (Table 6)."),
+                    "\nand the validated AUC of the corrected projection is %.3f lower (spatial blocks, 10 seeds)."),
               rho(D$prosp_nacional), rho(D$prospcorr_nacional), 100*mean(!t_obs[t_neu]), dAUC),
       side=1, outer=TRUE, line=1.2, cex=0.72, col="grey30")
 dev.off(); cat("comp3 lista\n")
 
-# ---- Lámina 4: prospectividad e incertidumbre -------------------
+# ---- Plate 4: prospectivity and uncertainty ---------------------
 png(file.path(FIG,"comp4_productos_en.png"), width=2000, height=1400, res=210)
 par(mfrow=c(1,2), mar=c(0.5,0.5,3,0.5))
 mapa_decil(r[["prospectividad_sin_sesgo"]])
@@ -139,10 +139,10 @@ mapa_decil(r[["incertidumbre"]], paleta="Blues", etiquetas=c("low","high"))
 panel("(b)", "Uncertainty between folds")
 dev.off(); cat("comp4 lista\n")
 
-# ---- Lámina 5: estratificación y priorización -------------------
-# Panel (b): la priorización que se recomienda en el texto, es decir,
-# la robusta a la constante de neutralización (guion 16) para el modelo
-# nacional, junto a la priorización del estrato mesozoico (guion 10).
+# ---- Plate 5: stratification and prioritisation -----------------
+# Panel (b): the prioritisation recommended in the text, i.e.
+# the one robust to the neutralisation constant (script 16) for the national
+# model, next to the prioritisation of the Mesozoic stratum (script 10).
 rm_  <- rast(file.path(RUTA,"datos/procesados/prospectividad_mesozoico.tif"))
 rob  <- fread(file.path(RUTA,"salidas/tablas/tabla_priorizacion_robusta.csv"))
 pm   <- fread(file.path(RUTA,"salidas/tablas/tabla_priorizacion_mesozoico.csv"))

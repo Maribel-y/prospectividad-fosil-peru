@@ -1,12 +1,12 @@
 # ============================================================
-# Riesgos 4 y 5 de la autorrevisión
-#  (4) ¿Depende el mapa del valor al que se fijan las covariables
-#      de accesibilidad al neutralizar el sesgo?
-#  (5) ¿Es estable entre pliegues el peso de evidencia por unidad?
+# Risks 4 and 5 of the self-review
+#  (4) Does the map depend on the value at which the accessibility
+#      covariates are fixed when the bias is neutralised?
+#  (5) Is the weight of evidence per unit stable across folds?
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra); library(xgboost)})
 set.seed(42)
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 D <- fread(file.path(RUTA,"datos/procesados/tabla_modelado.csv"))
 D[, era := factor(era)]; D[, amb := factor(amb)]
 K <- 5; N_FONDO <- 10000
@@ -18,7 +18,7 @@ woe_map <- function(tr){ N<-nrow(tr); Dn<-sum(tr$pres)
   setNames(w$Wmas,w$uni) }
 apl <- function(m,u){ v<-m[u]; fifelse(is.na(v),0,as.numeric(v)) }
 
-# ---------- (4) Sensibilidad a la constante ----------
+# ---------- (4) Sensitivity to the constant ----------
 fin <- readRDS(file.path(RUTA, "datos/procesados/modelo_final_nacional.rds"))   # script 10
 Df <- copy(D)[, woe_uni := apl(fin$woe, uni)]
 mfin <- fin$modelo
@@ -49,8 +49,8 @@ p_obs <- predict(mfin, xgb.DMatrix(model.matrix(FORM, Df)))
 cat("\nReferencia sin neutralizar: correlación con distancia a vías =",
     round(cor(p_obs, D$dist_vias_km, method="spearman"), 3), "\n")
 
-# ---------- (5) Estabilidad del WoE por unidad ----------
-mapas <- lapply(1:K, function(k) woe_map(D[fold!=k][!(pres==1 & unidad_ignea)]))
+# ---------- (5) Stability of unit WoE ----------
+mapas <- lapply(1:K, function(k) woe_map(D[fold!=k][!(pres==1 & unidad_no_fosilifera)]))
 comunes <- Reduce(intersect, lapply(mapas, names))
 M <- sapply(mapas, function(m) m[comunes])
 rownames(M) <- comunes

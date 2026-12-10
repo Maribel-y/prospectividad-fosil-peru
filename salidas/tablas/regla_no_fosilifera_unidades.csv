@@ -1,0 +1,2550 @@
+uni,tipo50k,frac_tipo,no_fosilifera,motivo_no_fosilifera,celdas
+Depósito antropógeno,sedimento,1,TRUE,antropogenico,543
+Depósito antropogénico,,,TRUE,antropogenico,3
+Complejo del Marañón,metamorfica,1,TRUE,basamento_metamorfico,2824
+Complejo Metamórfico Huaytapallana,metamorfica,1,TRUE,basamento_metamorfico,921
+Complejo Basal de la Costa,metamorfica,1,TRUE,basamento_metamorfico,855
+"Complejo del Marañón - esquisto, gneis",,,TRUE,basamento_metamorfico,843
+Complejo Iscaybamba,metamorfica,1,TRUE,basamento_metamorfico,634
+Complejo de Olmos - Unidad Salinas,metamorfica,1,TRUE,basamento_metamorfico,358
+Complejo Metamórfico Ollantaytambo,metamorfica,1,TRUE,basamento_metamorfico,347
+Complejo de Olmos - Unidad Salas,metamorfica,1,TRUE,basamento_metamorfico,321
+Complejo Marañón,metamorfica,1,TRUE,basamento_metamorfico,247
+Complejo del Mantaro,metamorfica,1,TRUE,basamento_metamorfico,210
+Complejo Metamórfico Pichari - Cielo Punku,metamorfica,1,TRUE,basamento_metamorfico,173
+Complejo Metamórfico Yanahuanca,metamorfica,1,TRUE,basamento_metamorfico,136
+Unidad Higuerón,metamorfica,1,TRUE,basamento_metamorfico,134
+Unidad Quebrada Cotrina,metamorfica,1,TRUE,basamento_metamorfico,123
+Complejo Metamórfico Sitabamba,metamorfica,1,TRUE,basamento_metamorfico,113
+Complejo Metamórfico de la Cordillera Oriental,metamorfica,1,TRUE,basamento_metamorfico,97
+Complejo de Olmos - Unidad Chimara,metamorfica,1,TRUE,basamento_metamorfico,86
+Complejo de Olmos - Unidad La Zunga,metamorfica,1,TRUE,basamento_metamorfico,84
+Complejo Metamórfico del Sira,metamorfica,1,TRUE,basamento_metamorfico,78
+Unidad Puesto Figueroa,metamorfica,1,TRUE,basamento_metamorfico,72
+Gneis Pomabamba,metamorfica,1,TRUE,basamento_metamorfico,59
+Complejo del Marañón - esquisto verdes,,,TRUE,basamento_metamorfico,58
+Complejo Metamórfico Marañón,metamorfica,1,TRUE,basamento_metamorfico,42
+Complejo del Marañón - gneis,,,TRUE,basamento_metamorfico,31
+Complejo de Olmos,metamorfica,1,TRUE,basamento_metamorfico,25
+Complejo metamórfico del Marañón,metamorfica,1,TRUE,basamento_metamorfico,17
+Complejo del Marañón - esquistos verdes,metamorfica,1,TRUE,basamento_metamorfico,16
+Unidad Los Ranchos,metamorfica,1,TRUE,basamento_metamorfico,15
+Complejo Metamórfico Charpa,metamorfica,1,TRUE,basamento_metamorfico,11
+"Complejo Basal de la Costa - Mollendo - gneis, granulita",,,TRUE,basamento_metamorfico,8
+Anfibolita,metamorfica,1,TRUE,basamento_metamorfico,5
+"Complejo Basal de la Costa - gneis, esquisto",,,TRUE,basamento_metamorfico,4
+Complejo Basal de la Costa - gneis,,,TRUE,basamento_metamorfico,3
+Complejo del Marañón - esquisto,,,TRUE,basamento_metamorfico,3
+"Complejo del Marañón - gneis, esquisto",,,TRUE,basamento_metamorfico,3
+"Complejo del Marañón - gneis, esquistos, metasedimentario",,,TRUE,basamento_metamorfico,3
+"Complejo del Marañón - filita, esquisto",,,TRUE,basamento_metamorfico,2
+"Gneis, esquisto",,,TRUE,basamento_metamorfico,2
+Unidad Sabanilla,metamorfica,1,TRUE,basamento_metamorfico,2
+Complejo Iscabaaba - micaesquistos,,,TRUE,basamento_metamorfico,1
+Complejo Matapalo,metamorfica,1,TRUE,basamento_metamorfico,1
+"Complejo del Marañón - gneis, esquistos",,,TRUE,basamento_metamorfico,1
+"Complejo metamórfico Pichari cielo Punku - granulitas, gneis",,,TRUE,basamento_metamorfico,1
+Súper Unidad Tiabaya,plutonica,1,TRUE,intrusivo,1281
+Súper Unidad Sacota,plutonica,1,TRUE,intrusivo,838
+Súper Unidad Santa Rosa,plutonica,0.99,TRUE,intrusivo,740
+Súper Unidad Jatun Huasi,plutonica,1,TRUE,intrusivo,497
+"Metal Palina - granito, tonalita",,,TRUE,intrusivo,492
+Plutón Cirialo,plutonica,1,TRUE,intrusivo,436
+Unidad Colquemarca,plutonica,1,TRUE,intrusivo,387
+Unidad Quiparacra,plutonica,1,TRUE,intrusivo,381
+Batolito Cordillera Blanca,plutonica,1,TRUE,intrusivo,338
+Súper Unidad Incahuasi,plutonica,1,TRUE,intrusivo,318
+Plutón Hatun Quico,plutonica,1,TRUE,intrusivo,270
+Batolito Cordillera del Cóndor - Plutón Picorana,plutonica,1,TRUE,intrusivo,267
+"Plutón Cocalita San Antonio - granodiorita, tonalita",,,TRUE,intrusivo,260
+Súper Unidad Pampahuasi,plutonica,1,TRUE,intrusivo,250
+Complejo Querobamba,plutonica,1,TRUE,intrusivo,247
+Súper Unidad Sacsamayo,plutonica,1,TRUE,intrusivo,218
+Súper Unidad Patap,plutonica,1,TRUE,intrusivo,215
+Súper Unidad Linga,plutonica,1,TRUE,intrusivo,212
+Batolito de San Nicolás,plutonica,1,TRUE,intrusivo,210
+Súper Unidad Pativilca,plutonica,1,TRUE,intrusivo,210
+Súper Unidad Yarabamba,plutonica,1,TRUE,intrusivo,209
+Unidad Ocobamba,plutonica,1,TRUE,intrusivo,201
+Unidad Rumipite,plutonica,0.811,TRUE,intrusivo,197
+Unidad Cotabambas,plutonica,1,TRUE,intrusivo,194
+Súper Unidad Punta Coles,plutonica,1,TRUE,intrusivo,185
+Unidad Progreso,plutonica,1,TRUE,intrusivo,184
+Súper Unidad Ilo,plutonica,1,TRUE,intrusivo,179
+Unidad Metal Palina,plutonica,1,TRUE,intrusivo,175
+Plutón Quilloc Mesapelada,plutonica,1,TRUE,intrusivo,165
+Súper Unidad Ventanillas Pariatoco,plutonica,1,TRUE,intrusivo,163
+Plutón Rushos,plutonica,1,TRUE,intrusivo,158
+Unidad Coasa,plutonica,1,TRUE,intrusivo,158
+Súper Unidad Jaqui,plutonica,1,TRUE,intrusivo,157
+Plutón Cocalito - San Antonio,plutonica,1,TRUE,intrusivo,153
+Sienogranito Huatziroke,plutonica,1,TRUE,intrusivo,152
+"Batolito de la Costa - Super Unidad Paccho - diorita, tonalita",,,TRUE,intrusivo,148
+Pluton Cachicoto,,,TRUE,intrusivo,146
+Súper Unidad Gollón - Callangate,plutonica,1,TRUE,intrusivo,142
+Unidad San Miguel Ongoy,plutonica,1,TRUE,intrusivo,132
+Batolito de la Costa - Super Unidad Puscao - monzogranito,,,TRUE,intrusivo,130
+Super Unidad Tingocancha,plutonica,1,TRUE,intrusivo,130
+"Batolito de la Costa - Super Unidad Santa Rosa - tonalita, granodiorita",,,TRUE,intrusivo,128
+Súper Unidad Monte Sarumo,plutonica,1,TRUE,intrusivo,128
+Súper Unidad San Ignacio,plutonico,0.875,TRUE,intrusivo,124
+Unidad Parco,plutonica,0.992,TRUE,intrusivo,123
+Súper Unidad Paltashaco,plutonica,0.607,TRUE,intrusivo,119
+Súper Unidad Pamparrumbe,plutonico,1,TRUE,intrusivo,117
+Súper Unidad Puscao,plutonica,1,TRUE,intrusivo,117
+Súper Unidad Catahuasi,plutonica,1,TRUE,intrusivo,113
+Granitoides Paucartambo,plutonica,1,TRUE,intrusivo,112
+Plutón Villa Azul,plutonica,1,TRUE,intrusivo,108
+Plutón Cahua,plutonica,1,TRUE,intrusivo,107
+Súper Unidad Toldopampa,plutonica,1,TRUE,intrusivo,105
+Unidad Pacaipampa,plutonico,1,TRUE,intrusivo,105
+Plutón Centinela,plutonica,0.957,TRUE,intrusivo,102
+Plutón Choquetacarpo,plutonica,1,TRUE,intrusivo,102
+Sienogranito San Ramon,plutonica,1,TRUE,intrusivo,101
+Unidad Carrizal,plutonica,0.9,TRUE,intrusivo,99
+Plutón Machupicchu,plutonica,1,TRUE,intrusivo,92
+Unidad Cadenas,plutonica,1,TRUE,intrusivo,92
+Súper Unidad Chala,plutonica,1,TRUE,intrusivo,91
+Unidad El Molino - Carrizal,plutonica,1,TRUE,intrusivo,91
+Unidad Manto,plutonica,1,TRUE,intrusivo,91
+Súper Unidad San Luis,plutonica,1,TRUE,intrusivo,86
+Plutón Cupisnique,plutonica,1,TRUE,intrusivo,81
+Plutón Huaura,plutonica,0.974,TRUE,intrusivo,79
+Plutón Sucllamachay,plutonica,1,TRUE,intrusivo,77
+Unidad Lambrama,plutonica,1,TRUE,intrusivo,76
+Plutón Pumarcana,plutonica,1,TRUE,intrusivo,73
+Unidad Penachi,plutonica,1,TRUE,intrusivo,72
+Batolito de la Costa,plutonica,1,TRUE,intrusivo,68
+Plutón Apocañajuay,plutonica,1,TRUE,intrusivo,68
+Plutón Monobamba,plutonica,1,TRUE,intrusivo,67
+Complejo Santa Rita,plutonica,1,TRUE,intrusivo,66
+Unidad San Gabán,plutonica,1,TRUE,intrusivo,66
+"Batolito de la Costa - Super Unidad Santa Rosa - Unidad Corralillo - tonalita, granodiorita",,,TRUE,intrusivo,64
+Plutón Patorumi Fortaleza,plutonica,0.923,TRUE,intrusivo,64
+Súper Unidad Cochahuasi,plutonica,1,TRUE,intrusivo,62
+Batolito de la Cordillera Blanca,plutonica,1,TRUE,intrusivo,61
+Plutón Abancay,plutonica,1,TRUE,intrusivo,61
+Unidad Tupe,plutonica,1,TRUE,intrusivo,57
+Plutón Chucuito,plutonica,1,TRUE,intrusivo,55
+Plutón Queroc,plutonica,1,TRUE,intrusivo,53
+Súper Unidad Amotapes,plutonica,1,TRUE,intrusivo,51
+Unidad Ayancocha,plutonica,1,TRUE,intrusivo,50
+Plutón Higueras,,,TRUE,intrusivo,49
+Putón Chungui,plutonica,1,TRUE,intrusivo,49
+Unidad Pamparrumbe,plutonica,1,TRUE,intrusivo,49
+Plutón Colque,plutonica,1,TRUE,intrusivo,48
+Plutón Oso,plutonica,1,TRUE,intrusivo,48
+Súper Unidad Las Lomas,plutonica,1,TRUE,intrusivo,48
+Súper Unidad Torrecillas,plutonica,1,TRUE,intrusivo,47
+Unidad Altamisa,plutonico,1,TRUE,intrusivo,47
+Unidad Sañayca,subvolcanica,0.673,TRUE,intrusivo,47
+Unidad Suyo,plutonica,0.981,TRUE,intrusivo,47
+Batolito Atico Camaná,plutonica,1,TRUE,intrusivo,46
+Plutón Huaylla Grande,plutonica,1,TRUE,intrusivo,46
+Unidad Aricoma,plutonica,1,TRUE,intrusivo,43
+Plutón Utcuyacu,plutonica,1,TRUE,intrusivo,42
+Unidad Tabaconas,plutonico,1,TRUE,intrusivo,41
+Super Unidad Carampayoc,plutonica,1,TRUE,intrusivo,39
+Súper Unidad Jecuán,plutonica,1,TRUE,intrusivo,39
+Plutón Salinas,plutonica,1,TRUE,intrusivo,38
+Unidad Acari,plutonica,1,TRUE,intrusivo,38
+Unidad Tembladera,plutonica,1,TRUE,intrusivo,38
+Batolito de la Costa - Super Unidad Santa Rosa - Unidad Huaricanga - tonalita,,,TRUE,intrusivo,37
+Unidad Limbani,plutonica,1,TRUE,intrusivo,37
+Diorita,plutonica,1,TRUE,intrusivo,36
+Súper Unidad Ica,plutonica,1,TRUE,intrusivo,36
+Súper Unidad Torconta,plutonica,1,TRUE,intrusivo,36
+Plutón Huayaunioc,plutonica,1,TRUE,intrusivo,35
+Unidad Llajua,plutonica,1,TRUE,intrusivo,35
+Unidad Salamanca,plutonica,1,TRUE,intrusivo,35
+Unidad Tucto,plutonica,1,TRUE,intrusivo,35
+Batolito de la Costa - Super Unidad San Jerónimo - monzogranito,,,TRUE,intrusivo,34
+Batolito de la Costa - Super Unidad Humaya - monzogranito,,,TRUE,intrusivo,32
+Batolito de la Costa - Super Unidad Sayán - monzogranito,,,TRUE,intrusivo,31
+Complejo Bella Unión,subvolcanica,1,TRUE,intrusivo,31
+Plutón Carrizal,plutonica,1,TRUE,intrusivo,31
+Plutón Choquezafra,plutonica,1,TRUE,intrusivo,31
+Plutón Huachocolpa,plutonica,1,TRUE,intrusivo,31
+Plutón Palta Cayán,plutonica,0.511,TRUE,intrusivo,31
+Gabro,,,TRUE,intrusivo,30
+Granitoide de Pan de Azúcar - Granodioritas Tonalitas,plutonica,0.636,TRUE,intrusivo,28
+Plutón Guaneros,subvolcanica,1,TRUE,intrusivo,27
+Plutón Siete Toldos,plutonica,1,TRUE,intrusivo,27
+Unidad Huachón,plutonica,1,TRUE,intrusivo,27
+Súper Unidad Médanos,plutonica,1,TRUE,intrusivo,26
+Plutón Conejaja,subvolcanica,1,TRUE,intrusivo,25
+Plutón Parag,plutonica,1,TRUE,intrusivo,25
+Unidad Totora,subvolcanica,0.635,TRUE,intrusivo,25
+Súper Unidad Paccho,plutonica,1,TRUE,intrusivo,24
+Unidad Turamarca,plutonica,1,TRUE,intrusivo,24
+Plutón San Juan,plutonica,1,TRUE,intrusivo,23
+Plutón Tinco,plutonica,1,TRUE,intrusivo,23
+Súper Unidad Paraíso,plutonica,1,TRUE,intrusivo,23
+Unidad Peñón,plutonica,1,TRUE,intrusivo,23
+Súper Unidad Challaviento,plutonica,1,TRUE,intrusivo,22
+Unidad Lagartos,plutonica,1,TRUE,intrusivo,22
+Unidad San Rafael,plutonica,1,TRUE,intrusivo,22
+Acarí - diorita,,,TRUE,intrusivo,21
+Plutón Alto Guitarras,plutonica,0.768,TRUE,intrusivo,21
+Plutón Surco,plutonica,1,TRUE,intrusivo,21
+Plutón Cayash,plutonica,1,TRUE,intrusivo,20
+Plutón Pacococha,plutonica,1,TRUE,intrusivo,20
+Plutón Yanacocha,plutonica,0.872,TRUE,intrusivo,20
+"Granito, granodiorita",,,TRUE,intrusivo,19
+Plutón Mariposa,plutonica,1,TRUE,intrusivo,19
+Unidad Ccasccabamba,plutonica,1,TRUE,intrusivo,19
+Plutón Capacsaya,plutonica,1,TRUE,intrusivo,18
+Súper Unidad Cohup,plutonica,1,TRUE,intrusivo,18
+Unidad Coyllurqui,plutonica,1,TRUE,intrusivo,18
+Unidad Haquira,plutonica,1,TRUE,intrusivo,18
+Unidad Lucumayo,plutonica,1,TRUE,intrusivo,18
+Unidad Tamarindo,plutonica,1,TRUE,intrusivo,18
+Monzogranito Salhuana,,,TRUE,intrusivo,17
+Plutón Mulachurco,plutonica,1,TRUE,intrusivo,17
+Plutón Palta Orjo Chico,plutonica,1,TRUE,intrusivo,17
+Súper Unidad Humaya,plutonica,1,TRUE,intrusivo,17
+Batolito de la Costa - Super Unidad Paccho - Diorita,,,TRUE,intrusivo,16
+Granodiorita,plutonica,1,TRUE,intrusivo,16
+Plutón Cobriza,plutonica,1,TRUE,intrusivo,16
+Plutón Higuerón,plutonica,1,TRUE,intrusivo,16
+Batolito de la Costa - Super Unidad La Mina - tonalita,,,TRUE,intrusivo,15
+Batolito de la Costa - Super Unidad Santa Rosa - Unidad Huampiu Piruroc - granodiorita,,,TRUE,intrusivo,15
+Plutón Cochabamba,plutonica,1,TRUE,intrusivo,15
+Plutón Millotingo,plutonica,1,TRUE,intrusivo,15
+Plutón Ranyac,plutonica,1,TRUE,intrusivo,15
+Plutón Suelloc,plutonica,1,TRUE,intrusivo,15
+Unidad Ollachea,plutonica,1,TRUE,intrusivo,15
+"Anfibolita, andesita",plutonica,1,TRUE,intrusivo,14
+Batolito de la Costa - Super Unidad Patap - gabrodiorita,,,TRUE,intrusivo,14
+Plutón Colquepucro,plutonica,1,TRUE,intrusivo,14
+Plutón Ingenio,plutonica,1,TRUE,intrusivo,14
+Unidad San Ramón,plutonica,1,TRUE,intrusivo,14
+Aynaca - granodiorita,,,TRUE,intrusivo,13
+Granito gneisificado,,,TRUE,intrusivo,13
+Súper Unidad Cahuish,plutonica,1,TRUE,intrusivo,13
+Unidad Piscacucho,plutonica,1,TRUE,intrusivo,13
+Batolito de la Costa - Super Unidad Puscao - Tumaray - monzogranito,,,TRUE,intrusivo,12
+Complejo Esquivel,plutonica,1,TRUE,intrusivo,12
+Granito de Tambo - Jahuay,plutonica,1,TRUE,intrusivo,12
+Plutón Azul Huanca,plutonica,1,TRUE,intrusivo,12
+Plutón Pumasillo,plutonica,1,TRUE,intrusivo,12
+Acos - tonalita,,,TRUE,intrusivo,11
+Plutón Queullacocha,plutonica,1,TRUE,intrusivo,11
+Unidad Llacaden,plutonica,1,TRUE,intrusivo,11
+Unidad Pucahuanca,plutonica,1,TRUE,intrusivo,11
+Batolito de la Costa - Lachay - monzogranito,,,TRUE,intrusivo,10
+Plutón Huayllapa,plutonica,1,TRUE,intrusivo,10
+Plutón Pampa Corral,plutonica,1,TRUE,intrusivo,10
+Plutón Pasaje,plutonica,1,TRUE,intrusivo,10
+Plutón Yanatile,plutonica,1,TRUE,intrusivo,10
+Unidad Malingas,plutonica,1,TRUE,intrusivo,10
+Unidad Playa Hermosa,plutonica,0.833,TRUE,intrusivo,10
+Plutón Huaccombra,plutonica,1,TRUE,intrusivo,9
+Plutón Marcapomacocha,plutonica,1,TRUE,intrusivo,9
+Super Unidad Santa Bárbara,plutonica,1,TRUE,intrusivo,9
+"Tonalita, granodiorita, diorita",,,TRUE,intrusivo,9
+"Batolito de la Costa - Super Unidad Paraíso - tonalita, diorita",,,TRUE,intrusivo,8
+Huantataya - monzogranito,,,TRUE,intrusivo,8
+Plutón Gompi,plutonica,1,TRUE,intrusivo,8
+Unidad Altamira,plutonica,1,TRUE,intrusivo,8
+Unidad Huasani,plutonica,1,TRUE,intrusivo,8
+Batolito de la Costa - Super Unidad Cañas - monzogranito,,,TRUE,intrusivo,7
+Batolito de la Costa - Super Unidad Santa Rosa - diorita,,,TRUE,intrusivo,7
+Plutón Acos,plutonica,1,TRUE,intrusivo,7
+Plutón Azapata,plutonica,1,TRUE,intrusivo,7
+Plutón Cotabambas,plutonica,1,TRUE,intrusivo,7
+Unidad Ojeacocha,plutonica,1,TRUE,intrusivo,7
+Unidad Querayoc,plutonica,1,TRUE,intrusivo,7
+Vilca - monzogranito,,,TRUE,intrusivo,7
+Batolito de la Costa - Super Unidad San Jerónimo - sienogranito,,,TRUE,intrusivo,6
+Batolito Ático-Camaná,plutonica,1,TRUE,intrusivo,6
+Dacita,plutonica,1,TRUE,intrusivo,6
+"Granito, sienogranito",plutonica,1,TRUE,intrusivo,6
+Intrusivo - Monzonita,plutonica,1,TRUE,intrusivo,6
+Plutón Granadilla,plutonica,1,TRUE,intrusivo,6
+Plutón Pre-Palta Cayán,plutonica,0.556,TRUE,intrusivo,6
+Plutón Tusini,plutonica,1,TRUE,intrusivo,6
+Plutón de Huanchay,plutonica,1,TRUE,intrusivo,6
+Súper Unidad Antamina,plutonica,0.739,TRUE,intrusivo,6
+Batolito de la Costa - Super Unidad Jecuán - granodiorita,,,TRUE,intrusivo,5
+Batolito de la Costa - Super Unidad Tiabaya - granodiorita,,,TRUE,intrusivo,5
+"Diorita, Granodiorita",,,TRUE,intrusivo,5
+Plutón Ayapata,plutonica,1,TRUE,intrusivo,5
+Plutón Limacjirca,plutonica,1,TRUE,intrusivo,5
+Plutón Pampa Hermosa,plutonica,1,TRUE,intrusivo,5
+Plutón Runtulla,subvolcanica,1,TRUE,intrusivo,5
+Unidad Surapata,subvolcanica,1,TRUE,intrusivo,5
+Unidad Tauromarca,plutonica,1,TRUE,intrusivo,5
+"Batolito Cordillera Blanca - granodiorita, tonalita",,,TRUE,intrusivo,4
+"Batolito de la Costa - Pacaybamba - tonalita, diorita",,,TRUE,intrusivo,4
+Batolito de la Costa - Super Unidad Linga - monzonita,,,TRUE,intrusivo,4
+"Batolito de la Costa - Super Unidad Tiabaya - granodiorita, tonalita",,,TRUE,intrusivo,4
+"Granodiorita, tonalia",plutonico,1,TRUE,intrusivo,4
+Monzonita Canaan,plutonica,1,TRUE,intrusivo,4
+Plutón Colca,plutonica,1,TRUE,intrusivo,4
+Plutón Huacapistana,plutonica,1,TRUE,intrusivo,4
+Plutón Huayaunioc - monzogranito rico en cuarzo,,,TRUE,intrusivo,4
+Plutón Ronatullo,plutonica,1,TRUE,intrusivo,4
+Pórfido riolítico,,,TRUE,intrusivo,4
+"Tonalita, granodiorita",plutonica,1,TRUE,intrusivo,4
+Unidad Huisoroque,plutonica,1,TRUE,intrusivo,4
+Batolito de la Costa - Super Unidad San Jerónimo - granito,,,TRUE,intrusivo,3
+Batolito de la Costa - Super Unidad Santa Rosa - monzogranito,,,TRUE,intrusivo,3
+Choquetacarpo - granito,,,TRUE,intrusivo,3
+Complejo Querobamba - granito,,,TRUE,intrusivo,3
+Granito,,,TRUE,intrusivo,3
+"Monzogranito, diorita",,,TRUE,intrusivo,3
+Plutón Bandurria,plutonica,1,TRUE,intrusivo,3
+Plutón Catalina,plutonica,0.955,TRUE,intrusivo,3
+Plutón Chaupiorjo,plutonica,1,TRUE,intrusivo,3
+Plutón Chupa,plutonica,1,TRUE,intrusivo,3
+Plutón Cruz Punta,subvolcanica,1,TRUE,intrusivo,3
+Plutón Huanchurina,plutonica,1,TRUE,intrusivo,3
+Plutón Jatunachachanan,subvolcanica,1,TRUE,intrusivo,3
+Plutón Paconcahua,subvolcanica,1,TRUE,intrusivo,3
+Plutón Pampachacra,plutonica,1,TRUE,intrusivo,3
+Plutón Pampacorral,plutonica,1,TRUE,intrusivo,3
+Plutón Sausales,plutonica,1,TRUE,intrusivo,3
+Plutón Sogopegan,plutonica,1,TRUE,intrusivo,3
+Plutón Solitaria,plutonica,1,TRUE,intrusivo,3
+Pórfido dacita,,,TRUE,intrusivo,3
+Stock Puncucolla,plutonica,1,TRUE,intrusivo,3
+"Suyo - granodiorita, tonalita",,,TRUE,intrusivo,3
+Tonalita - Granodiorita,plutonica,1,TRUE,intrusivo,3
+Unidad Cayán,plutonica,1,TRUE,intrusivo,3
+Unidad Ninahuisa,subvolcanica,1,TRUE,intrusivo,3
+Batolito Atico Camaná - diorita,,,TRUE,intrusivo,2
+Batolito Atico Camaná - granito,,,TRUE,intrusivo,2
+Batolito de San Nicolás - granodiorita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Ilo - diorita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Incahuasi - tonalita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Linga - granodiorita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Puscao - granodiorita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Santa Rosa - Purmacana - tonalita,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Santa Rosa - Unidad Corralillo - granito,,,TRUE,intrusivo,2
+Batolito de la Costa - Super Unidad Santa Rosa - granito,,,TRUE,intrusivo,2
+Choquezafra - granito,,,TRUE,intrusivo,2
+"Cirialo Concevidayoc Alto Kiteni - granito, granodiorita",,,TRUE,intrusivo,2
+Complejo Magmático Cerro Negro,subvolcanica,1,TRUE,intrusivo,2
+"Diorita, granodiorita",,,TRUE,intrusivo,2
+"La Raya - granito, granodiorita",,,TRUE,intrusivo,2
+"Pamparumbe - tonalita, diorita",,,TRUE,intrusivo,2
+Plutón Abuela,plutonica,1,TRUE,intrusivo,2
+Plutón Caldera Carabamba,plutonica,1,TRUE,intrusivo,2
+Plutón Carhuaso Punco,plutonica,1,TRUE,intrusivo,2
+Plutón Chanicocha,plutonica,1,TRUE,intrusivo,2
+Plutón Condorsenga,subvolcanica,0.857,TRUE,intrusivo,2
+Plutón Culebras,plutonica,1,TRUE,intrusivo,2
+Plutón Gitano,subvolcanica,1,TRUE,intrusivo,2
+Plutón Inhuacocha,subvolcanica,1,TRUE,intrusivo,2
+Plutón Sacallante - Monzonita,plutonica,1,TRUE,intrusivo,2
+Plutón Santa Eulalia,plutonica,1,TRUE,intrusivo,2
+Plutón Tuturane,subvolcanica,1,TRUE,intrusivo,2
+Plutón Yahuarcocha - Tonalita,plutonica,1,TRUE,intrusivo,2
+Stock Llacsa,hipabisal,1,TRUE,intrusivo,2
+Stock Raura,plutonica,1,TRUE,intrusivo,2
+Super Unidad San Ramón - Monzogranito,plutonica,1,TRUE,intrusivo,2
+Tonalita,plutonica,1,TRUE,intrusivo,2
+Unidad Cala Cala,subvolcanica,0.5,TRUE,intrusivo,2
+Unidad Cayo Orjo,subvolcanica,1,TRUE,intrusivo,2
+Unidad Colquemarca - Plutón Colquemarca - tonalita,,,TRUE,intrusivo,2
+Unidad Conguime,plutonica,1,TRUE,intrusivo,2
+Unidad Huachon,plutonica,1,TRUE,intrusivo,2
+Ambar - tonalita,,,TRUE,intrusivo,1
+Ampituna - granito,,,TRUE,intrusivo,1
+Aplita San Ramón,plutonica,1,TRUE,intrusivo,1
+Batolito San Nicolás - monzogranito,,,TRUE,intrusivo,1
+Batolito Villa Azul - San Miguel - granito,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Incahuasi - granodiorita,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Incahuasi - microdiorita,,,TRUE,intrusivo,1
+"Batolito de la Costa - Super Unidad Incahuasi - tonalita, granodiorita",,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Linga - monzodiorita,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Pampahuasi - diorita,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Pampahuasi - tonalita,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Santa Rosa - Nepeña - monzogranito,,,TRUE,intrusivo,1
+Batolito de la Costa - Super Unidad Tiabaya - diorita,,,TRUE,intrusivo,1
+Batolito de la Costa - Unidad Cayán - tonalita,,,TRUE,intrusivo,1
+"Batolito de la Costa - Unidad Tupe - granodiorita, tonalita",,,TRUE,intrusivo,1
+Carrizal - cuarzomonzogranito,,,TRUE,intrusivo,1
+Cayash - diorita,,,TRUE,intrusivo,1
+Ccasccabamba - diorita,,,TRUE,intrusivo,1
+Complejo Querobamba - monzogranito,,,TRUE,intrusivo,1
+Complejo de domos Pariamachay - Dacita,subvolcanica,1,TRUE,intrusivo,1
+Diorita Solitaria,plutonica,1,TRUE,intrusivo,1
+Dique metavolcánico,dique,1,TRUE,intrusivo,1
+Domo volcánico Santa Bárbara de Carhuacayan,plutonica,1,TRUE,intrusivo,1
+Dunita,,,TRUE,intrusivo,1
+Formación Apacheta - Evento superior 4,subvolcanica,1,TRUE,intrusivo,1
+"Granodiorita, monzogranito",,,TRUE,intrusivo,1
+Hatun Quico - granito,,,TRUE,intrusivo,1
+Monzogranito,plutonica,1,TRUE,intrusivo,1
+Monzonita,,,TRUE,intrusivo,1
+Ollachea - sienita,,,TRUE,intrusivo,1
+Plutón Antamina,plutonica,1,TRUE,intrusivo,1
+Plutón Calayoc,plutonica,1,TRUE,intrusivo,1
+Plutón Carachupa,plutonica,1,TRUE,intrusivo,1
+Plutón Caranpa,plutonica,1,TRUE,intrusivo,1
+Plutón Changui - granito,,,TRUE,intrusivo,1
+Plutón Chonta,plutonica,1,TRUE,intrusivo,1
+Plutón Colcabamba,plutonica,1,TRUE,intrusivo,1
+Plutón Corahuacra,plutonica,1,TRUE,intrusivo,1
+Plutón Coy Coy,plutonica,1,TRUE,intrusivo,1
+Plutón Jabanillos,plutonica,1,TRUE,intrusivo,1
+Plutón Limón Verde,plutonica,1,TRUE,intrusivo,1
+Plutón Mal Paso,subvolcanica,1,TRUE,intrusivo,1
+Plutón Molles,subvolcanica,1,TRUE,intrusivo,1
+Plutón Pampa Hermosa - granito,,,TRUE,intrusivo,1
+Plutón Potrero,plutonica,0.667,TRUE,intrusivo,1
+Plutón Pucará,plutonica,1,TRUE,intrusivo,1
+Plutón Pucayacu - Andesita,subvolcanica,1,TRUE,intrusivo,1
+Plutón San José,plutonica,1,TRUE,intrusivo,1
+Plutón San Pedro,plutonica,1,TRUE,intrusivo,1
+Plutón Santa Bárbara de Carhuacayán,plutonica,1,TRUE,intrusivo,1
+Plutón Sumariohuasi,plutonica,1,TRUE,intrusivo,1
+Plutón Tornamesa,,,TRUE,intrusivo,1
+Plutón Versalles,plutonica,1,TRUE,intrusivo,1
+Plutón Yanico,plutonica,1,TRUE,intrusivo,1
+Plutón Yumpag,subvolcanica,1,TRUE,intrusivo,1
+Purgatorio - monzogranito,,,TRUE,intrusivo,1
+"Quilloc Mesapelada - granito, granodiorita",,,TRUE,intrusivo,1
+Ramyoc - monzogranito,,,TRUE,intrusivo,1
+Ronatullo - tonalita,,,TRUE,intrusivo,1
+San Antonio - granito,,,TRUE,intrusivo,1
+Sienita,plutonica,1,TRUE,intrusivo,1
+Stock Antapata,hipabisal,1,TRUE,intrusivo,1
+Stock Mirgas,plutonica,1,TRUE,intrusivo,1
+Stock Rondoni,plutonica,1,TRUE,intrusivo,1
+Stock San Cristóbal,subvolcanica,1,TRUE,intrusivo,1
+Superunidad San Ignacio,plutonica,1,TRUE,intrusivo,1
+Tarma - granodiorita,,,TRUE,intrusivo,1
+Unidad Ancara,subvolcanica,1,TRUE,intrusivo,1
+Unidad Anta,subvolcanica,1,TRUE,intrusivo,1
+Unidad Cocas,subvolcanica,1,TRUE,intrusivo,1
+Unidad Condoriquiña,plutonica,1,TRUE,intrusivo,1
+Unidad Huanchuacaca,subvolcanica,1,TRUE,intrusivo,1
+Unidad Millacase,subvolcanica,1,TRUE,intrusivo,1
+Unidad Ocobamba - Plutón Anchaca - cuarzodiorita,,,TRUE,intrusivo,1
+Unidad Ocobamba - Plutón Huayllacocha - tonalita,,,TRUE,intrusivo,1
+Unidad Tingo Grande,plutonica,1,TRUE,intrusivo,1
+Unidad Tontoquere,subvolcanica,1,TRUE,intrusivo,1
+Unidad Yachata,subvolcanica,1,TRUE,intrusivo,1
+Unidad Yurac Apacheta,plutonica,1,TRUE,intrusivo,1
+Yanico - granodiorita,,,TRUE,intrusivo,1
+Depósito aluvial,sedimento,1,FALSE,,44248
+Formación Pebas,,,FALSE,,20562
+Formación Ipururo,sedimentaria,1,FALSE,,17215
+Formación Nauta - Miembro inferior,,,FALSE,,11389
+Formación Chambira,sedimentaria,1,FALSE,,9531
+Formación Ipururo - Miembro medio,,,FALSE,,7065
+Formación Madre de Dios - Miembro inferior,sedimentaria,1,FALSE,,6616
+Formación Ucamara,,,FALSE,,6321
+Formación Nauta - Miembro superior,,,FALSE,,5374
+Formación Madre de Dios - Miembro superior,sedimentaria,1,FALSE,,5198
+Formación Ucayali,sedimentaria,1,FALSE,,5129
+Depósito fluvial,sedimento,1,FALSE,,4563
+Depósito eólico,sedimento,1,FALSE,,4507
+Formación Yahuarango,sedimentaria,1,FALSE,,4217
+Formación Ipururo - Miembro inferior,,,FALSE,,3761
+Depósito biogénico,sedimento,1,FALSE,,3535
+Sin denominación,,0.561,FALSE,,3532
+Grupo San José,metasedimentaria,0.643,FALSE,,3352
+Formación Saramiriza,sedimentaria,1,FALSE,,3332
+"Depósito glaciar, fluvial",sedimento,1,FALSE,,3153
+Formación Sarayaquillo,sedimentaria,1,FALSE,,3046
+Formación Chonta,sedimentaria,1,FALSE,,3027
+Grupo Copacabana,sedimentaria,0.999,FALSE,,2867
+Formación Sandia,sedimentaria,0.675,FALSE,,2546
+Depósito glaciar,sedimento,1,FALSE,,2514
+Formación Mainique,sedimentaria,1,FALSE,,2212
+Grupo Cabanillas,metasedimentaria,1,FALSE,,2067
+Grupo Mitu,volcanosedimentaria,0.959,FALSE,,1850
+Formación Madre de Dios,,,FALSE,,1849
+Río,sedimento,1,FALSE,,1849
+Formación Ananea,sedimentaria,0.753,FALSE,,1787
+Formación Madre de Dios - Miembro Superior,sedimentaria,1,FALSE,,1730
+NN,,0.617,FALSE,,1711
+Grupo Ambo,sedimentaria,1,FALSE,,1646
+Grupo Pucará - Formación Chambará,sedimentaria,1,FALSE,,1583
+Grupo Oriente - Formación Cushabatay,sedimentaria,1,FALSE,,1477
+Grupo Goyllarisquizga,sedimentaria,1,FALSE,,1467
+Grupo Pucará,sedimentaria,1,FALSE,,1372
+Grupo Oriente - Formación Agua Caliente,sedimentaria,1,FALSE,,1293
+Grupo Tarma,sedimentaria,0.987,FALSE,,1286
+Formación Millo,sedimentaria,0.895,FALSE,,1190
+Formación Oyotún,volcanosedimentaria,0.929,FALSE,,1144
+Grupo Goyllarisquizga - Formación Carhuaz,sedimentaria,1,FALSE,,1128
+Formación Moquegua - Miembro Superior,sedimentaria,0.888,FALSE,,1009
+Grupo Yura - Formación Labra,sedimentaria,1,FALSE,,1002
+Formación Chúlec,sedimentaria,0.998,FALSE,,1000
+Formación Vivian,sedimentaria,1,FALSE,,974
+Grupo Pucará - Formación Condorsinga,sedimentaria,1,FALSE,,930
+Depósito coluvial,sedimento,1,FALSE,,921
+Grupo Goyllarisquizga - Formación Chimú,sedimentaria,1,FALSE,,920
+Grupo Oriente,sedimentaria,1,FALSE,,892
+Grupo Pulluicana,sedimentaria,1,FALSE,,832
+Grupo Yura - Formación Hualhuani,sedimentaria,1,FALSE,,795
+Formación Madre de Dios - Miembro Inferior,sedimentaria,1,FALSE,,729
+Sin dato,,,FALSE,,700
+"Depósito aluvial, fluvial",sedimento,1,FALSE,,669
+Depósito lacustrino,sedimento,1,FALSE,,642
+Formación Jumasha,sedimentaria,1,FALSE,,596
+Laguna,,,FALSE,,585
+Formación Vilquechico,sedimentaria,1,FALSE,,581
+Formación Arcurquina,sedimentaria,1,FALSE,,568
+Grupo Pucará - Formación Aramachay,sedimentaria,1,FALSE,,549
+Depósito residual,sedimento,1,FALSE,,546
+Formación Huaylillas - Miembro Superior,volcanosedimentaria,0.927,FALSE,,516
+Formación Pisco,sedimentaria,1,FALSE,,512
+Formación Castrovirreyna - Miembro Medio,volcanosedimentaria,1,FALSE,,507
+Formación Oyón,sedimentaria,1,FALSE,,490
+Grupo Casma - Formación Quilmaná,volcanosedimentaria,1,FALSE,,489
+Formación Huancané,sedimentaria,1,FALSE,,465
+Formación Ayabacas,sedimentaria,1,FALSE,,456
+Formación Capillune,volcanosedimentaria,1,FALSE,,434
+Grupo Goyllarisquizga - Formación Farrat,sedimentaria,1,FALSE,,433
+Formación Castrovirreyna - Miembro Inferior,volcanosedimentaria,1,FALSE,,418
+Grupo Mitu - Miembro Sedimentario,sedimentaria,1,FALSE,,417
+Grupo Maure,volcanosedimentaria,1,FALSE,,411
+Formación Yahuarango - Miembro Inferior,sedimentaria,1,FALSE,,407
+Grupo Oriente - Formación Raya,sedimentaria,1,FALSE,,400
+Formación Pariatambo,sedimentaria,0.997,FALSE,,387
+Formación Celendín,sedimentaria,1,FALSE,,385
+"Grupo Tarma, Copacabana",sedimentaria,1,FALSE,,373
+Grupo Tacaza - Formación Orcopampa,volcanica,0.797,FALSE,,371
+Grupo Calipuy,volcanica,1,FALSE,,362
+Grupo Chicama - Formación Sapotal,sedimentaria,1,FALSE,,359
+Grupo Chicama - Formación Tinajones,sedimentaria,0.511,FALSE,,359
+Grupo Mitu - Miembro Volcánico,volcanosedimentaria,1,FALSE,,359
+Grupo Huayabamba,sedimentaria,1,FALSE,,355
+Grupo Maure - Miembro Inferior,volcanosedimentaria,1,FALSE,,347
+Centro Volcánico Parinacochas - Evento 1,volcanica,1,FALSE,,342
+Grupo Rímac,volcanosedimentaria,1,FALSE,,342
+Formación Huaylillas,volcanosedimentaria,0.599,FALSE,,334
+Formación Oyón - Miembro inferior,sedimentaria,1,FALSE,,334
+Grupo Ambo - Formación Lavasén,volcanica,1,FALSE,,331
+Formación Huaylillas - Miembro Medio,volcanosedimentaria,0.877,FALSE,,326
+Formación Río Picha,sedimentaria,1,FALSE,,323
+Formación Tablazo Talara,sedimentaria,1,FALSE,,323
+Formación Yauri - Miembro superior,volcanosedimentaria,1,FALSE,,321
+Formación Macno,metamorfica,0.608,FALSE,,319
+Formación Arcurquina - Miembro inferior,sedimentaria,1,FALSE,,313
+Formación Azángaro,sedimentaria,1,FALSE,,309
+Grupo Yura - Formación Cachios,sedimentaria,1,FALSE,,300
+Formación Yahuarango - Miembro Superior,sedimentaria,1,FALSE,,299
+Grupo San Jerónimo - Formación Kayra,sedimentaria,1,FALSE,,298
+Formación Contaya,sedimentaria,1,FALSE,,285
+Formación Ichocollo,volcanosedimentaria,1,FALSE,,282
+Formación San Lorenzo,volcanosedimentaria,1,FALSE,,282
+Formación Nieva,sedimentaria,1,FALSE,,279
+Formación La Bocana - Miembro Medio,volcanosedimentaria,1,FALSE,,271
+Formación Anta - Miembro 2,volcanosedimentaria,1,FALSE,,269
+Formación Ene,sedimentaria,1,FALSE,,269
+Formación Sacsaquero,volcanosedimentaria,0.881,FALSE,,262
+Formación Sotillo,volcanosedimentaria,1,FALSE,,261
+Formación Alpabamba - Miembro Sombrero Orcco,volcanica,1,FALSE,,257
+Formación Casapalca,sedimentaria,1,FALSE,,255
+Formación Auzangate,sedimentaria,1,FALSE,,254
+Formación Pozo,sedimentaria,1,FALSE,,252
+Formación Murco,sedimentaria,1,FALSE,,249
+Grupo Quilquiñán,sedimentaria,1,FALSE,,249
+Depósito aluvial 2,sedimento,1,FALSE,,248
+Formación Arcurquina - Miembro Medio,sedimentaria,1,FALSE,,240
+Formación La Bocana - Miembro Superior,volcanosedimentaria,1,FALSE,,240
+Formación Huaylillas - Miembro Inferior,volcanosedimentaria,0.925,FALSE,,238
+Formación Moquegua - Miembro Inferior,sedimentaria,0.701,FALSE,,236
+Grupo Talara,sedimentaria,1,FALSE,,235
+Formación Tantará,volcanosedimentaria,0.975,FALSE,,234
+Formación Iquitos,,,FALSE,,233
+Formación Sencca,volcanosedimentaria,0.875,FALSE,,231
+Formación Caudalosa - Miembro Inferior,volcanosedimentaria,0.894,FALSE,,224
+Grupo Toquepala - Formación Quellaveco - Miembro Samanape,volcanosedimentaria,1,FALSE,,220
+Formación Llama - Miembro Aragoto,volcanosedimentaria,0.978,FALSE,,217
+Formación Cachiyacu - Huchpayacu,sedimentaria,1,FALSE,,212
+Grupo Yura - Formación Puente,sedimentaria,1,FALSE,,210
+Formación Viluyo,sedimentaria,1,FALSE,,205
+Grupo Chicama - Formación Punta Moreno,sedimentaria,1,FALSE,,204
+Formación Marañón,,,FALSE,,202
+"Formación Chúlec, Pariatambo",sedimentaria,1,FALSE,,201
+Grupo Tacaza - Miembro 2,volcanosedimentaria,1,FALSE,,201
+Grupo Tacaza - Formación Llallahui,volcanosedimentaria,1,FALSE,,196
+Grupo Toquepala - Formación Matalaque,volcanosedimentaria,1,FALSE,,196
+Formación Socosani,sedimentaria,1,FALSE,,194
+Formación Jumasha - Miembro 2,sedimentaria,1,FALSE,,193
+Formación Cajamarca,sedimentaria,1,FALSE,,188
+Formación Moquegua,sedimentaria,0.973,FALSE,,188
+Centro Volcánico Cailloma - Evento 2,volcanica,1,FALSE,,187
+Formación Sacsaquero - Miembro Inferior,volcanosedimentaria,1,FALSE,,187
+Formación Anta - Miembro 1,volcanosedimentaria,1,FALSE,,186
+Formación Maras,sedimentaria,1,FALSE,,186
+Grupo Barroso - Miembro inferior,volcanica,1,FALSE,,186
+Depósito aluvial 1,sedimento,1,FALSE,,180
+Formación Cerro Negro,metasedimentaria,1,FALSE,,180
+Grupo Mitu - Miembro Inferior,volcanosedimentaria,0.933,FALSE,,180
+Grupo Mitu - Miembro Superior,volcanosedimentaria,0.758,FALSE,,180
+Centro Volcánico Nasca - Evento 9,volcanica,1,FALSE,,178
+Formación Alpabamba - Miembro Nahua Alta,volcanica,1,FALSE,,178
+Formación Tamborapa,sedimentaria,1,FALSE,,178
+Grupo Goyllarisquizga - Formación Santa,sedimentaria,1,FALSE,,177
+Formación Caudalosa - Miembro Medio,volcanosedimentaria,0.795,FALSE,,172
+Depósito marino,sedimento,1,FALSE,,171
+Formación Tres Lagunas,volcanosedimentaria,1,FALSE,,169
+Grupo Casma - Formación Huarmey - Miembro Medio,volcanosedimentaria,1,FALSE,,169
+Grupo Yura - Formación Gramadal,sedimentaria,1,FALSE,,169
+Formación Alpabamba - Miembro Atumpuco,volcanosedimentaria,0.568,FALSE,,167
+Formación Chocolate,volcanosedimentaria,0.545,FALSE,,166
+Grupo Puno - Formación Muñani,sedimentaria,1,FALSE,,164
+Grupo Chicama - Formación Tinajones - Miembro Superior,sedimentaria,1,FALSE,,160
+Grupo Maure - Formación Quemillone,volcanosedimentaria,1,FALSE,,160
+Formación Tablazo Máncora,sedimentaria,1,FALSE,,157
+Formación Verdún,sedimentaria,1,FALSE,,157
+Formación Millotingo - Miembro 1,volcanica,0.987,FALSE,,156
+Formación Chonta - Miembro Inferior,sedimentaria,1,FALSE,,155
+Formación Río Grande,sedimentaria,0.68,FALSE,,155
+Complejo Volcánico Andahua - Evento 2,volcanica,1,FALSE,,153
+Formacion Ipururo- Miembro Superior,sedimentaria,1,FALSE,,151
+Formación Tantará - Miembro inferior,volcanosedimentaria,1,FALSE,,149
+Centro Volcánico Tauromarca - Evento 2,volcanica,1,FALSE,,145
+Formación Huarochirí,volcanosedimentaria,0.711,FALSE,,144
+Formación Tumbes,sedimentaria,1,FALSE,,143
+Grupo Casma - Formación Chilca,volcanosedimentaria,1,FALSE,,143
+Grupo Tacaza - Formación Carayccasa,volcanosedimentaria,1,FALSE,,143
+Grupo Tacaza - Formación Pichu - Miembro Inferior,volcanosedimentaria,1,FALSE,,143
+Formación Cañete,volcanosedimentaria,0.957,FALSE,,139
+Formación Sacsaquero - Miembro 2,volcanosedimentaria,1,FALSE,,139
+Formación Vilquechico - Miembro Inferior,sedimentaria,1,FALSE,,139
+Centro Volcánico Nasca - Evento 2,volcanica,1,FALSE,,137
+Formación Salinas,sedimentaria,1,FALSE,,137
+Formación Chambará,sedimentaria,1,FALSE,,133
+Grupo Casma - Formación Huarmey - Miembro Inferior,volcanosedimentaria,1,FALSE,,133
+Grupo Barroso - Miembro superior,volcanica,1,FALSE,,132
+Grupo Pulluicana - Formación Mujarrún,sedimentaria,1,FALSE,,131
+Grupo Maure - Miembro Superior,volcanosedimentaria,1,FALSE,,130
+Formación Llama - Miembro Espindola,volcanosedimentaria,0.929,FALSE,,129
+Grupo Tacaza - Miembro 5,volcanosedimentaria,1,FALSE,,129
+Formación Arcurquina - Miembro superior,sedimentaria,1,FALSE,,128
+Formación Chonta - Miembro Superior,sedimentaria,1,FALSE,,127
+Formación La Merced,sedimentaria,1,FALSE,,127
+Formación Río Grande - Miembro 1,volcanosedimentaria,1,FALSE,,127
+Centro Volcánico Nasca - Evento 4,volcanica,1,FALSE,,126
+Formación Tablazo Lobitos,sedimentaria,1,FALSE,,125
+Centro Volcánico Yacotingo,volcanica,1,FALSE,,121
+Formación Confital,volcanica,1,FALSE,,121
+"Formación Inca, Chúlec",sedimentaria,1,FALSE,,120
+Formación Casapalca - Miembro Inferior,sedimentaria,1,FALSE,,118
+Formación Casapalca - Miembro Medio,sedimentaria,1,FALSE,,117
+Grupo Casma - Formación Junco,volcanosedimentaria,1,FALSE,,117
+Formación Inca,sedimentaria,1,FALSE,,116
+Formación Chota,sedimentaria,0.974,FALSE,,115
+Grupo Pulluicana - Formación Yumagual,sedimentaria,1,FALSE,,115
+Complejo Fisural Barroso - Evento 4,volcanica,1,FALSE,,113
+Centro Volcánico Portugueza - Evento 3,volcanica,1,FALSE,,112
+Formación Muni,sedimentaria,1,FALSE,,112
+Centro Volcánico Carhuarazo - Evento 2,volcanica,1,FALSE,,111
+Grupo Tacaza - Formación Huilacollo,volcanosedimentaria,1,FALSE,,110
+Grupo Tacaza - Formación Pichu - Miembro Superior,volcanosedimentaria,1,FALSE,,108
+Grupo Casma - Formación Quilmaná - Miembro Inferior,volcanosedimentaria,1,FALSE,,107
+Centro Volcánico Tutayac Orcco - Evento 1,volcanica,1,FALSE,,106
+Arco Volcánico Barroso - Centro Volcánico Bencasi - Evento 1,volcanica,1,FALSE,,105
+Centro Volcánico Nasca - Evento 1,volcanica,1,FALSE,,105
+Formación Cushabatay,sedimentaria,1,FALSE,,105
+Centro Volcánico Pumaranra - Evento 1,volcanica,1,FALSE,,104
+"Formación Cachiyacu, Ushpayacu, Yahuarango",sedimentaria,1,FALSE,,104
+Formación Colqui,volcanosedimentaria,0.985,FALSE,,104
+Formación Jumasha - Miembro 1,sedimentaria,1,FALSE,,102
+Grupo Toquepala - Formación Huaracane - Miembro 1,volcanosedimentaria,1,FALSE,,100
+Formación Anta - Miembro 3,volcanosedimentaria,0.958,FALSE,,99
+Formación Lloclla - Miembro 2,sedimentaria,1,FALSE,,99
+Formación Sacsaquero - Miembro 3,volcanosedimentaria,1,FALSE,,99
+Centro Volcánico Carabamba - Evento 2,volcanica,1,FALSE,,98
+Formación Caudalosa,volcanosedimentaria,1,FALSE,,98
+Grupo Tacaza - Formación Pichu - Miembro Medio,volcanosedimentaria,1,FALSE,,98
+Complejo Volcánico Andahua - Evento 1,volcanica,1,FALSE,,97
+Centro Volcánico Andamarca - Evento 2,volcanica,1,FALSE,,96
+Centro Volcánico Cañariaco - Evento 2,volcanica,1,FALSE,,94
+Formación Quenamari - Miembro Chacacuniza,volcanosedimentaria,1,FALSE,,94
+Formación Quenamari - Miembro Sapanuta,volcanosedimentaria,1,FALSE,,93
+Formación Guaneros,volcanosedimentaria,1,FALSE,,91
+Formación Guaneros - Miembro Inferior,volcanosedimentaria,1,FALSE,,91
+Centro Volcánico Antarazo - Evento 1,volcanica,1,FALSE,,90
+Formación Añashuayco,volcanica,1,FALSE,,90
+Formación Río Seco,metasedimentaria,1,FALSE,,90
+Grupo Barroso - Miembro superior 1,volcanica,1,FALSE,,90
+Grupo Tacaza,volcanosedimentaria,1,FALSE,,90
+Formación Agua Caliente,,,FALSE,,86
+Formación Jeroc,sedimentaria,1,FALSE,,86
+Grupo Los Choros - Formación Yumaque,sedimentaria,1,FALSE,,86
+Formación Bellavista,sedimentaria,1,FALSE,,84
+Grupo Chicama - Formación Tinajones- Miembro Inferior,sedimentaria,1,FALSE,,84
+Grupo Copacabana - Miembro Inferior,sedimentaria,1,FALSE,,84
+Formación Chilcatay,sedimentaria,1,FALSE,,83
+Centro Volcánico Huarmaca - Evento 2,volcanica,1,FALSE,,82
+Formación Cancao,sedimentaria,1,FALSE,,82
+Formación Jumasha - Miembro 3,sedimentaria,1,FALSE,,82
+Formación Heath,sedimentaria,1,FALSE,,81
+Formación Huaranguillo - Miembro Medio,volcanosedimentaria,1,FALSE,,81
+Formación Tocache,sedimentaria,1,FALSE,,81
+Grupo Copa Sombrero - Formación Jahuay Negro - Miembro Chapangos,sedimentaria,1,FALSE,,81
+Grupo Oriente - Formación Esperanza,sedimentaria,1,FALSE,,81
+Centro Volcánico Malmanya - Evento 2,volcanica,1,FALSE,,80
+Formación Chonta - Miembro Medio,sedimentaria,1,FALSE,,80
+Formación Condorsinga,sedimentaria,1,FALSE,,80
+Formación Shimbe - Miembro inferior,volcanosedimentaria,0.72,FALSE,,80
+Grupo Casma - Formación Copara,volcanosedimentaria,1,FALSE,,80
+Formación Atocongo,sedimentaria,1,FALSE,,79
+"Grupo Goyllarisquizga - Formación Santa, Carhuaz",sedimentaria,1,FALSE,,78
+Grupo Quilquiñán - Formación Coñor,,,FALSE,,78
+Centro Volcánico Chuquiananta - Evento 3,volcanica,1,FALSE,,77
+Centro Volcánico Huarmaca - Evento 3,volcanica,1,FALSE,,77
+Formación Chagrapi - Miembro inferior,sedimentaria,1,FALSE,,77
+Formación Pariahuanca,sedimentaria,1,FALSE,,77
+Grupo Ambo - Volcánico,sedimentaria,1,FALSE,,76
+Grupo Casma,volcanosedimentaria,1,FALSE,,76
+Secuencia Volcánica Umayo,volcanica,1,FALSE,,76
+Centro Volcánico Misti - Evento 10,volcanica,1,FALSE,,75
+Formación Caudalosa - Miembro Superior,volcanosedimentaria,0.565,FALSE,,75
+Formación Quenamari - Miembro Yapamayo,volcanosedimentaria,1,FALSE,,75
+Grupo Puno,sedimentaria,0.835,FALSE,,75
+Formación Ayacucho - Miembro Inferior 1,volcanosedimentaria,1,FALSE,,74
+Formación Huanta - Miembro Tingrayoc,sedimentaria,1,FALSE,,74
+Formación Millotingo - Miembro 2,volcanosedimentaria,0.559,FALSE,,74
+Centro Volcánico Chaupi Orco - Evento 2,volcanica,1,FALSE,,73
+Formación Camaná - Miembro Superior,sedimentaria,1,FALSE,,73
+Formación Guaneros - Miembro Superior,volcanosedimentaria,1,FALSE,,72
+Grupo Calipuy -  Miembro superior,volcanica,1,FALSE,,72
+Etapa Volcánica Chancay - Evento 2,volcanica,1,FALSE,,71
+Formación Andamarca,volcanosedimentaria,1,FALSE,,71
+Formación Aniso - Miembro 4,volcanosedimentaria,1,FALSE,,71
+Formación Umachulco-Miembro Superior,volcanica,1,FALSE,,71
+Depósito químico,sedimento,1,FALSE,,70
+Formación Aniso - Miembro 1,volcanosedimentaria,1,FALSE,,70
+"Grupo Ambo - Formación Yanaj, Chunomaja",sedimentaria,1,FALSE,,70
+Grupo San Jerónimo - Formación Soncco - Miembro Superior,sedimentaria,1,FALSE,,70
+Centro Volcánico Nasca - Evento 3,volcanica,1,FALSE,,69
+Formación Camaná,sedimentaria,1,FALSE,,69
+Centro Volcánico Nasca - Evento 10,volcanica,1,FALSE,,68
+Centro Volcánico Sara Sara - Evento 2,volcanica,1,FALSE,,68
+Grupo Toquepala - Formación Paralaque,volcanosedimentaria,1,FALSE,,68
+Secuencia Volcánica Tablachaca - Evento 1,volcanica,1,FALSE,,68
+Formación Ayacucho - Miembro Superior,volcanosedimentaria,1,FALSE,,67
+"Formación Inca, Chúlec, Pariatambo",sedimentaria,1,FALSE,,66
+Formación Tulumayo,sedimentaria,1,FALSE,,66
+Grupo Tacaza - Miembro 1,volcanosedimentaria,1,FALSE,,66
+Centro Volcánico Chachani - Evento 1,volcanica,1,FALSE,,65
+Formación Cachiyacu,sedimentaria,1,FALSE,,65
+Grupo Rímac - Miembro Rímac 1,volcanosedimentaria,1,FALSE,,65
+Centro Volcánico Calamarca - Evento 1,volcanica,1,FALSE,,64
+Formación Aniso - Miembro 2,volcanosedimentaria,1,FALSE,,64
+Formación Tantará - Miembro 3,volcanosedimentaria,1,FALSE,,64
+Centro Volcánico Tararunqui - Evento 1,volcanica,1,FALSE,,63
+Formación Orcopampa - Formación Santa Rosa - Miembro inferior,volcanica,1,FALSE,,63
+Grupo Tacaza - Miembro 7,volcanosedimentaria,1,FALSE,,63
+Formación Auquivilca - Miembro 3,volcanica,1,FALSE,,62
+Formación Carlos Francisco,volcanosedimentaria,0.742,FALSE,,62
+Formación Huaranguillo - Miembro Superior,volcanosedimentaria,1,FALSE,,62
+Grupo Copa Sombrero - Formación Encuentros - Miembro Culebras,sedimentaria,1,FALSE,,62
+Centro Volcánico Nasca - Evento 5,volcanica,1,FALSE,,61
+Grupo Casma - Formación Quilmaná - Miembro Superior,volcanosedimentaria,0.605,FALSE,,61
+Grupo Tacaza - Formación Tarata - Miembro Superior,volcanosedimentaria,1,FALSE,,61
+Formación Lavasén,,,FALSE,,60
+Grupo Yura,sedimentaria,1,FALSE,,60
+Formación Auquivilca,volcanosedimentaria,0.891,FALSE,,59
+Centro Volcánico Jello Jasa - Evento 5,volcanica,1,FALSE,,58
+Centro Volcánico La Granja - Evento 5,volcanica,1,FALSE,,58
+Centro Volcánico Morocacco - Evento 2,volcanica,1,FALSE,,58
+Formación Ccatca,sedimentaria,0.769,FALSE,,58
+Formación Tablones,sedimentaria,1,FALSE,,58
+Formación Tinajani,sedimentaria,1,FALSE,,58
+Centro Volcánico Ajopichaca - Evento 3,volcanica,1,FALSE,,57
+Formación Castrovirreyna - Miembro Superior,volcanosedimentaria,1,FALSE,,57
+Formación Máncora,sedimentaria,1,FALSE,,57
+Formación San Sebastián,sedimentaria,1,FALSE,,57
+Grupo Puno - Formación Saracocha,sedimentaria,1,FALSE,,57
+Casquete glaciar,,,FALSE,,56
+Centro Volcánico Malmanya - Evento 1,volcanica,1,FALSE,,56
+Centro Volcánico Yanamachay - Evento 2,volcanica,1,FALSE,,56
+Formación El Milagro,sedimentaria,1,FALSE,,56
+Formación Oyón - Miembro superior,sedimentaria,1,FALSE,,56
+Grupo Copa Sombrero - Formación Encuentros - Miembro Quebrada Seca,sedimentaria,1,FALSE,,56
+Centro Volcánico La Granja - Evento 4a,volcanica,1,FALSE,,55
+Centro Volcánico Nasca - Evento 8,volcanica,1,FALSE,,55
+Complejo Volcánico Viscachas,volcanica,1,FALSE,,55
+Formación Arma,volcanica,1,FALSE,,55
+Formación Muñani - Miembro Inferior,sedimentaria,1,FALSE,,55
+Grupo San Jerónimo - Formación Soncco,sedimentaria,1,FALSE,,55
+Grupo Toquepala - Formación Huaracane - Miembro 5,volcanosedimentaria,1,FALSE,,55
+Centro Volcánico Cacachara - Evento 1,volcanica,1,FALSE,,54
+Formación Calera - Miembro Superior,sedimentaria,1,FALSE,,54
+Grupo Ambo - Formación Buena Vista,sedimentaria,1,FALSE,,54
+Grupo Puno - Miembro inferior,sedimentaria,1,FALSE,,54
+Grupo Tacaza - Centro Volcánico Santa Bárbara - Evento 1,volcanica,1,FALSE,,54
+Centro Volcánico Coropuna - Evento 3,volcanica,1,FALSE,,53
+Centro Volcánico Vilcarani - Evento 2,volcanica,1,FALSE,,53
+Centro Volcánico Yancore - Evento 1,volcanica,1,FALSE,,53
+Formación Casa Blanca,sedimentaria,0.533,FALSE,,53
+Formación Changuillo,sedimentaria,1,FALSE,,53
+"Depósito coluvial, aluvial",sedimento,1,FALSE,,52
+Depósito proluvial,sedimento,1,FALSE,,52
+Formación Ipururo - Miembro superior,,,FALSE,,52
+Formación Jumasha - Miembro 4,sedimentaria,1,FALSE,,52
+Formación Zapallal - Miembro Superior,sedimentaria,1,FALSE,,52
+Grupo Casma - Formación Yangas,volcanosedimentaria,1,FALSE,,51
+Grupo Mitu - Sedimentario,sedimentario,1,FALSE,,51
+Centro Volcánico Hualca Hualca - Evento 3,volcanica,1,FALSE,,50
+Formación Chira-Miembro Superior,sedimentaria,1,FALSE,,50
+Centro Volcánico San Pedro - Evento 4,volcanica,1,FALSE,,49
+Centro Volcánico Sara Sara - Evento 1,volcanica,1,FALSE,,49
+Centro Volcánico Solimana - Evento 2,volcanica,1,FALSE,,49
+Centro Volcánico Yanacancha,volcanosedimentaria,1,FALSE,,49
+Formación Arcurquina-Miembro Aguas Verdes,sedimentaria,1,FALSE,,49
+Formación Huaranguillo,sedimentaria,1,FALSE,,49
+Formación Huchpayacu,sedimentaria,1,FALSE,,49
+Grupo Casma - Formación  Punta Gramadal,volcanosedimentaria,1,FALSE,,49
+Centro Volcánico Sillajasa - Evento 2,volcanica,1,FALSE,,48
+Formación San Gabán,metasedimentaria,0.869,FALSE,,48
+Grupo Maure - Miembro Medio,volcanosedimentaria,1,FALSE,,48
+Centro Volcánico Cañariaco - Evento 4,volcanica,1,FALSE,,47
+Centro Volcánico Sun Jillpa - Evento 1,volcanica,1,FALSE,,47
+Centro volcánico Huaynaputina - Evento 2,volcanica,1,FALSE,,47
+Complejo Volcánico Jollo Jello - Evento 1,volcanica,1,FALSE,,47
+Formación Colqui - Miembro 2,volcanica,1,FALSE,,47
+Formación Puquio - Miembro 3,volcanosedimentaria,1,FALSE,,47
+Centro Volcánico Huancarani - Evento 2,volcanica,1,FALSE,,46
+Centro Volcánico Sotaya - Evento 1,volcanica,1,FALSE,,46
+Formación Cercapuquio,sedimentaria,1,FALSE,,46
+Formación Congón - Miembro Shanán,volcanosedimentaria,1,FALSE,,46
+Formación Inguilpata,sedimentaria,1,FALSE,,46
+Formación Ocoruro,volcanosedimentaria,1,FALSE,,46
+Formación Tambo Grande,sedimentaria,1,FALSE,,46
+Grupo Chicama - Formación Simbal,sedimentaria,1,FALSE,,46
+Grupo San José - Formación Iparo,sedimentaria,1,FALSE,,46
+Centro Volcánico Jañuma Pirhua - Evento 1,volcanica,1,FALSE,,45
+Centro Volcánico Llallahua - Evento 1,volcanica,1,FALSE,,45
+Centro Volcánico Lucho Jahuanapampa - Evento 2,volcanica,1,FALSE,,45
+Centro Volcánico Suches - Evento 2,volcanica,1,FALSE,,44
+Centro volcánico Chonta - Evento 1,volcanica,1,FALSE,,44
+Formación Chicama - Miembro Churín,sedimentaria,1,FALSE,,44
+Formación Sambimera - Miembro Superior,sedimentaria,1,FALSE,,44
+Formación Tantará - Miembro Superior,volcanosedimentaria,1,FALSE,,44
+Grupo Tacaza - Miembro 3,volcanosedimentaria,0.758,FALSE,,44
+Arco Volcánico Palca - Centro Volcánico Luli - Evento 1,volcanica,1,FALSE,,43
+Centro Volcánico Pariamachay - Evento 2,volcanica,1,FALSE,,43
+Centro Volcánico Ñequeta - Evento 3,volcanica,1,FALSE,,43
+Formación Cayconi - Miembro Superior,volcanosedimentaria,1,FALSE,,43
+Formación Huayllay - Miembro superior,volcanosedimentaria,1,FALSE,,43
+Formación Sacsaquero - Miembro 4,volcanosedimentaria,1,FALSE,,43
+Formación Zorritos,sedimentaria,1,FALSE,,43
+Grupo Copa Sombrero - Formación Jahuay Negro - Miembro Chailo,sedimentaria,1,FALSE,,43
+Grupo Rímac - Miembro Rímac 3,volcanosedimentaria,1,FALSE,,43
+Grupo Tacaza - Miembro Inferior,volcanosedimentaria,1,FALSE,,43
+Centro Volcánico Ancaray-Jatun Jenhua - Evento 3,volcanica,1,FALSE,,42
+Centro Volcánico Apaiñuño - Evento 1,volcanica,1,FALSE,,42
+Centro Volcánico Apumayo - Evento 1,volcanica,1,FALSE,,42
+Centro Volcánico Cururupa - Evento 3,volcanica,1,FALSE,,42
+Centro Volcánico Huarancante - Evento 6,volcanica,1,FALSE,,42
+Complejo Volcánico Ticsani - Evento 8,volcanica,1,FALSE,,42
+Formación Calapuja,sedimentaria,1,FALSE,,42
+Formación Sávila,sedimentaria,1,FALSE,,42
+Grupo Copa Sombrero - Formación Huasimal - Miembro Huasimal,sedimentaria,1,FALSE,,42
+Centro Volcánico Curahuara - Evento 3,volcanica,1,FALSE,,41
+Centro Volcánico Saycata - Evento 1,volcanica,1,FALSE,,41
+Grupo Ambo - Miembro Volcánico,sedimentaria,1,FALSE,,41
+Centro Volcánico Jañuma Pirhua - Evento 3,volcanica,1,FALSE,,40
+Complejo Volcánico Tacume-Huayatambo - Evento 2,volcanica,1,FALSE,,40
+Formación Chota - Miembro Superior,sedimentaria,0.829,FALSE,,40
+Formación Huambo - Miembro Inferior,volcanica,1,FALSE,,40
+Formación Manto,volcanica,1,FALSE,,40
+Centro Volcánico Cosana - Evento 1,volcanica,1,FALSE,,39
+Centro Volcánico Llaclla Orco - Evento 2,volcanica,1,FALSE,,39
+Centro Volcánico Macón - Evento 1,volcanica,1,FALSE,,39
+Centro Volcánico Mismi - Evento 3,volcanica,1,FALSE,,39
+Etapa Volcánica Chilete - Evento 1,volcanica,1,FALSE,,39
+Formación Apacheta - Evento inferior 2,volcanica,1,FALSE,,39
+Formación Ayacucho - Miembro Inferior,volcanosedimentaria,1,FALSE,,39
+Formación Chaucha - Miembro Inferior,sedimentaria,1,FALSE,,39
+"Formación Chira, Verdún",sedimentaria,1,FALSE,,39
+Formación Huaylas,sedimentaria,1,FALSE,,39
+Formación Mataula,sedimentaria,1,FALSE,,39
+Centro Volcánico La Granja - Evento 2,volcanica,1,FALSE,,38
+Centro Volcánico Puca Macchay - Evento 1,volcanica,1,FALSE,,38
+Centro Volcánico Vilcarani - Evento 1,volcanica,1,FALSE,,38
+Formación Chaleco de Paño,sedimentaria,1,FALSE,,38
+Formación Uchiza,,,FALSE,,38
+Grupo Copa Sombrero - Formación Encuentros - Miembro Checo,sedimentaria,1,FALSE,,38
+Centro Volcánico Huangará - Evento 1,volcanica,1,FALSE,,37
+Centro Volcánico Palta Cayán - Evento 1d,volcanica,1,FALSE,,37
+Centro Volcánico Parag - Evento 2d,volcanica,1,FALSE,,37
+Centro Volcánico Patorumi Fortaleza - Evento 1,volcanica,1,FALSE,,37
+Centro Volcánico San Miguel - Evento 1,volcanica,1,FALSE,,37
+Formación Casapalca - Miembro Superior,sedimentaria,1,FALSE,,37
+Formación Huarochirí - Miembro 1,volcanica,0.889,FALSE,,37
+Formación Huarochirí - Miembro 2,volcanica,1,FALSE,,37
+Centro Volcánico Nocarane - Evento 1,volcanica,1,FALSE,,36
+Complejo Volcánico Jollo Jello - Evento 3,volcanica,1,FALSE,,36
+Formación Apacheta - Evento superior 7,volcanica,1,FALSE,,36
+Formación Carlos Francisco - Miembro Yauliyacu,sedimentaria,0.629,FALSE,,36
+Formación Casapalca - Miembro Llamellín,sedimentaria,1,FALSE,,36
+Formación Sacsaquero - Miembro Superior,volcanosedimentaria,1,FALSE,,36
+Grupo Huachocolpa - Formación Chahuarma - Miembro 6,volcanica,1,FALSE,,36
+Grupo Tacaza - Formación Jallua,volcanica,1,FALSE,,36
+Arco Volcánico Sillapaca - Centro Volcánico Zapansalla - Evento 3,volcanica,1,FALSE,,35
+Centro Volcánico Ayachi - Evento 3,volcanica,1,FALSE,,35
+Centro Volcánico Chancahuaña - Evento 2,volcanica,1,FALSE,,35
+Centro Volcánico Hualca Hualca - Evento 4,volcanica,1,FALSE,,35
+Centro Volcánico Huaraday - Evento 1,volcanica,1,FALSE,,35
+Centro Volcánico Parhuallune - Evento 1,volcanica,1,FALSE,,35
+Formación Anta,volcanosedimentaria,1,FALSE,,35
+Formación Aramachay,sedimentaria,1,FALSE,,35
+Formación Picotani,volcanosedimentaria,1,FALSE,,35
+Formación Río Grande - Miembro 2,volcanosedimentaria,1,FALSE,,35
+Grupo Chicama,sedimentaria,1,FALSE,,35
+Grupo Puno - Formación Chucuito,sedimentaria,1,FALSE,,35
+Grupo Yuncaypata - Formación Puquín,sedimentaria,1,FALSE,,35
+Secuencia Volcánica Jollapata - Evento 3,volcanica,1,FALSE,,35
+Arco Volcánico Sillapaca-Centro Volcánico Machu Condori - Evento 1,volcanica,1,FALSE,,34
+Centro Volcánico Accocoto - Evento 1,volcanica,1,FALSE,,34
+Centro Volcánico Licurnique,volcanica,1,FALSE,,34
+Etapa Volcánica La Chapa - Evento 1,volcanica,1,FALSE,,34
+Etapa Volcánica La Chapa - Evento 2,volcanica,1,FALSE,,34
+Formación La Bocana - Miembro Inferior,volcanosedimentaria,1,FALSE,,34
+Formación San Pedro,volcanosedimentaria,1,FALSE,,34
+Centro Volcánico Toritos - Evento 3,volcanica,1,FALSE,,33
+Complejo Volcán Pichu Pichu - Evento 3,volcanica,1,FALSE,,33
+Fonolita,,,FALSE,,33
+Formación Cañete - Miembro Inferior,sedimentaria,1,FALSE,,33
+Formación Pazul,sedimentaria,1,FALSE,,33
+Formación Porculla- Miembro superior,volcanosedimentaria,1,FALSE,,33
+Formación Río Grande - Miembro 5,volcanosedimentaria,1,FALSE,,33
+Grupo Tacaza - Centro Volcánico Santa Bárbara - Evento 4,volcanica,1,FALSE,,33
+Arco Volcánico Sillapaca-Centro Volcánico Chungara - Evento 1,volcanica,1,FALSE,,32
+Centro Volcánico Andamarca - Evento 1,volcanica,1,FALSE,,32
+Centro Volcánico Apalcocha - Evento 1,volcanica,1,FALSE,,32
+Centro Volcánico Carhuajasa - Evento 1,volcanica,1,FALSE,,32
+Centro Volcánico Chicche - Hueco Grande - Evento 1,volcanica,1,FALSE,,32
+Centro Volcánico Solimana - Evento 4,volcanica,1,FALSE,,32
+Etapa Volcánica Chancay - Evento 4,volcanica,1,FALSE,,32
+Formación Yauri - Miembro medio,sedimentaria,1,FALSE,,32
+Arco Volcánico Barroso-Centro Volcánico Jilarata - Evento 1,volcanica,1,FALSE,,31
+Centro Volcánico Chila - Evento 1,volcanica,1,FALSE,,31
+Centro Volcánico Condorsayana - Evento 1,volcanica,1,FALSE,,31
+Centro Volcánico Hirupichu - Evento 1,volcanica,1,FALSE,,31
+Centro Volcánico La Granja - Evento 3,volcanica,1,FALSE,,31
+Centro Volcánico Llallahua - Evento 2,volcanica,1,FALSE,,31
+Centro Volcánico Totora II - Evento 1,volcanica,1,FALSE,,31
+Formación Condebamba,sedimentaria,1,FALSE,,31
+Formación El Valle,,,FALSE,,31
+Formación Huanta - Miembro Mayoc,sedimentaria,1,FALSE,,31
+Formación La Leche,sedimentaria,0.723,FALSE,,31
+Formación La Unión,sedimentaria,1,FALSE,,31
+Formación Quilcapunco,sedimentaria,1,FALSE,,31
+Arco Volcánico Palca-Centro Volcánico Ocuviri - Evento 3,volcanica,1,FALSE,,30
+Centro Volcánico Leque Leque - Evento 2,volcanica,1,FALSE,,30
+Centro Volcánico Misti - Evento 9,volcanica,1,FALSE,,30
+Centro Volcánico Tutupaca - Evento 7,volcanica,1,FALSE,,30
+Formación Cayconi - Miembro Inferior,volcanosedimentaria,1,FALSE,,30
+Formación Chambira Superior,sedimentaria,1,FALSE,,30
+Formación Lloclla - Miembro 1,sedimentaria,1,FALSE,,30
+Grupo Excelsior,sedimentaria,1,FALSE,,30
+Grupo Tacaza - Miembro 6,volcanosedimentaria,1,FALSE,,30
+Secuencia Volcánica Jollapata - Evento 2,volcanica,1,FALSE,,30
+Centro Volcánico Aconcahua - Evento 3,volcanica,1,FALSE,,29
+Centro Volcánico Ichuorcco - Evento 4,volcanica,1,FALSE,,29
+Centro Volcánico Jaruma - Evento 1,volcanica,1,FALSE,,29
+Centro Volcánico Mesapata - Evento 3,volcanica,1,FALSE,,29
+Complejo Volcánico Nasca,volcanica,1,FALSE,,29
+Formación Chota - Miembro Inferior,sedimentaria,1,FALSE,,29
+Formación Pacococha,volcanica,0.64,FALSE,,29
+Grupo Casma - Formación Copara - Miembro Espinos,volcanosedimentaria,1,FALSE,,29
+Grupo Maure - Formación Tisco,volcanosedimentaria,1,FALSE,,29
+Grupo Tacaza - Formación Tarata - Miembro Inferior,volcanosedimentaria,1,FALSE,,29
+Arco Volcánico Sillapaca-Centro Volcánico Machu Condori - Evento 2,volcanica,1,FALSE,,28
+Centro Volcánico Azuca - Evento 3,volcanica,1,FALSE,,28
+Centro Volcánico Huarancante - Evento 5,volcanica,1,FALSE,,28
+Centro Volcánico Huertalla - Evento 1,volcanica,1,FALSE,,28
+Centro Volcánico Palla Palla - Evento 2,volcanica,1,FALSE,,28
+Centro Volcánico San Francisco de Pataqueña - Evento 2,volcanica,1,FALSE,,28
+Centro Volcánico Saycata - Evento 3,volcanica,1,FALSE,,28
+Centro Volcánico Tayacucho - Evento 2,volcanica,1,FALSE,,28
+Complejo Volcánico Peste Jejeresca - Evento 1,volcanica,1,FALSE,,28
+Complejo volcánico Aldabas Condori - Centro volcánico Condori - Evento 2,volcanica,1,FALSE,,28
+Formación Calera,sedimentaria,1,FALSE,,28
+Formación Cerro Prieto,sedimentaria,1,FALSE,,28
+Formación Julcani - Miembro Inferior,volcanosedimentaria,1,FALSE,,28
+Formación Punacancha - Miembro 3,sedimentaria,1,FALSE,,28
+Formación Río Grande - Miembro 4,volcanosedimentaria,1,FALSE,,28
+Centro Volcánico Calamarca - Evento 2,volcanica,1,FALSE,,27
+Centro Volcánico Incapacha - Evento 3,volcanica,1,FALSE,,27
+Centro Volcánico Jenchaj - Evento 2,volcanica,1,FALSE,,27
+Centro Volcánico Monyugo - Evento 1,volcanica,1,FALSE,,27
+Centro Volcánico Palta Cayán - Evento 1b,volcanica,1,FALSE,,27
+Centro Volcánico Parag - Evento 3c,volcanica,1,FALSE,,27
+Centro Volcánico Solimana - Evento 5,volcanica,1,FALSE,,27
+Centro Volcánico Tantahuatay - Evento 3,volcanica,1,FALSE,,27
+Centro volcánico Peste - Evento 2,volcanica,1,FALSE,,27
+Complejo Volcán Pichu Pichu - Evento 5,volcanica,1,FALSE,,27
+Complejo Volcánico Jollo Jello - Evento 2,volcanica,1,FALSE,,27
+Formación Acobamba - Miembro Inferior,volcanosedimentaria,1,FALSE,,27
+Formación Caudalosa-Secuencia 3,volcanica,1,FALSE,,27
+Formación Taraco,sedimentaria,0.857,FALSE,,27
+Océano,,,FALSE,,27
+Centro Volcánico Condorsenga - Evento 2b,volcanica,1,FALSE,,26
+Centro Volcánico Huarancante - Evento 1,volcanica,1,FALSE,,26
+Centro Volcánico Huayllapa - Evento 1,volcanica,1,FALSE,,26
+Centro Volcánico Huichorca - Evento 2,volcanica,1,FALSE,,26
+Centro Volcánico Mismi - Evento 4,volcanica,1,FALSE,,26
+Centro Volcánico Nasanasane - Evento 3,volcanica,1,FALSE,,26
+Centro Volcánico Palla Palla - Evento 1,volcanica,1,FALSE,,26
+Centro Volcánico Pucajirca - Evento 3,volcanica,1,FALSE,,26
+Centro Volcánico Queso Rupasca - Evento 1,volcanica,1,FALSE,,26
+Complejo Volcánico Bongarame - Pucasaya - Evento 3,volcanica,1,FALSE,,26
+Complejo volcánico Coropuna-Centro Volcánico Paiche - evento 1,volcanica,1,FALSE,,26
+Formación Chunumayo,sedimentaria,1,FALSE,,26
+Formación Millotingo - Miembro 3,volcanica,1,FALSE,,26
+Formación Namballe - Miembro Namballe,sedimentaria,1,FALSE,,26
+Formación Sachabamba,volcanosedimentaria,1,FALSE,,26
+Grupo Casma - Formación Huarangal,volcanosedimentaria,1,FALSE,,26
+Grupo Copa Sombrero - Formación Jahuay Negro - Miembro Peña Blanca,sedimentaria,1,FALSE,,26
+Grupo Quilquiñán - Formación Romirón,,,FALSE,,26
+Secuencia Volcánica Astobamba - Evento 1,volcanica,1,FALSE,,26
+Arco Volcánico Palca-Centro Volcánico Yanahuara - Evento 4,volcanica,1,FALSE,,25
+Centro Volcánico Camaquishque Hercules - Evento 4b,volcanica,1,FALSE,,25
+Centro Volcánico Cosana - Evento 2,volcanica,1,FALSE,,25
+Centro Volcánico Kerhuanta - Evento 2,volcanica,1,FALSE,,25
+Centro Volcánico Orcochonta - Evento 3,volcanica,1,FALSE,,25
+Centro Volcánico Parag - Evento 1a,volcanica,1,FALSE,,25
+Centro Volcánico Pucajirca - Evento 1,volcanica,1,FALSE,,25
+Centro Volcánico Suratera - Evento 2,volcanica,1,FALSE,,25
+Centro Volcánico Tauromarca - Evento 1,volcanica,1,FALSE,,25
+Centro Volcánico Vilcarani - Evento 3,volcanica,1,FALSE,,25
+Centro Volcánico Yucamane-Yucamane Chico - Evento 1,volcanica,1,FALSE,,25
+Complejo Volcán Pichu Pichu - Evento 1,volcanica,1,FALSE,,25
+Etapa Volcánica Chancay - Evento 1,volcanica,1,FALSE,,25
+Formación Calera - Miembro Inferior,sedimentaria,1,FALSE,,25
+Formación Corontachaca,sedimentaria,1,FALSE,,25
+Formación Huanca - Miembro Querque,sedimentaria,0.714,FALSE,,25
+Formación Mirador-Miembro Inferior,sedimentaria,1,FALSE,,25
+Formación Orcopampa - Formación Santa Rosa - Miembro Superior,volcanica,1,FALSE,,25
+Formación Yungay - Miembro Inferior,volcanica,0.842,FALSE,,25
+Grupo Copacabana - Miembro Superior,sedimentaria,1,FALSE,,25
+Centro Volcánico Anchipan - Mutis - Evento 4,volcanica,1,FALSE,,24
+Centro Volcánico Carhuarazo - Evento 1,volcanica,1,FALSE,,24
+Centro Volcánico Chuchullo - Evento 2,volcanica,1,FALSE,,24
+Centro Volcánico Higuerón - Evento 2b,volcanica,1,FALSE,,24
+Centro Volcánico La Granja - Evento 1,volcanica,1,FALSE,,24
+Centro Volcánico Morocacco - Evento 3,volcanica,1,FALSE,,24
+Centro Volcánico Pachacutec - Evento 1,volcanica,1,FALSE,,24
+Centro Volcánico Saycata - Evento 2,volcanica,1,FALSE,,24
+Centro Volcánico Sogopegan - Evento 4,volcanica,1,FALSE,,24
+Centro Volcánico Totora II - Evento 2,volcanica,1,FALSE,,24
+Centro Volcánico Yatahual - Evento 1,volcanica,1,FALSE,,24
+Formacion Pozo - Miembro Superior,sedimentaria,1,FALSE,,24
+Formación Apacheta - Evento superior 6,volcanica,1,FALSE,,24
+Formación Casapalca - Miembro El  Carmen,sedimentaria,1,FALSE,,24
+Formación Pachachani,sedimentaria,1,FALSE,,24
+Formación Yantac,sedimentaria,1,FALSE,,24
+Grupo Morro Solar - Formación Marcavilca,sedimentaria,1,FALSE,,24
+Centro Volcánico Cailloma - Evento 3,volcanica,1,FALSE,,23
+Centro Volcánico Carhuarazo - Evento 3,volcanica,1,FALSE,,23
+Centro Volcánico Chojochojone - Evento 3,volcanica,1,FALSE,,23
+Centro Volcánico Condorsenga - Evento 1a,volcanica,1,FALSE,,23
+Centro Volcánico Condorsenga - Evento 3c,volcanica,1,FALSE,,23
+Centro Volcánico Coropuna - Evento 2,volcanica,1,FALSE,,23
+Centro Volcánico Huicnoc Alto Ruri - Evento 4b,volcanica,1,FALSE,,23
+"Centro Volcánico López Extraña, Ichurasi - Evento 3",volcanica,1,FALSE,,23
+Centro Volcánico Milluma - Evento 1,volcanica,1,FALSE,,23
+Centro Volcánico Palta Cayán - Evento 1a,volcanica,1,FALSE,,23
+Centro Volcánico Pillune - Evento 2,volcanica,1,FALSE,,23
+Centro Volcánico Pucasaya  - Evento 2,volcanica,1,FALSE,,23
+Centro Volcánico Sillana - Evento 2,volcanica,1,FALSE,,23
+Complejo volcánico Aldabas Condori - Centro volcánico Aldabas - Evento 4,volcanica,1,FALSE,,23
+Depósito volcánico,sedimento,1,FALSE,,23
+Etapa Volcánica Frailones - Evento 1,volcanica,1,FALSE,,23
+Formación Congón - Miembro Quisuar,volcanosedimentaria,1,FALSE,,23
+Formación Los Choros,sedimentaria,1,FALSE,,23
+Grupo Ambo - Miembro Superior,sedimentaria,1,FALSE,,23
+Grupo Casma - Miembro Superior,volcanosedimentaria,1,FALSE,,23
+Arco Volcánico Barroso-Centro Volcánico Ccapia - Evento 1,volcanica,1,FALSE,,22
+Centro Volcánico Chacoma - Evento 2,volcanica,1,FALSE,,22
+Centro Volcánico Chancahuaña - Evento 1,volcanica,1,FALSE,,22
+Centro Volcánico Huangará - Evento 2,volcanica,1,FALSE,,22
+Centro Volcánico Misti - Evento 7,volcanica,1,FALSE,,22
+Centro Volcánico Negro Mayo - Evento 3,volcanica,1,FALSE,,22
+Centro Volcánico Paltamoco,volcanica,1,FALSE,,22
+Centro Volcánico Patorumi Fortaleza - Evento 3,volcanica,1,FALSE,,22
+Centro Volcánico Purupuruni,volcanica,1,FALSE,,22
+"Centro Volcánico San Francisco Ccallanave, Yllimani - Evento 1",volcanica,1,FALSE,,22
+Centro Volcánico San Pedro - Evento 7,volcanica,1,FALSE,,22
+Centro Volcánico Sulcachuca - Evento 1,volcanica,1,FALSE,,22
+Centro Volcánico Tauromarca - Evento 3,volcanica,1,FALSE,,22
+Formación Chaucha - Miembro Superior,sedimentaria,1,FALSE,,22
+Formación Coracora,sedimentaria,1,FALSE,,22
+Formación Junco,,,FALSE,,22
+Formación Málaga - Miembro Inferior,metasedimentaria,1,FALSE,,22
+Formación Tambo,sedimentaria,1,FALSE,,22
+Formación Tantará - Miembro 5,volcanosedimentaria,1,FALSE,,22
+Formación Ñaupe,metasedimentaria,1,FALSE,,22
+Grupo Puno - Formación Muñani - Miembro Inferior,sedimentaria,1,FALSE,,22
+Grupo Puno - Formación Muñani - Miembro Superior,sedimentaria,1,FALSE,,22
+Grupo Toquepala - Formación Huaracane - Miembro 2,volcanosedimentaria,1,FALSE,,22
+Centro Volcánico Alto Dorado - Evento 2,volcanica,1,FALSE,,21
+Centro Volcánico Cahua - Evento 2,volcanica,1,FALSE,,21
+Centro Volcánico Catayle - Evento 3,volcanica,1,FALSE,,21
+Centro Volcánico Cañariaco - Evento 3a,volcanica,1,FALSE,,21
+Centro Volcánico Huilachiri - Evento 1,volcanica,1,FALSE,,21
+Centro Volcánico Misigua - Evento 1,volcanica,1,FALSE,,21
+Centro Volcánico Omaconga,volcanica,1,FALSE,,21
+Centro Volcánico Quesquenda - Evento 1,volcanica,1,FALSE,,21
+Formación Puquio - Miembro 1,volcanosedimentaria,1,FALSE,,21
+Grupo Copa Sombrero - Formación Encuentros - Miembro Jabonillos,sedimentaria,1,FALSE,,21
+Grupo Huachocolpa - Formación Chahuarma - Miembro 7,volcanica,1,FALSE,,21
+Grupo San Jerónimo - Formación Soncco - Miembro Inferior,sedimentaria,1,FALSE,,21
+Grupo Tacaza - Centro Volcánico Santa Bárbara - Evento 2,volcanica,1,FALSE,,21
+Grupo Toquepala - Formación Huaracane - Miembro 4,volcanosedimentaria,1,FALSE,,21
+Secuencia Volcánica Angasmaca - Evento 2,volcanica,1,FALSE,,21
+Centro Volcánico Ancase - Evento 4,volcanica,1,FALSE,,20
+Centro Volcánico Huayquisongo - Evento 1,volcanica,1,FALSE,,20
+Centro Volcánico Patorumi Fortaleza - Evento 2b,volcanica,1,FALSE,,20
+Centro Volcánico Pillune - Evento 1,volcanica,1,FALSE,,20
+Centro Volcánico San Pedro - Evento 1,volcanica,1,FALSE,,20
+Centro Volcánico Sara Sara,volcanica,1,FALSE,,20
+Centro Volcánico Yancore - Evento 2,volcanica,1,FALSE,,20
+Centro volcánico Uromalqui - Evento 1,volcanica,1,FALSE,,20
+Complejo Volcánico Pinquillo-Liviña - Evento 1,volcanica,1,FALSE,,20
+Etapa Volcánica Miracosta - Evento 3,volcanica,1,FALSE,,20
+Formación Arcurquina - Miembro Arenizo,sedimentaria,1,FALSE,,20
+Formación Ashua,sedimentaria,1,FALSE,,20
+Formación Muerto,sedimentaria,1,FALSE,,20
+Grupo Maure - Formación Condoroma,,,FALSE,,20
+Grupo Quilquiñan – Formación Coñor,sedimentario,0.923,FALSE,,20
+Secuencia Volcánica Coline - Evento 1,volcanica,1,FALSE,,20
+Centro Volcánico Condorsayana - Evento 2,volcanica,1,FALSE,,19
+Centro Volcánico Condortiana - Evento 2,volcanica,1,FALSE,,19
+Centro Volcánico Cotacota - Evento 1,volcanica,1,FALSE,,19
+Centro Volcánico Culluncuya - Evento 1,volcanica,1,FALSE,,19
+Centro Volcánico Incapacha - Evento 2,volcanica,1,FALSE,,19
+Centro Volcánico Iscu Orcco - Evento 1,volcanica,1,FALSE,,19
+Centro Volcánico Jello Jasa - Evento 1,volcanica,1,FALSE,,19
+Centro Volcánico Paccha Uromalqui - Evento 3,volcanica,1,FALSE,,19
+Centro Volcánico Sulcachuca - Evento 4,volcanica,1,FALSE,,19
+Centro Volcánico Suratera - Evento 3,volcanica,1,FALSE,,19
+Centro Volcánico Yanacancha - Evento 3,volcanica,1,FALSE,,19
+Centro volcánico Cuncaicha - Evento 1,volcanica,1,FALSE,,19
+Complejo Volcánico Ananta - Evento 6,volcanica,1,FALSE,,19
+Complejo Volcánico Sulluma - Evento 8,volcanica,1,FALSE,,19
+Formación Auquivilca - Miembro 2,volcanica,1,FALSE,,19
+Formación Carhuaz,,,FALSE,,19
+Formación Caudalosa-Secuencia 2,volcanica,1,FALSE,,19
+Formación Huanta - Miembro Tancas,sedimentaria,1,FALSE,,19
+Formación Muñani - Miembro Medio,sedimentaria,1,FALSE,,19
+Formación Sallalli,volcanosedimentaria,1,FALSE,,19
+Formación Ticllas,sedimentaria,1,FALSE,,19
+Grupo Casma - Formación Pararín - Miembro 1,volcanosedimentaria,1,FALSE,,19
+Grupo Copa Sombrero - Formación Encuentros - Miembro Cabuyal,sedimentaria,1,FALSE,,19
+Grupo Tacaza - Formación Pichu,volcanosedimentaria,1,FALSE,,19
+Secuencia Volcánica Antapacay - Evento 2,volcanica,1,FALSE,,19
+Secuencia Volcánica Cajat,volcanica,1,FALSE,,19
+Secuencia Volcánica Iruro,volcanica,1,FALSE,,19
+Arco Volcánico Barroso - Centro Volcánico Bencasi - Evento 2,volcanica,1,FALSE,,18
+Arco Volcánico Barroso-Centro Volcánico Jilarata - Evento 2,volcanica,1,FALSE,,18
+Arco Volcánico Palca - Centro Volcánico Yanahuara - Evento 2,volcanica,1,FALSE,,18
+Centro Volcánico Catán - Evento 3,volcanica,1,FALSE,,18
+Centro Volcánico Coropuna - Evento 1,volcanica,1,FALSE,,18
+Centro Volcánico Culluncuya - Evento 3,volcanica,1,FALSE,,18
+Centro Volcánico Jalcarane - Evento 1,volcanica,1,FALSE,,18
+Centro Volcánico Jañuma Pirhua - Evento 2,volcanica,1,FALSE,,18
+Centro Volcánico Niepos - Evento 4,volcanica,1,FALSE,,18
+Centro Volcánico Pachacutec - Evento 2,volcanica,1,FALSE,,18
+Centro Volcánico Payhual Caupar - Evento 6,volcanica,1,FALSE,,18
+Centro Volcánico Pichu - Evento 2,volcanica,1,FALSE,,18
+Centro Volcánico Portugueza - Evento 2,volcanica,1,FALSE,,18
+Centro Volcánico Pumaranra - Evento 3,volcanica,1,FALSE,,18
+Centro Volcánico Tusuna - Evento 2,volcanica,1,FALSE,,18
+Complejo Volcánico Bongarame - Pucasaya - Evento 4,volcanica,1,FALSE,,18
+Complejo Volcánico Carabaya - Evento 2,volcanica,1,FALSE,,18
+Complejo Volcánico Huancara - Evento 2,volcanica,1,FALSE,,18
+Complejo Volcánico Huancara - Evento 3,volcanica,1,FALSE,,18
+Deposito aluvial,sedimento,1,FALSE,,18
+Formación Acobamba - Miembro Medio,volcanosedimentaria,1,FALSE,,18
+Formación Chira - Miembro Inferior,sedimentaria,1,FALSE,,18
+Formación Miramar,sedimentaria,1,FALSE,,18
+Formación Porculla- Miembro inferior,volcanosedimentaria,1,FALSE,,18
+Formación Punacancha - Miembro 4,sedimentaria,1,FALSE,,18
+Formación Sacsaquero - Miembro Medio,volcanosedimentaria,1,FALSE,,18
+Formación San Juan - Miembro San Fernando,sedimentaria,1,FALSE,,18
+Grupo Ambo - Miembro Inferior,sedimentaria,1,FALSE,,18
+Grupo Casma - Miembro Medio,volcanosedimentaria,1,FALSE,,18
+Centro Volcánico Alto Guitarras,volcanica,1,FALSE,,17
+Centro Volcánico Ancase - Evento 2,volcanica,1,FALSE,,17
+Centro Volcánico Carabamba - Evento 1,volcanica,1,FALSE,,17
+Centro Volcánico Chuculla - Evento 1,volcanica,1,FALSE,,17
+Centro Volcánico Chuquiananta - Evento 1,volcanica,1,FALSE,,17
+Centro Volcánico Huajrahuire - Evento 5,volcanica,1,FALSE,,17
+Centro Volcánico Huarinota - Evento 3,volcanica,1,FALSE,,17
+Centro Volcánico Huisula - Evento 1,volcanica,1,FALSE,,17
+Centro Volcánico Quesquenda - Evento 3,volcanica,1,FALSE,,17
+Centro Volcánico San Pedro - Evento 5,volcanica,1,FALSE,,17
+Centro Volcánico Vilcarani - Evento 4,volcanica,1,FALSE,,17
+Centro Volcánico Ñequeta - Evento 2,volcanica,1,FALSE,,17
+Etapa Volcánica Frailones - Evento 4,volcanica,1,FALSE,,17
+Etapa Volcánica Miraflores - Evento 1,volcanica,1,FALSE,,17
+Formación Cardalitos,sedimentaria,1,FALSE,,17
+Formación Cay Cay,sedimentaria,1,FALSE,,17
+Formación Cañete - Miembro Superior,sedimentaria,1,FALSE,,17
+Formación Fortaleza,volcanosedimentaria,0.667,FALSE,,17
+Formación Huanca - Miembro Tarucani,sedimentaria,1,FALSE,,17
+Formación Titán,sedimentaria,1,FALSE,,17
+Grupo Morro Solar - Formación Herradura,sedimentaria,1,FALSE,,17
+Grupo Rímac - Miembro Rimac 2,volcanosedimentaria,1,FALSE,,17
+Grupo Toquepala - Formación Quellaveco - Miembro Yarito,volcanosedimentaria,1,FALSE,,17
+"Grupo Yura - Formación Puente, Cachíos",sedimentaria,1,FALSE,,17
+Arco Volcánico Sillapaca - Evento 2,volcanica,1,FALSE,,16
+Arco Volcánico Sillapaca-Centro Volcánico Pilinco - Evento 2,volcanica,1,FALSE,,16
+Centro Volcánico Ancase - Evento 5,volcanica,1,FALSE,,16
+Centro Volcánico Antaorjo - Evento 2,volcanica,1,FALSE,,16
+Centro Volcánico Azuca - Evento 5,volcanica,1,FALSE,,16
+Centro Volcánico Cahua - Evento 1a,volcanica,1,FALSE,,16
+Centro Volcánico Chuañuma - Evento 3,volcanica,1,FALSE,,16
+Centro Volcánico Chuculla - Evento 3,volcanica,1,FALSE,,16
+Centro Volcánico Condor Pico - Evento 1,volcanica,1,FALSE,,16
+Centro Volcánico Cortaderas,volcanica,1,FALSE,,16
+Centro Volcánico Niepos - Evento 1,volcanica,1,FALSE,,16
+Centro Volcánico Parag - Evento 4,volcanica,1,FALSE,,16
+Centro Volcánico Portugueza,volcanica,1,FALSE,,16
+Centro Volcánico Quiruvilca - Evento 3,volcanica,1,FALSE,,16
+Centro Volcánico Quiruvilca - Evento 4,volcanica,1,FALSE,,16
+Centro Volcánico San Francisco de Orcorara - Evento 2,volcanica,1,FALSE,,16
+Centro Volcánico San Pedro - Evento 8,volcanica,1,FALSE,,16
+Centro Volcánico Santa Cruz - Evento 4,volcanica,1,FALSE,,16
+Centro Volcánico Taymallani - Evento 2,volcanica,1,FALSE,,16
+"Centro Volcánico Vilantani, Surichico - Evento 2",volcanica,1,FALSE,,16
+Etapa Volcánica Miracosta - Evento 4,volcanica,1,FALSE,,16
+Etapa Volcánica Miraflores - Evento 2,volcanica,1,FALSE,,16
+Formación Aniso,volcanosedimentaria,1,FALSE,,16
+Formación Cone Hill,sedimentaria,1,FALSE,,16
+Formación Congón,volcanica,0.867,FALSE,,16
+Formación Punacancha - Miembro 2,sedimentaria,1,FALSE,,16
+Formación Río Grande - Miembro 3,volcanosedimentaria,1,FALSE,,16
+Formación Santo Domingo - Miembro Andamarca,volcanosedimentaria,1,FALSE,,16
+Grupo Copa Sombrero - Formación Huasimal - Miembro Horquetas,sedimentaria,1,FALSE,,16
+Grupo Copa Sombrero - Formación Huasimal - Miembro Venados,sedimentaria,1,FALSE,,16
+"Grupo Quilquiñán, Mujarrún",sedimentaria,1,FALSE,,16
+Grupo Tacaza - Miembro 4,volcanosedimentaria,1,FALSE,,16
+Centro Volcánico Ancaray Jahuana - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Cahua - Evento 1b,volcanica,1,FALSE,,15
+Centro Volcánico Camaquishque Hercules - Evento 2d,volcanica,1,FALSE,,15
+Centro Volcánico Camaquishque Hercules - Evento 3b,volcanica,1,FALSE,,15
+Centro Volcánico Chincho - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Chuquihua - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Concayllo - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Firura - Evento 3,volcanica,1,FALSE,,15
+Centro Volcánico Huarancayoc - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Limacjirca - Evento 2,volcanica,1,FALSE,,15
+Centro Volcánico Madriyoc - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Nazaparco - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Pacsihuanqui - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Pajitas - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Paucarani,volcanica,1,FALSE,,15
+Centro Volcánico Pistamachay - Evento 1,volcanica,1,FALSE,,15
+Centro Volcánico Pupanday - Evento 2g,volcanica,1,FALSE,,15
+Centro Volcánico Sogopegan - Evento 2,volcanica,1,FALSE,,15
+Centro volcànico Ana Sumi - Evento 1,volcanica,1,FALSE,,15
+Etapa Volcánica Talambo - Evento 2,volcanica,1,FALSE,,15
+Formación Arco Aja,sedimentaria,1,FALSE,,15
+"Formación Arcurquina, Murco",sedimentaria,1,FALSE,,15
+Formación Auquivilca - Miembro 1,volcanica,1,FALSE,,15
+"Formación Cachiyacu, Huchpayacu, Casa Blanca, Yahuarango",sedimentaria,1,FALSE,,15
+Formación Cancosane,volcanosedimentaria,1,FALSE,,15
+Formación Chambira Inferior,sedimentaria,1,FALSE,,15
+Formación Colqui - Miembro 3,volcanosedimentaria,1,FALSE,,15
+Formación Muñani,sedimentaria,1,FALSE,,15
+Formación Yauca,sedimentaria,1,FALSE,,15
+Grupo Pucará - Formación Chambará - Miembro inferior,sedimentaria,1,FALSE,,15
+Grupo Tacaza - Formación Molla,volcanosedimentaria,1,FALSE,,15
+Centro Volcánico Alto Dorado - Evento 1,volcanica,1,FALSE,,14
+Centro Volcánico Cacachara - Evento 2,volcanica,1,FALSE,,14
+Centro Volcánico Cacachara - Evento 4,volcanica,1,FALSE,,14
+Centro Volcánico Chojochojone - Evento 2,volcanica,1,FALSE,,14
+Centro Volcánico Crespo - Evento 3,volcanica,1,FALSE,,14
+Centro Volcánico Hualca Hualca - Evento 2,volcanica,1,FALSE,,14
+Centro Volcánico Huilachiri - Evento 3,volcanica,1,FALSE,,14
+Centro Volcánico Humajalso  - Evento 1,volcanica,1,FALSE,,14
+Centro Volcánico Jello Jasa - Evento 4,volcanica,1,FALSE,,14
+Centro Volcánico Llaclla Orco - Evento 1,volcanica,1,FALSE,,14
+Centro Volcánico Mismi - Evento 2,volcanica,1,FALSE,,14
+Centro Volcánico Paccha Uromalqui - Evento 2,volcanica,1,FALSE,,14
+Centro Volcánico Pachas - Evento 5,volcanica,1,FALSE,,14
+Centro Volcánico Payhual Caupar - Evento 7,volcanica,1,FALSE,,14
+Centro Volcánico Pucacoto - Evento 3,volcanica,1,FALSE,,14
+Centro Volcánico Pupanday - Evento 3c,volcanica,1,FALSE,,14
+Centro Volcánico Pupanday - Evento 4b,volcanica,1,FALSE,,14
+Centro Volcánico San Lorenzo - Evento 1,volcanica,1,FALSE,,14
+Centro Volcánico Tutupaca - Evento 1,volcanica,1,FALSE,,14
+Centro volcánico Mismi - Evento 6,volcanica,1,FALSE,,14
+Complejo Volcánico Tacume-Huayatambo - Evento 1,volcanica,1,FALSE,,14
+Complejo volcánico Antapuna - Evento 2,volcanica,1,FALSE,,14
+Formacion Ipururo- Miembro Inferior,sedimentaria,1,FALSE,,14
+Formacion Ipururo- Miembro Medio,sedimentaria,1,FALSE,,14
+Formación Alpabamba,,,FALSE,,14
+Formación Cajabamba,sedimentaria,1,FALSE,,14
+Formación Cercapuquio - Miembro Inferior,sedimentaria,1,FALSE,,14
+Formación Chimú,,,FALSE,,14
+Formación Huayllay,volcanosedimentaria,0.741,FALSE,,14
+Formación Millotingo,volcanica,1,FALSE,,14
+Formación Molinoyoc,volcanosedimentaria,1,FALSE,,14
+Formación Muñani - Miembro Superior,sedimentaria,1,FALSE,,14
+Formación Pausa,volcanosedimentaria,1,FALSE,,14
+Formación Vilquechico - Miembro Superior,sedimentaria,1,FALSE,,14
+Grupo Ambo - Miembro Medio,volcanica,1,FALSE,,14
+Grupo Palca - Evento 3,volcanica,1,FALSE,,14
+Grupo Puno - Miembro 2,sedimentaria,1,FALSE,,14
+Grupo Tacaza - Formación Orcopampa - Miembro Manto,volcanica,1,FALSE,,14
+Grupo Toquepala - Formación Quellaveco - Miembro Carpanito,volcanosedimentaria,1,FALSE,,14
+Arco Volcánico Barroso - Centro Volcánico Llallahua - Evento 3,volcanica,1,FALSE,,13
+Arco Volcánico Palca-Centro Volcánico Ocuviri - Evento 4,volcanica,1,FALSE,,13
+Arco Volcánico Palca-Centro Volcánico Yanahuara - Evento 5,volcanica,1,FALSE,,13
+Arco Volcánico Sillapaca - Centro Volcánico Zapansalla - Evento 6,volcanica,1,FALSE,,13
+Arco Volcánico Sillapaca - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Buarahuarani - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Cailloma - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Carhuac - Evento 1c,volcanica,1,FALSE,,13
+Centro Volcánico Carhuac - Evento 2d,volcanica,1,FALSE,,13
+Centro Volcánico Chancahuaña - Evento 4,volcanica,1,FALSE,,13
+Centro Volcánico Culluncuya - Evento 5,volcanica,1,FALSE,,13
+Centro Volcánico Cumaile - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Huarancayoc - Evento 2,volcanica,1,FALSE,,13
+Centro Volcánico Japo - Evento 3,volcanica,1,FALSE,,13
+Centro Volcánico Jatuncunca - Evento 2,volcanica,1,FALSE,,13
+Centro Volcánico Llenpic - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Payhual Caupar - Evento 3,volcanica,1,FALSE,,13
+Centro Volcánico Pichu - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Pucasunto - Evento 2,volcanica,1,FALSE,,13
+Centro Volcánico Sorapata - Evento 1,volcanica,1,FALSE,,13
+Centro Volcánico Yanacocha - Etapa Volcánica San José - Evento 3,volcanica,1,FALSE,,13
+"Complejo Volcánico Cerro Blanco, Cerro Saitaoco - Evento 2",volcanica,1,FALSE,,13
+Etapa Volcánica Santa Clara - Evento 1,volcanica,1,FALSE,,13
+Formación Cuico,sedimentaria,1,FALSE,,13
+Formación Llama-Miembro Sauce,volcanosedimentaria,1,FALSE,,13
+Formación Yapatera,sedimentaria,1,FALSE,,13
+Grupo Ambo - Miembro volcánico,sedimentaria,1,FALSE,,13
+Grupo Casma - Formación Huarmey,volcanosedimentaria,1,FALSE,,13
+Grupo Pucará - Formación Chambará - Miembro superior,sedimentaria,1,FALSE,,13
+Arco Volcánico Sillapaca - Centro Volcánico Turputa - Evento 1,volcanica,1,FALSE,,12
+Arco Volcánico Sillapaca - Centro Volcánico Zapansalla - Evento 4,volcanica,1,FALSE,,12
+Arco Volcánico Sillapaca-Centro Volcánico Pilinco - Evento 4,volcanica,1,FALSE,,12
+Arco Volcánico Sillapaca-Centro Volcánico Zapansalla - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico  Chinchecca - Evento 3,volcanica,1,FALSE,,12
+Centro Volcánico Anchipan - Mutis - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Antaorjo - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Cacachara - Evento 6,volcanica,1,FALSE,,12
+Centro Volcánico Cajonpuquio - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Camaquishque Hercules - Evento 2c,volcanica,1,FALSE,,12
+Centro Volcánico Camaquishque Hercules - Evento 4a,volcanica,1,FALSE,,12
+Centro Volcánico Camaquishque Hercules - Evento 6,volcanica,1,FALSE,,12
+Centro Volcánico Camaquishque Hercules - Evento 8,volcanica,1,FALSE,,12
+Centro Volcánico Chicche - Hueco Grande - Evento 6,volcanica,1,FALSE,,12
+Centro Volcánico Huangará - Evento 3,volcanica,1,FALSE,,12
+Centro Volcánico Huarmaca - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Huicnoc Alto Ruri - Evento 3b,volcanica,1,FALSE,,12
+Centro Volcánico Huicso - Evento 3,volcanica,1,FALSE,,12
+"Centro Volcánico Iscalaca, Contornasa - Evento 1",volcanica,1,FALSE,,12
+Centro Volcánico Mismi - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Negro Mayo - Evento 2,volcanica,1,FALSE,,12
+Centro Volcánico Niepos - Evento 3,volcanica,1,FALSE,,12
+Centro Volcánico Pariamachay - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Pupanday - Evento 2h,volcanica,1,FALSE,,12
+Centro Volcánico Regalado - Evento 5,volcanica,1,FALSE,,12
+Centro Volcánico Sacsajahua - Evento 3,volcanica,1,FALSE,,12
+Centro Volcánico San Pedro - Evento 9,volcanica,1,FALSE,,12
+Centro Volcánico Sapajajuana - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Sillajasa - Evento 3,volcanica,1,FALSE,,12
+Centro Volcánico Supumarca - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Suratera - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Tantahuatay - Evento 2,volcanica,1,FALSE,,12
+Centro Volcánico Tararunqui - Evento 4,volcanica,1,FALSE,,12
+Centro Volcánico Ticapallana,volcanica,1,FALSE,,12
+Centro Volcánico Tres Cruces - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Yanahorco - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Yanahorco - Evento 2,volcanica,1,FALSE,,12
+Centro Volcánico Yulaca - Evento 1,volcanica,1,FALSE,,12
+Centro Volcánico Ñequeta - Evento 1,volcanica,1,FALSE,,12
+Complejo Volcán Pichu Pichu - Evento 4,volcanica,1,FALSE,,12
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 9,volcanica,1,FALSE,,12
+Etapa Volcánica Frailones - Evento 3,volcanica,1,FALSE,,12
+Formación Camaná - Miembro Inferior,sedimentaria,1,FALSE,,12
+Formación Cercapuquio - Miembro Superior,sedimentaria,1,FALSE,,12
+Formación Condorpuña,volcanica,1,FALSE,,12
+Formación Fundo el Triunfo,sedimentaria,1,FALSE,,12
+Formación Mirador - Miembro Superior,sedimentaria,1,FALSE,,12
+Formación Pacococha - Miembro 1,volcanica,1,FALSE,,12
+Formación Pamplona,sedimentaria,1,FALSE,,12
+Formación Paruro - Miembro 2,sedimentaria,1,FALSE,,12
+Formación Talara Tablazo,sedimentaria,1,FALSE,,12
+Grupo Casma - Formación Copara - Miembro Repartición,volcanosedimentaria,1,FALSE,,12
+Grupo Maure - Formación Nequeta,volcanosedimentaria,1,FALSE,,12
+Grupo Puno - Miembro 1,sedimentaria,1,FALSE,,12
+Grupo Puno - Miembro 3,sedimentaria,1,FALSE,,12
+Secuencia Volcánica Iscay,volcanica,1,FALSE,,12
+Arco Volcánico Barroso - Centro Volcánico Cotacucho - Evento 1,volcanica,1,FALSE,,11
+Arco Volcánico Barroso-Centro Volcánico Ccapia - Evento 2,volcanica,1,FALSE,,11
+Arco Volcánico Palca-Centro Volcánico Yanahuara - Evento 8,volcanica,1,FALSE,,11
+Arco Volcánico Sillapaca-Centro Volcánico Pilinco - Evento 3,volcanica,1,FALSE,,11
+Centro Volcánico Anchipan - Mutis - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico Cañariaco - Evento 5,volcanica,1,FALSE,,11
+Centro Volcánico Chicche - Hueco Grande - Evento 3,volcanica,1,FALSE,,11
+Centro Volcánico Colquerane - Evento 3,volcanica,1,FALSE,,11
+Centro Volcánico Cotacota - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico Huallatira - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Itocasi - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Jello Jasa - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico León Huactan - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico Llaclla Orco - Evento 3,volcanica,1,FALSE,,11
+Centro Volcánico Macón - Evento 5,volcanica,1,FALSE,,11
+Centro Volcánico Minasa - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Punta Perdida - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Quelcata - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico Quesquenda - Evento 4,volcanica,1,FALSE,,11
+Centro Volcánico Quintanillo - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Runtucori - Evento 4,volcanica,1,FALSE,,11
+Centro Volcánico Salviayoc - Evento 2,volcanica,1,FALSE,,11
+Centro Volcánico Sillajasa - Evento 1,volcanica,1,FALSE,,11
+Centro Volcánico Taipacahua - Evento 1,volcanica,1,FALSE,,11
+Centro volcánico Nazaparco - Evento 7,volcanica,1,FALSE,,11
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 1a,volcanica,1,FALSE,,11
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 1c,volcanica,1,FALSE,,11
+Complejo Volcánico Carabaya - Evento 1,volcanica,1,FALSE,,11
+Formación Chicama,,,FALSE,,11
+Formación Chira,sedimentaria,1,FALSE,,11
+Formación Colqui - Miembro 1,volcanica,0.714,FALSE,,11
+Formación Ereo,volcanosedimentaria,1,FALSE,,11
+Formación Esperanza,,,FALSE,,11
+Formación Pananga,sedimentaria,1,FALSE,,11
+Formación Pucusana,sedimentaria,0.774,FALSE,,11
+Grupo Puente Piedra - Formación Ventanilla,volcanosedimentaria,1,FALSE,,11
+Secuencia Volcánica Onza,volcanica,1,FALSE,,11
+Centro Volcánico Antasello - Evento 3,volcanica,1,FALSE,,10
+Centro Volcánico Apumayo - Evento 2,volcanica,1,FALSE,,10
+Centro Volcánico Camaquishque Hercules - Evento 1b,volcanica,1,FALSE,,10
+Centro Volcánico Chuañuma - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Chuchullo - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Fusnata - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Huancure - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Huari - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Huaychayoc - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Huayquisongo - Evento 2,volcanica,1,FALSE,,10
+Centro Volcánico Huishullane - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Ichuorcco - Evento 2,volcanica,1,FALSE,,10
+Centro Volcánico Infiernillo - Evento 2,volcanica,1,FALSE,,10
+Centro Volcánico Jenchaj - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico Limacjirca - Evento 3,volcanica,1,FALSE,,10
+Centro Volcánico Misti - Evento 4,volcanica,1,FALSE,,10
+Centro Volcánico Pachas - Evento 3,volcanica,1,FALSE,,10
+Centro Volcánico Palta Cayán - Evento 2b,volcanica,1,FALSE,,10
+Centro Volcánico Pucará - Evento 3,volcanica,1,FALSE,,10
+Centro Volcánico Pupanday - Evento 2c,volcanica,1,FALSE,,10
+Centro Volcánico Pupanday - Evento 3e,volcanica,1,FALSE,,10
+Centro Volcánico Salviayoc - Evento 1,volcanica,1,FALSE,,10
+Centro Volcánico San Francisco Pachapaque - Evento 4,volcanica,1,FALSE,,10
+Centro Volcánico Tararunqui - Evento 2,volcanica,1,FALSE,,10
+"Centro Volcánico Tomaromani, Capaca, Koverane - Evento 1",volcanica,1,FALSE,,10
+Centro Volcánico Tutupaca - Evento 5,volcanica,1,FALSE,,10
+Centro Volcánico Yanacocha - Etapa Volcánica San José - Evento 4,volcanica,1,FALSE,,10
+Centro Volcánico Yanamachay - Evento 1,volcanica,1,FALSE,,10
+Complejo Volcánico Ananta - Evento 3,volcanica,1,FALSE,,10
+Complejo Volcánico Peste Jejeresca - Evento 2,volcanica,1,FALSE,,10
+Etapa Volcánica Chuquimango,volcanica,1,FALSE,,10
+Etapa Volcánica Talambo - Evento 2a,volcanica,1,FALSE,,10
+Etapa Volcánica Tual - Puruay - Evento 2,volcanica,1,FALSE,,10
+Formación Arahuay,sedimentaria,1,FALSE,,10
+Formación Castrovirreyna,volcanosedimentaria,1,FALSE,,10
+Formación Chagrapi,sedimentaria,1,FALSE,,10
+Formación Chayllacatana,volcanosedimentaria,0.973,FALSE,,10
+Formación Ingahuasi - Miembro superior,volcanosedimentaria,1,FALSE,,10
+Formación Jumasha - Miembro Inferior,sedimentaria,1,FALSE,,10
+Formación Lampa,volcanosedimentaria,1,FALSE,,10
+Formación Llama,,,FALSE,,10
+Formación Llama - Miembro Sauce,volcanosedimentaria,0.667,FALSE,,10
+Formación Marcona,sedimentaria,1,FALSE,,10
+Formación Pocobamba - Miembro Cacuan,sedimentaria,1,FALSE,,10
+Formación Río Tambo,,,FALSE,,10
+Formación Yauri - Miembro inferior,volcanosedimentaria,1,FALSE,,10
+Grupo Barroso - andesita,,,FALSE,,10
+Grupo Calipuy-Centro Volcánico Pre-Palta Cayán - Evento 1,volcanica,1,FALSE,,10
+Grupo Calipuy-Centro Volcánico Pre-Palta Cayán - Evento 2,volcanica,1,FALSE,,10
+Grupo Casma - Formación Huarmey - Miembro Superior,volcanosedimentaria,1,FALSE,,10
+Grupo Casma - Formación Lupín,volcanica,1,FALSE,,10
+Grupo Huachocolpa - Formación Chahuarma - Miembro 3,volcanica,1,FALSE,,10
+Secuencia Volcánica Chilete - Evento 3,volcanica,1,FALSE,,10
+Secuencia Volcánica Condorhuaín - Evento 2,volcanica,1,FALSE,,10
+Secuencia Volcánica Ralluna,volcanica,1,FALSE,,10
+Arco Volcánico Palca-Centro Volcánico Ocuviri - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Apaiñuño - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Cacachara - Evento 7,volcanica,1,FALSE,,9
+Centro Volcánico Cahua - Evento 1c,volcanica,1,FALSE,,9
+Centro Volcánico Camaquishque Hercules - Evento 2f,volcanica,1,FALSE,,9
+Centro Volcánico Camaquishque Hercules - Evento 5b,volcanica,1,FALSE,,9
+Centro Volcánico Cayco - Evento 4,volcanica,1,FALSE,,9
+Centro Volcánico Cañariaco - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Choquepirhua - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Choquepirhua - Evento 4,volcanica,1,FALSE,,9
+Centro Volcánico Hualca Hualca - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Huarancayoc - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Huicnoc Alto Ruri - Evento 2a,volcanica,1,FALSE,,9
+Centro Volcánico Huishullane - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Itocasi - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Jatun Huaychahui - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Jatunachachanan - Evento 1a,volcanica,1,FALSE,,9
+Centro Volcánico Jatunachachanan - Evento 2b,volcanica,1,FALSE,,9
+Centro Volcánico Jucure - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Limacjirca - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Nasca - Evento 11,volcanica,1,FALSE,,9
+Centro Volcánico Pastillo,volcanica,1,FALSE,,9
+Centro Volcánico Pistamachay - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Portugueza - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Pre-Huaura - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Pucajirca - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Pucará - Evento 4,volcanica,1,FALSE,,9
+Centro Volcánico Pupanday - Evento 5b,volcanica,1,FALSE,,9
+Centro Volcánico Runtucori - Evento 7,volcanica,1,FALSE,,9
+Centro Volcánico San Lorenzo - Evento 2,volcanica,1,FALSE,,9
+Centro Volcánico Soncco- Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Sulcachuca - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Tacsana - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Taymallani - Evento 1,volcanica,1,FALSE,,9
+Centro Volcánico Taymallani - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Yanacocha - Evento 3,volcanica,1,FALSE,,9
+Centro Volcánico Yancore - Evento 3,volcanica,1,FALSE,,9
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Sabancaya,,,FALSE,,9
+Complejo Volcánico Ananta - Evento 5,volcanica,1,FALSE,,9
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 6,volcanica,1,FALSE,,9
+Complejo volcánico Antapuna - Evento 1,volcanica,1,FALSE,,9
+Etapa Volcánica Talambo - Evento 1,volcanica,1,FALSE,,9
+Formacion Pozo - Miembro Inferior,sedimentaria,1,FALSE,,9
+Formación Apacheta - Evento 1,volcanosedimentaria,1,FALSE,,9
+Formación Apacheta - Evento superior 3,volcanosedimentaria,1,FALSE,,9
+Formación Bisbicha,volcanosedimentaria,1,FALSE,,9
+Formación Chagrapi - Miembro superior,sedimentaria,1,FALSE,,9
+Formación Ingahuasi - Miembro inferior,volcanosedimentaria,1,FALSE,,9
+Formación Lacsacocha,sedimentaria,1,FALSE,,9
+Formación Mainique - Miembro Inferior,sedimentaria,1,FALSE,,9
+Formación Paccaritambo,sedimentaria,1,FALSE,,9
+Formación Pararín,,,FALSE,,9
+Formación Pocobamba - Miembro Shuco,sedimentaria,1,FALSE,,9
+Formación Puquio - Miembro 2,volcanosedimentaria,1,FALSE,,9
+Formación Tantará - Miembro 4,volcanosedimentaria,1,FALSE,,9
+Grupo Casma - Formación Cochapunta,volcanosedimentaria,1,FALSE,,9
+Grupo Toquepala - Formación Huaracane - Miembro 6,volcanosedimentaria,1,FALSE,,9
+Grupo Yura - Formación Labra - Miembro Inferior,,,FALSE,,9
+Arco Volcánico Sillapaca-Centro Volcánico Vendisa - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Anchipan - Mutis - Evento 5,volcanica,1,FALSE,,8
+Centro Volcánico Arichua - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Atarani - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Atazaico - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Carhuac - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Chibemi - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Chicche - Hueco Grande - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Chila - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Choccehuacgra - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Chuañuma - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Chuculla - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Colancajasa - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Colquerane - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Condorsenga - Evento 3b,volcanica,1,FALSE,,8
+Centro Volcánico Condortiana - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Firura - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Hirupichu - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Huarancante - Evento 4,volcanica,1,FALSE,,8
+Centro Volcánico Huicso - Evento 4,volcanica,1,FALSE,,8
+Centro Volcánico Ichuorcco - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Inciensocucho - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Jasaya - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Jatun Huaychahui - Evento 4,volcanica,1,FALSE,,8
+Centro Volcánico Madriyoc - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Nasanasane - Evento 5,volcanica,1,FALSE,,8
+Centro Volcánico Niepos - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Pataccocha - Evento 4,volcanica,1,FALSE,,8
+Centro Volcánico Pre-Huaura - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Pucará - Evento 5,volcanica,1,FALSE,,8
+Centro Volcánico Pupanday - Evento 2b,volcanica,1,FALSE,,8
+Centro Volcánico Putajasa - Evento 1,volcanica,1,FALSE,,8
+Centro Volcánico Regalado - Evento 6,volcanica,1,FALSE,,8
+Centro Volcánico Rumiorco - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Runtucori - Evento 6,volcanica,1,FALSE,,8
+Centro Volcánico Soncco- Evento 5,volcanica,1,FALSE,,8
+Centro Volcánico Suratera - Evento 4,volcanica,1,FALSE,,8
+Centro Volcánico Tacamani - Evento 3,volcanica,1,FALSE,,8
+Centro Volcánico Yanacocha - Evento 2,volcanica,1,FALSE,,8
+Centro Volcánico Yanahorco - Evento 4,volcanica,1,FALSE,,8
+Centro volcánico Sibayo - Evento 1,volcanica,1,FALSE,,8
+Complejo Volcán Pichu Pichu - Evento 2,volcanica,1,FALSE,,8
+Complejo Volcánico Ananta - Evento 2,volcanica,1,FALSE,,8
+Complejo Volcánico Andahua,volcanica,1,FALSE,,8
+Complejo volcánico Aldabas Condori - Centro volcánico Condori - Evento 1,volcanica,1,FALSE,,8
+Etapa Volcánica Santa Clara - Evento 2,volcanica,1,FALSE,,8
+Formación Acobamba - Miembro Superior,volcanosedimentaria,1,FALSE,,8
+Formación Aniso - Miembro 3,volcanosedimentaria,1,FALSE,,8
+Formación Ayacucho - Miembro Inferior 3,volcanosedimentaria,1,FALSE,,8
+Formación Breas,,,FALSE,,8
+Formación Calasaya,sedimentaria,1,FALSE,,8
+Formación Cotahuasi,volcanosedimentaria,1,FALSE,,8
+Formación Lupín,,,FALSE,,8
+Formación Paruro - Miembro 1,sedimentaria,1,FALSE,,8
+Formación Pelado,sedimentaria,1,FALSE,,8
+Formación Quilque,sedimentaria,1,FALSE,,8
+Grupo Calipuy - Miembro Inferior,volcanica,1,FALSE,,8
+"Grupo Calipuy - lavas, rocas piroclásticos",,,FALSE,,8
+Grupo Moho,,,FALSE,,8
+Grupo Puno - Formación Ciguaya,sedimentaria,1,FALSE,,8
+Grupo Tacaza - Miembro 8,volcanosedimentaria,1,FALSE,,8
+Grupo Yura - Formación Labra - Miembro Superior,,,FALSE,,8
+Secuencia Volcánica Rumicolca,volcanica,1,FALSE,,8
+Arco Volcánico Barroso,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca - Centro Volcánico Calliata -  Evento 1,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca - Centro Volcánico Calliata -  Evento 2,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca-Centro Volcánico Machu Condori - Evento 3,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca-Centro Volcánico Pilinco - Evento 1,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca-Centro Volcánico Vendisa - Evento 3,volcanica,1,FALSE,,7
+Arco Volcánico Sillapaca-Centro volcánico Chungara - Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico  Chinchecca - Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico Ajo Sunto - Evento 6,volcanica,1,FALSE,,7
+Centro Volcánico Ana Sumi - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico Anchipan - Mutis - Evento 7,volcanica,1,FALSE,,7
+Centro Volcánico Ccorihuiri - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Centinela - Evento 2d,volcanica,1,FALSE,,7
+Centro Volcánico Chaupi Orco - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Chocco - Evento 4,volcanica,1,FALSE,,7
+"Centro Volcánico Chuaña, Quenamache - Evento 1",volcanica,1,FALSE,,7
+Centro Volcánico Condorillo - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico Condorsenga - Evento 1b,volcanica,1,FALSE,,7
+Centro Volcánico Coropuna - Evento 8,volcanica,1,FALSE,,7
+Centro Volcánico Culluncuya - Evento 4,volcanica,1,FALSE,,7
+Centro Volcánico Cumaile - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico Curahuara - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Cururupa - Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico Cusicancha - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Huichorca - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Huicnoc Alto Ruri - Evento 6b,volcanica,1,FALSE,,7
+Centro Volcánico Jarhuay - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Jatunachachanan - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico La Granja - Evento 4b,volcanica,1,FALSE,,7
+Centro Volcánico Lucho Jahuanapampa - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Millo - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Parag - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Payhual Caupar - Evento 5,volcanica,1,FALSE,,7
+Centro Volcánico Pistamachay - Evento 6,volcanica,1,FALSE,,7
+Centro Volcánico Pucasunto - Evento 4,volcanica,1,FALSE,,7
+Centro Volcánico Pumaranra - Evento 4,volcanica,1,FALSE,,7
+Centro Volcánico Quesocoto - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Queñuta Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico Runtucori - Evento 5,volcanica,1,FALSE,,7
+Centro Volcánico Sacrakure,volcanica,1,FALSE,,7
+Centro Volcánico Salpo - Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico Santa Cruz - Evento 2,volcanica,1,FALSE,,7
+Centro Volcánico Sara Sara - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico Solimana - Evento 3,volcanica,1,FALSE,,7
+Centro Volcánico Soncco- Evento 6,volcanica,1,FALSE,,7
+Centro Volcánico Suches - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Tayacucho - Evento 1,volcanica,1,FALSE,,7
+Centro Volcánico Vilachuncara - Evento 1,volcanica,1,FALSE,,7
+Centro volcánico Parag - Evento 3f,volcanica,1,FALSE,,7
+Centro volcánico Peste - Evento 4,volcanica,1,FALSE,,7
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 2c,volcanica,1,FALSE,,7
+"Complejo Volcánico Cerro Blanco, Cerro Saitaoco - Evento 1",volcanica,1,FALSE,,7
+Complejo Volcánico Ticsani - Evento 3,volcanica,1,FALSE,,7
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 7,volcanica,1,FALSE,,7
+Formación Apacheta - Evento 2,volcanosedimentaria,1,FALSE,,7
+Formación Apacheta - Evento inferior 1,volcanosedimentaria,1,FALSE,,7
+Formación Cercapuquio - Miembro Medio,sedimentaria,1,FALSE,,7
+Formación Huaranguillo - Miembro Inferior,volcanosedimentaria,1,FALSE,,7
+Formación Huarochirí - Miembro 3,volcanica,1,FALSE,,7
+Formación Livitaca,sedimentaria,1,FALSE,,7
+Formación Pichu - Miembro Superior,volcanosedimentaria,1,FALSE,,7
+Formación Porculla,,,FALSE,,7
+Formación Quilmaná,,,FALSE,,7
+Formación Rumihuasi - Miembro 2,volcanosedimentaria,1,FALSE,,7
+Formación Rumihuasi - Miembro 3,volcanosedimentaria,1,FALSE,,7
+Grupo Calipuy - Caldera Sanjo - Etapa 1,volcanica,1,FALSE,,7
+Grupo Tacaza - Centro Volcánico Santa Bárbara - Evento 3,volcanica,1,FALSE,,7
+Grupo Toquepala - Formación Quellaveco - Miembro Tinajones,volcanosedimentaria,1,FALSE,,7
+Secuencia Volcánica Actapa - Evento 1,volcanica,1,FALSE,,7
+Secuencia Volcánica Cajatambo - Evento 1,volcanica,1,FALSE,,7
+Secuencia Volcánica Cajatambo - Evento 3,volcanica,1,FALSE,,7
+Secuencia Volcánica Corralmayo,volcanica,1,FALSE,,7
+Secuencia Volcánica Quillisani - Evento 1,volcanosedimentaria,1,FALSE,,7
+Secuencia Volcánica San Pablo - Evento 2,volcanica,1,FALSE,,7
+Secuencia volcanica Irman - Evento 2,volcanica,1,FALSE,,7
+Andesita,volcanica,0.8,FALSE,,6
+Arco Volcánico Sillapaca - Centro Volcánico Turputa - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Aconcahua - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Acos - Evento 1e,volcanica,1,FALSE,,6
+Centro Volcánico Ajana - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Antacillo - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Antaorjo - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Azuca - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Camaquishque Hercules - Evento 3d,volcanica,1,FALSE,,6
+Centro Volcánico Catayle - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Cayco - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Chancahuaña - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico Choquepirhua - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico Concayllo - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Condorsayana - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Cumaile - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Curahuara - Evento 4,volcanica,1,FALSE,,6
+Centro Volcánico Firura - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Huarancante - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Huarinota - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Huaychayoc - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Huayquisongo - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Incapacha - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Inciensocucho - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Itaniyayoc - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Jasaya - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Jasaya - Evento 4,volcanica,1,FALSE,,6
+Centro Volcánico Jasaya - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico La Granja - Evento 6,volcanica,1,FALSE,,6
+Centro Volcánico Mesapata - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Mismi - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico Nasca - Evento 7,volcanica,1,FALSE,,6
+Centro Volcánico Negro Mayo - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Otocuro - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Pachachaca - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Palta Cayán - Evento 3a,volcanica,1,FALSE,,6
+Centro Volcánico Parag - Evento 3d,volcanica,1,FALSE,,6
+Centro Volcánico Pariamachay - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico Pasto Grande - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Patorumi Fortaleza - Evento 2a,volcanica,1,FALSE,,6
+Centro Volcánico Pauccaray -  Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Payhual Caupar - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Payhual Caupar - Evento 8,volcanica,1,FALSE,,6
+Centro Volcánico Pistamachay - Evento 5,volcanica,1,FALSE,,6
+Centro Volcánico Pollailla - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Pumaranra - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Quelcata - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Quesocoto - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Runtucori - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Taipacahua - Evento 4,volcanica,1,FALSE,,6
+Centro Volcánico Tantachual - Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Tantachual - Evento 8,volcanica,1,FALSE,,6
+Centro Volcánico Toritos - Evento 2,volcanica,1,FALSE,,6
+Centro Volcánico Ubinas -  Evento 1,volcanica,1,FALSE,,6
+Centro Volcánico Ulto Cruz Ticas - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Yucamane-Yucamane Chico - Evento 3,volcanica,1,FALSE,,6
+Centro Volcánico Yucamane-Yucamane Chico - Evento 6,volcanica,1,FALSE,,6
+Centro volcánico Cerro Aceruta - Evento 2,volcanica,1,FALSE,,6
+Centro volcánico Sibayo - Evento 2,volcanica,1,FALSE,,6
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 3a,volcanica,1,FALSE,,6
+Complejo Volcánico Huancara - Evento 5,volcanica,1,FALSE,,6
+Complejo Volcánico Maralinane - Evento 2,volcanica,1,FALSE,,6
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Rushos - Evento 5,volcanica,1,FALSE,,6
+Depósito Fluvial,sedimento,1,FALSE,,6
+Domo Evaporítico,,,FALSE,,6
+Etapa Volcánica Chilete - Evento 2,volcanica,1,FALSE,,6
+Formación Caudalosa-Secuencia 4,volcanica,1,FALSE,,6
+Formación Echinocyamus,sedimentaria,1,FALSE,,6
+Formación Huamancay,volcanosedimentaria,1,FALSE,,6
+Formación Huanca,sedimentaria,1,FALSE,,6
+Formación Huanca - Miembro Huasamayo,volcanosedimentaria,0.8,FALSE,,6
+Formación Ingahuasi,volcanosedimentaria,1,FALSE,,6
+Formación Málaga - Miembro Superior,metasedimentaria,1,FALSE,,6
+Formación Namballe - Miembro La Balsa,sedimentaria,1,FALSE,,6
+Formación Palegreda,sedimentaria,1,FALSE,,6
+Formación Pariñas,sedimentaria,1,FALSE,,6
+Formación Porvenir,sedimentaria,1,FALSE,,6
+Formación Río Blanco,volcanosedimentaria,1,FALSE,,6
+Formación Sandia - Miembro Inferior,sedimentaria,1,FALSE,,6
+"Formación Santa, Carhuaz",,,FALSE,,6
+Formación Santo Domingo - Miembro Acobamba,volcanosedimentaria,1,FALSE,,6
+Formación Tinajones,volcanosedimentaria,1,FALSE,,6
+Formación Ushno,sedimentaria,1,FALSE,,6
+Formación Yanama - Miembro 3,volcanica,1,FALSE,,6
+Formación Yorongos,sedimentaria,1,FALSE,,6
+Grupo Casma - Formación Pararín - Miembro 2,volcanosedimentaria,1,FALSE,,6
+Grupo Mitu - sedimentario,sedimentario,1,FALSE,,6
+Arco Volcánico Sillapaca - Centro Volcánico Calliata -  Evento 3,volcanica,1,FALSE,,5
+Arco Volcánico Sillapaca - Centro Volcánico Zapansalla - Evento 5,volcanica,1,FALSE,,5
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 6,volcanica,1,FALSE,,5
+Centro Volcánico Acos - Evento 2a,volcanica,1,FALSE,,5
+Centro Volcánico Ajo Sunto - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Ajo Sunto - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Ana Sumi - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Anchipan - Mutis - Evento 6,volcanica,1,FALSE,,5
+Centro Volcánico Antajave - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Apumayo - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Asnuni - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Ayachi - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Azuca - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Azuca - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Azuca - Evento 6,volcanica,1,FALSE,,5
+Centro Volcánico Camaquishque Hercules - Evento 2b,volcanica,1,FALSE,,5
+Centro Volcánico Camaquishque Hercules - Evento 5a,volcanica,1,FALSE,,5
+Centro Volcánico Carhuac - Evento 2e,volcanica,1,FALSE,,5
+Centro Volcánico Ccorihuiri - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Ccorihuiri - Evento 5,volcanica,1,FALSE,,5
+Centro Volcánico Centinela - Evento 2c,volcanica,1,FALSE,,5
+Centro Volcánico Cerro Blanco - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Chacoma - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Chalhuamayo - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Chibemi - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Chocco - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Chuañuma - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Coropuna - Evento 7,volcanica,1,FALSE,,5
+Centro Volcánico Coropuna - Evento 9,volcanica,1,FALSE,,5
+Centro Volcánico Cotacota - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Culluncuya - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Cunica,volcanica,1,FALSE,,5
+Centro Volcánico El Fraile - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Huari - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Huarinota - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Huichorca - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Huicnoc Alto Ruri - Evento 1c,volcanica,1,FALSE,,5
+Centro Volcánico Huicnoc Alto Ruri - Evento 2c,volcanica,1,FALSE,,5
+Centro Volcánico Huicnoc Alto Ruri - Evento 3e,volcanica,1,FALSE,,5
+Centro Volcánico Huilachiri - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Huisula - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Iscu Orcco - Evento 9,volcanica,1,FALSE,,5
+Centro Volcánico Jarhuay - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Jatun Huaychahui - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Jenchaj - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Llanquiri - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Loriscota - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Malmanya - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Nasanasane - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Orcco,volcanica,1,FALSE,,5
+Centro Volcánico Parcachata - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Pariamachay - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Pariamachay - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Payhual Caupar - Evento 4,volcanica,1,FALSE,,5
+Centro Volcánico Pistamachay - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Pucacoto - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Pucará - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Pucasunto - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Pupanday - Evento 2d,volcanica,1,FALSE,,5
+Centro Volcánico Queso Rupasca - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Regalado,volcanica,1,FALSE,,5
+Centro Volcánico San Francisco de Piñón - Evento 1,volcanica,1,FALSE,,5
+Centro Volcánico Sasahuini - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Sorapata - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Sulcachuca - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Tantachual - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Tirane - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Tutupaca - Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Ubinas -  Evento 3,volcanica,1,FALSE,,5
+Centro Volcánico Yanacancha - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Yanacocha,volcanica,0.745,FALSE,,5
+Centro Volcánico Yanacocha - Etapa Volcánica San José - Evento 2,volcanica,1,FALSE,,5
+Centro Volcánico Yanacocha - Evento 4,volcanica,1,FALSE,,5
+Centro volcánico Quelcata - Evento 4,volcanica,1,FALSE,,5
+Complejo Fisural Barroso - Evento 3,volcanica,1,FALSE,,5
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 1b,volcanica,1,FALSE,,5
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Sabancaya - Evento 3a,volcanica,1,FALSE,,5
+"Complejo Volcánico Cerro Blanco, Cerro Saitaoco - Evento 3",volcanica,1,FALSE,,5
+Complejo Volcánico Maralinane - Evento 5,volcanica,1,FALSE,,5
+Complejo Volcánico Oquelaca - Evento 3,volcanica,1,FALSE,,5
+Complejo Volcánico Sulluma - Evento 2,volcanica,1,FALSE,,5
+Complejo Volcánico Sulluma - Evento 9,volcanica,1,FALSE,,5
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Rushos - Evento 4,volcanica,1,FALSE,,5
+Complejo Volcánico Yanacocha - Secuencia Volcánica San José - Evento 1,volcanica,1,FALSE,,5
+Complejo volcánico Chucapacca,volcanica,1,FALSE,,5
+Formación Cajaruro,sedimentaria,1,FALSE,,5
+Formación Capillune - Miembro Superior,sedimentaria,1,FALSE,,5
+Formación Carlos Francisco - Miembro Tablachaca,sedimentaria,0.733,FALSE,,5
+Formación Carpitas,sedimentaria,1,FALSE,,5
+Formación Farrat,,,FALSE,,5
+Formación Gigantal,sedimentaria,1,FALSE,,5
+Formación Jumasha - Miembro superior,sedimentaria,1,FALSE,,5
+Formación Labra,,,FALSE,,5
+Formación Mirador,sedimentaria,1,FALSE,,5
+Formación Orcopampa - Miembro Aicaje,volcanica,1,FALSE,,5
+Formación Orcopampa - Miembro Manto,,,FALSE,,5
+Formación Orcopampa - Miembro Santa Rosa,,,FALSE,,5
+Formación Verónica,sedimentaria,1,FALSE,,5
+Grupo Barroso - Miembro inferior 1,volcanica,1,FALSE,,5
+Grupo Barroso - Miembro inferior 2,volcanica,1,FALSE,,5
+Grupo Barroso - andesita porfídica,,,FALSE,,5
+"Grupo Barroso - dacita, andesita",,,FALSE,,5
+Grupo Calipuy - Centro Volcánica Colorado - Etapa 1,volcanica,1,FALSE,,5
+Grupo Chicama - Miembro Superior,sedimentaria,1,FALSE,,5
+Grupo Huachocolpa - Formación Chahuarma - Miembro 4,volcanica,1,FALSE,,5
+Grupo Puente Piedra - Formación Ancón,volcanosedimentaria,1,FALSE,,5
+Grupo Quilquiñan – Formación Romirón,sedimentaria,1,FALSE,,5
+Grupo Toquepala - Formación Quellaveco - Miembro Asana,volcanosedimentaria,1,FALSE,,5
+Secuencia Volcánica Antapacay - Evento 1,volcanica,1,FALSE,,5
+Secuencia Volcánica Untuma,volcanica,1,FALSE,,5
+Alteración,cuaternario,1,FALSE,,4
+Arco Volcánico Palca - Centro Volcánico Yanahuara - Evento 3,volcanica,1,FALSE,,4
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 2,volcanica,1,FALSE,,4
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 5,volcanica,1,FALSE,,4
+Centro  Volcánico Sengata - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Ajo Sunto - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Ancaccahua,volcanica,1,FALSE,,4
+Centro Volcánico Ancaray Jahuana - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Ancaray-Jatun Jenhua - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Ancase - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Antacillo - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Antacillo - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Atarani - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Azul Pillune - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Camaquishque Hercules - Evento 2a,volcanica,1,FALSE,,4
+Centro Volcánico Camaquishque Hercules - Evento 3a,volcanica,1,FALSE,,4
+Centro Volcánico Catayle - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Cayco - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Chalhuamayo - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Chibemi - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Chicche - Hueco Grande - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Chincho - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Chojochojone - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Colquerane - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Condorillo - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Condorsenga - Evento 2a,volcanica,1,FALSE,,4
+Centro Volcánico Coropuna - Evento 5,volcanica,1,FALSE,,4
+Centro Volcánico Crespo - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Cuchinasa - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Ecma - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Fierro Chumpi - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Fusnata - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Huaripampa - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Huayquisongo - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Huicnoc Alto Ruri - Evento 4a,volcanica,1,FALSE,,4
+Centro Volcánico Huicnoc Alto Ruri - Evento 7b,volcanica,1,FALSE,,4
+Centro Volcánico Huilachiri - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Iscu Orcco - Evento 8,volcanica,1,FALSE,,4
+Centro Volcánico Itaniyayoc - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Jatunachachanan - Evento 1b,volcanica,1,FALSE,,4
+Centro Volcánico Jatunachachanan - Evento 2a,volcanica,1,FALSE,,4
+Centro Volcánico Jerunta- Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Juculla - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Leque Leque - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Llihua - Evento 3,volcanica,1,FALSE,,4
+"Centro Volcánico López Extraña, Ichurasi - Evento 2",volcanica,1,FALSE,,4
+Centro Volcánico Negro Mayo - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Orcochonta - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Pachachaca - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Pachas - Evento 4,volcanica,1,FALSE,,4
+Centro Volcánico Pacsihuanqui - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Palta Cayán - Evento 1c,volcanica,1,FALSE,,4
+Centro Volcánico Palta Cayán - Evento 1e,volcanica,1,FALSE,,4
+Centro Volcánico Pichacollo - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Pupanday - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Pupanday - Evento 3b,volcanica,1,FALSE,,4
+Centro Volcánico Quesllampo - Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Queso Rupasca - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Quintanillo - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Regalado - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico San Pedro - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico San Pedro - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Sogopegan - Evento 3,volcanica,1,FALSE,,4
+Centro Volcánico Soncco- Evento 1,volcanica,1,FALSE,,4
+Centro Volcánico Sotaya - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Tantachual - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Ubinas -  Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Ulto Cruz Ticas - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Yaurina - Evento 2,volcanica,1,FALSE,,4
+Centro Volcánico Yucamane-Yucamane Chico - Evento 5,volcanica,1,FALSE,,4
+Centro volcánico Chonta - Evento 2,volcanica,1,FALSE,,4
+Centro volcánico Chonta - Evento 3,volcanica,1,FALSE,,4
+Complejo Volcánico Auquihuato - Evento 3,volcanica,1,FALSE,,4
+Complejo Volcánico Cotañane - Evento 3,volcanica,1,FALSE,,4
+Complejo Volcánico Encajine,volcanica,1,FALSE,,4
+Complejo Volcánico Maralinane - Evento 3,volcanica,1,FALSE,,4
+Complejo Volcánico Ticsani - Evento 6,volcanica,1,FALSE,,4
+Complejo Volcánico Ticsani - Evento 9,volcanica,1,FALSE,,4
+Domo - sal,,,FALSE,,4
+Etapa Volcánica Frailones - Evento 5,volcanica,1,FALSE,,4
+Formación Ayacucho - Miembro Inferior 2,volcanosedimentaria,1,FALSE,,4
+Formación Chincheros,sedimentaria,1,FALSE,,4
+Formación Crisnejas,sedimentaria,1,FALSE,,4
+Formación Hualhuani,,,FALSE,,4
+Formación Huambo - Miembro Superior,volcanica,1,FALSE,,4
+Formación Huambos,,,FALSE,,4
+Formación Huayllay - Miembro inferior,volcanosedimentaria,1,FALSE,,4
+Formación Julcani - Miembro Superior,volcanosedimentaria,1,FALSE,,4
+"Formación Jumasha, Celendín",,,FALSE,,4
+Formación Mainique - Miembro Medio,sedimentaria,1,FALSE,,4
+"Formación Pariatambo, Jumasha",sedimentaria,1,FALSE,,4
+Formación Rumichaca - Miembro Inferior,volcanosedimentaria,1,FALSE,,4
+Formación Santa Lucía,volcanica,0.7,FALSE,,4
+Formación Shimbe-miembro superior,volcanosedimentaria,1,FALSE,,4
+Formación Vilquechico-Miembro Salinas,sedimentaria,1,FALSE,,4
+Grupo Barroso,volcanica,1,FALSE,,4
+Grupo Barroso - Miembro superior 2,volcanica,1,FALSE,,4
+Grupo Barroso - toba de cristales,,,FALSE,,4
+Grupo Calipuy - Caldera Sanjo - Etapa 2,volcanica,1,FALSE,,4
+Grupo Calipuy - Centro Volcánica Colorado - Etapa 2,volcanica,1,FALSE,,4
+Grupo Goyllarisquizga - Miembro Superior,sedimentaria,1,FALSE,,4
+Grupo Nazca,,,FALSE,,4
+Grupo Puno - Formación Muñani - Miembro Medio,sedimentaria,1,FALSE,,4
+Grupo Yuncaypata - Formación Paucarbamba,sedimentaria,1,FALSE,,4
+Secuencia Volcánica  Soncolla - Evento 2,volcanica,1,FALSE,,4
+Secuencia Volcánica Cullcorjo - Evento 2,volcanica,1,FALSE,,4
+Secuencia Volcánica Palca - Evento 2,volcanica,1,FALSE,,4
+Secuencia Volcánica Río Chilli - Evento 1,volcanica,1,FALSE,,4
+Secuencia Volcánica San Pablo - Evento 3,volcanica,1,FALSE,,4
+Secuencia Volcánica Saygua - Evento 1,volcanica,1,FALSE,,4
+Arco Volcánico Palca-Centro Volcánico Ocuviri - Evento 1,volcanica,1,FALSE,,3
+Arco Volcánico Palca-Centro Volcánico Yanahuara - Evento 6,volcanica,1,FALSE,,3
+Arco Volcánico Sillapaca,volcanica,1,FALSE,,3
+Arco Volcánico Sillapaca - Centro Volcánico Turputa - Evento 4,volcanica,1,FALSE,,3
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Accocoto - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Aconcahua - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Acos - Evento 2c,volcanica,1,FALSE,,3
+Centro Volcánico Acos - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Ancase - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Anchipan - Mutis - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Antacillo - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Apaiñuño - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Ayachi - Evento 5,volcanica,1,FALSE,,3
+Centro Volcánico Azul Pillune - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Balconyane - Evento 2,volcanica,1,FALSE,,3
+"Centro Volcánico Bencasi, Pichu",volcanica,1,FALSE,,3
+Centro Volcánico Cacachara - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Catalina - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Catalina - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Catán - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Chacoma - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Chalhuamayo - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Chancahuaña - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Chocco - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Chocco - Evento 5,volcanica,1,FALSE,,3
+Centro Volcánico Chuañuma - Evento 6,volcanica,1,FALSE,,3
+Centro Volcánico Cochaquillo - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Concayllo - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Condor Pico - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Condorillo - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Condorsenga - Evento 3a,volcanica,1,FALSE,,3
+Centro Volcánico Condortiana - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Cunya Pinta - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Curahuara - Evento 5,volcanica,1,FALSE,,3
+Centro Volcánico Ecma - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Huacallani - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Hualchiri - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Huarancayoc - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Huaura - Evento 2b,volcanica,1,FALSE,,3
+Centro Volcánico Huaychayoc - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Huicnoc Alto Ruri - Evento 3a,volcanica,1,FALSE,,3
+Centro Volcánico Huicnoc Alto Ruri - Evento 3d,volcanica,1,FALSE,,3
+Centro Volcánico Huicnoc Alto Ruri - Evento 4c,volcanica,1,FALSE,,3
+Centro Volcánico Huicnoc Alto Ruri - Evento 5,volcanica,1,FALSE,,3
+Centro Volcánico Huicso - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Ichuorcco - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Incapacha - Evento 5,volcanica,1,FALSE,,3
+Centro Volcánico Iscu Orcco - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Iscu Orcco - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Japo - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Jarhuay - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Jasaya - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Juculla - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Leque Leque - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Llihua - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Llihua - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Macón - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Mesapata - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Minatas - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Misti - Evento 8,volcanica,1,FALSE,,3
+Centro Volcánico Nasanasane - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Nazaparco - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Nocarane - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Orcochonta - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Pistamachay - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Pucacoto - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Pupanday - Evento 3a,volcanica,1,FALSE,,3
+Centro Volcánico Pupanday - Evento 4c,volcanica,1,FALSE,,3
+Centro Volcánico Quiruvilca - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Rumiorco - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Rumiorco - Evento 4,volcanica,1,FALSE,,3
+"Centro Volcánico San Francisco Ccallanave, Yllimani - Evento 4",volcanica,1,FALSE,,3
+Centro Volcánico San Francisco Pachapaque - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico San Pedro - Evento 6,volcanica,1,FALSE,,3
+Centro Volcánico Sasahuini - Evento 2,volcanica,1,FALSE,,3
+Centro Volcánico Sillana - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Soncco- Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Taipacahua - Evento 3,volcanica,1,FALSE,,3
+Centro Volcánico Tantachual - Evento 6,volcanica,1,FALSE,,3
+Centro Volcánico Tantahuatay - Evento 1,volcanica,1,FALSE,,3
+Centro Volcánico Tutupaca - Evento 4,volcanica,1,FALSE,,3
+Centro Volcánico Yanacocha Sur,volcanica,1,FALSE,,3
+Centro Volcánico Yulaca - Evento 2,volcanica,1,FALSE,,3
+Centro volcánico Cerro Aceruta - Evento 1,volcanica,1,FALSE,,3
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Ampato - Evento 3b,volcanica,1,FALSE,,3
+Complejo Volcánico Ananta - Evento 1,volcanica,1,FALSE,,3
+Complejo Volcánico Ananta - Evento 4,volcanica,1,FALSE,,3
+Complejo Volcánico Huancara - Evento 1,volcanica,1,FALSE,,3
+Complejo Volcánico Oquelaca - Evento 1,volcanica,1,FALSE,,3
+Complejo Volcánico Oquelaca - Evento 2,volcanica,1,FALSE,,3
+Complejo Volcánico Ticsani - Evento 4,volcanica,1,FALSE,,3
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Rushos - Evento 1,volcanica,1,FALSE,,3
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Rushos - Evento 2,volcanica,1,FALSE,,3
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 2,volcanica,1,FALSE,,3
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 5,volcanica,1,FALSE,,3
+Complejo Volcánico Virotón,volcanica,1,FALSE,,3
+Complejo volcánico Aldabas Condori - Centro volcánico Condori - Evento 3,volcanica,1,FALSE,,3
+Etapa Volcánica San Pablo,volcanica,1,FALSE,,3
+Etapa Volcánica de Huangas - Evento 1,volcanica,1,FALSE,,3
+Formación Alpabamba - Miembro Pomacocha,volcanica,1,FALSE,,3
+Formación Anchihuay,sedimentaria,1,FALSE,,3
+Formación Apacheta - Evento superior 1,volcanica,1,FALSE,,3
+Formación Apacheta - Evento superior 5,volcanica,1,FALSE,,3
+Formación Apacheta - Evento superior 9,volcanica,1,FALSE,,3
+Formación Atunsulla,sedimentaria,1,FALSE,,3
+"Formación Cachiyacu, Huchpayacu",,,FALSE,,3
+Formación Chihuata,volcanosedimentaria,1,FALSE,,3
+Formación Jahuay Negro,,,FALSE,,3
+Formación Lantorache,volcanica,1,FALSE,,3
+Formación Mainique - Miembro Superior,sedimentaria,1,FALSE,,3
+Formación Pachachuayjo,sedimentaria,1,FALSE,,3
+"Formación Pariahuanca, Chúlec, Pariatambo",sedimentaria,1,FALSE,,3
+"Formación Quilque, Chilca",sedimentaria,1,FALSE,,3
+Formación San Juan - Miembro Huasipara,sedimentaria,1,FALSE,,3
+Formación Santa,,,FALSE,,3
+Formación Santo Domingo - Miembro Antacalla,volcanosedimentaria,1,FALSE,,3
+Formación Sarpane,volcanica,1,FALSE,,3
+Formación Vilquechico - Miembro Surichata,sedimentaria,1,FALSE,,3
+Grupo Barroso - toba,,,FALSE,,3
+Grupo Calipuy - Miembro superior,volcanica,1,FALSE,,3
+Grupo Huachocolpa - Formación Chahuarma - Miembro 2,volcanica,1,FALSE,,3
+Grupo Mitu - Miembro Shimayacu,sedimentaria,0.833,FALSE,,3
+Grupo Morro Solar,sedimentaria,1,FALSE,,3
+Grupo Morro Solar - Formación Salto del Fraile,sedimentaria,1,FALSE,,3
+Grupo Salas,,,FALSE,,3
+Grupo Tacaza - Miembro Superior,volcanosedimentaria,1,FALSE,,3
+Grupo Toquepala - Formación Huaracane - Miembro 3,volcanosedimentaria,1,FALSE,,3
+Grupo Toquepala - Formación Inogoya,volcanosedimentaria,1,FALSE,,3
+Laguna seca,,,FALSE,,3
+Océano Pacífico,,,FALSE,,3
+Secuencia Volcánica  Soncolla - Evento 1,volcanica,1,FALSE,,3
+Secuencia Volcánica Acocunca,volcanica,1,FALSE,,3
+Secuencia Volcánica Cajatambo - Evento 2,volcanica,1,FALSE,,3
+Secuencia Volcánica Cullcorjo - Evento 1,volcanica,1,FALSE,,3
+Secuencia Volcánica Jollapata - Evento 1,volcanica,1,FALSE,,3
+Secuencia Volcánica Quinsachata,volcanica,1,FALSE,,3
+Secuencia Volcánica Río Chilli - Evento 2,volcanica,1,FALSE,,3
+Secuencia volcanica Irman - Evento 1,volcanica,1,FALSE,,3
+Secuencia volcanica Irman - Evento 3,volcanica,1,FALSE,,3
+Secuencia volcanica Irman - Evento 4,volcanica,1,FALSE,,3
+Arco Volcánico Barroso-Centro Volcánico Umayo - Evento 2,volcanica,1,FALSE,,2
+Arco Volcánico Palca - Centro Volcánico Yanahuara - Evento 1,volcanica,1,FALSE,,2
+Arco Volcánico Palca-Centro Volcánico Yanahuara - Evento 7,volcanica,1,FALSE,,2
+Arco Volcánico Sillapaca - Centro Volcánico Calliata -  Evento 4,volcanica,1,FALSE,,2
+Arco Volcánico Sillapaca - Centro Volcánico Turputa - Evento 5,volcanica,1,FALSE,,2
+Arco Volcánico Sillapaca - Centro Volcánico Zapansalla - Evento 2,volcanica,1,FALSE,,2
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 1,volcanica,1,FALSE,,2
+Arco Volcánico Sillapaca-Centro Volcánico Colquecahua - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico  Chinchecca - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Acos - Evento 1b,volcanica,1,FALSE,,2
+Centro Volcánico Acos - Evento 1d,volcanica,1,FALSE,,2
+Centro Volcánico Ajana - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Ajo Sunto - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Ajopichaca - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Anchipan - Mutis - Evento 8,volcanica,1,FALSE,,2
+Centro Volcánico Antarazo - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Antasello - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Apalcocha - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Ayuncora - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Balconyane - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Bellavista - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Calqui - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Camaquishque Hercules - Evento 1c,volcanica,1,FALSE,,2
+Centro Volcánico Camaquishque Hercules - Evento 2e,volcanica,1,FALSE,,2
+Centro Volcánico Camaquishque Hercules - Evento 9b,volcanica,1,FALSE,,2
+Centro Volcánico Carhuac - Evento 1d,volcanica,1,FALSE,,2
+Centro Volcánico Carhuac - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Chincho - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Chuquiananta - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Chuquimunco,volcanica,1,FALSE,,2
+Centro Volcánico Chuño - Chinchin - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Cochaquillo - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Colquerane - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Condorillo - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Condortiana - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Coropuna - Evento 6,volcanica,1,FALSE,,2
+Centro Volcánico Crespo - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Cruz Grande - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Curahuara - Evento 6,volcanica,1,FALSE,,2
+Centro Volcánico Ecma - Evento 6,volcanica,1,FALSE,,2
+Centro Volcánico Ecma - Evento 7,volcanica,1,FALSE,,2
+Centro Volcánico El Salto,volcanica,1,FALSE,,2
+Centro Volcánico Fierro Chumpi - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Higuerón - Evento 2a,volcanica,1,FALSE,,2
+Centro Volcánico Huajrahuire - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Huarancante - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Huarancayoc - Evento 4b,volcanica,1,FALSE,,2
+Centro Volcánico Huaripampa - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Huaura - Evento 2a,volcanica,1,FALSE,,2
+Centro Volcánico Huayquisongo - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Huichorca - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Huicnoc Alto Ruri - Evento 1d,volcanica,1,FALSE,,2
+Centro Volcánico Huicnoc Alto Ruri - Evento 2b,volcanica,1,FALSE,,2
+Centro Volcánico Huicnoc Alto Ruri - Evento 3c,volcanica,1,FALSE,,2
+Centro Volcánico Huicnoc Alto Ruri - Evento 7c,volcanica,1,FALSE,,2
+Centro Volcánico Ichuorcco - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Incapacha - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Inciensocucho - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Iscu Orcco - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Itaniyayoc - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Itaniyayoc - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Japo - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Jarhuay - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Jasaya - Evento 6,volcanica,1,FALSE,,2
+Centro Volcánico Jatuncunca - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Jello Jasa,,,FALSE,,2
+Centro Volcánico Jenchaj - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Las Minas - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico León Huactan,volcanica,1,FALSE,,2
+Centro Volcánico Macón - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Macón - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Madriyoc - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Milluma - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Nazaparco - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Orcochonta - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Paccha Uromalqui - Evento 1,volcanosedimentaria,1,FALSE,,2
+Centro Volcánico Pachas - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Palla Palla - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Palta Cayán - Evento 3b,volcanica,1,FALSE,,2
+Centro Volcánico Parag - Evento 3e,volcanica,1,FALSE,,2
+Centro Volcánico Parcachata - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Parcachata - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Parhuallune - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Pataccocha - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Pataccocha - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Pillcata - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Pistamachay - Evento 7,volcanica,1,FALSE,,2
+Centro Volcánico Pucará - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Pucasunto - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Pupanday - Evento 2a,volcanica,1,FALSE,,2
+Centro Volcánico Pupanday - Evento 2f,volcanica,1,FALSE,,2
+Centro Volcánico Quesquenda - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Regalado - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Regalado - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Rumiorco - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Sacsajahua - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico San Francisco Pachapaque - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico San Francisco de Pataqueña - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Sasahuini - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Sogopegan - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Soncco- Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Soravico - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Suches - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Sulcachuca - Evento 5,volcanica,1,FALSE,,2
+Centro Volcánico Tantachual - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Tayacucho - Evento 4,volcanica,1,FALSE,,2
+Centro Volcánico Toritos - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Totoral,volcanica,1,FALSE,,2
+Centro Volcánico Tusuna - Evento 1,volcanica,1,FALSE,,2
+"Centro Volcánico Vilantani, Surichico - Evento 1",volcanica,1,FALSE,,2
+Centro Volcánico Yanacancha - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Yanacocha - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Yanahorco - Evento 3,volcanica,1,FALSE,,2
+Centro Volcánico Yaurina - Evento 1,volcanica,1,FALSE,,2
+Centro Volcánico Yucamane-Yucamane Chico - Evento 2,volcanica,1,FALSE,,2
+Centro Volcánico Yulaca - Evento 4,volcanica,1,FALSE,,2
+Complejo Volcánico Ampato Sabancaya - Centro Volcánico Sabancaya - Evento 1,volcanica,1,FALSE,,2
+Complejo Volcánico Ananta - Evento 10,volcanica,1,FALSE,,2
+Complejo Volcánico Bongarame - Pucasaya - Evento 2,volcanica,1,FALSE,,2
+Complejo Volcánico Cotañane - Evento 1,volcanica,1,FALSE,,2
+Complejo Volcánico Cotañane - Evento 2,volcanica,1,FALSE,,2
+Complejo Volcánico Maralinane - Evento 4,volcanica,1,FALSE,,2
+Complejo Volcánico Sulluma - Evento 6,volcanica,1,FALSE,,2
+Complejo Volcánico Ticsani,volcanica,1,FALSE,,2
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 1,volcanica,1,FALSE,,2
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 3,volcanica,1,FALSE,,2
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 4,volcanica,1,FALSE,,2
+Complejo volcánico Aldabas Condori - Centro volcánico Aldabas - Evento 5,volcanica,1,FALSE,,2
+Complejo volcánico Coropuna-Centro Volcánico Yanaranra - evento 2,volcanica,1,FALSE,,2
+Complejo volcánico Coropuna-Centro Volcánico escalera - evento 1,volcanica,1,FALSE,,2
+Depósito Aluvial,sedimento,1,FALSE,,2
+Etapa Volcánica Chancay - Evento 3,volcanica,1,FALSE,,2
+Etapa Volcánica Frailones - Evento 2,volcanica,1,FALSE,,2
+Etapa Volcánica Frailones - Evento 6,volcanica,1,FALSE,,2
+Etapa Volcánica Miracosta - Evento 1,volcanica,1,FALSE,,2
+Etapa Volcánica Tual - Puruay - Evento 3,volcanica,1,FALSE,,2
+Formación  San Juan,sedimentaria,1,FALSE,,2
+Formación Apacheta - Evento superior 8,volcanica,1,FALSE,,2
+Formación Ayacucho - Miembro Inferior 4,volcanosedimentaria,1,FALSE,,2
+Formación Ayacucho - Miembro inferior,volcanosedimentaria,1,FALSE,,2
+Formación Canta,volcanosedimentaria,1,FALSE,,2
+Formación Casapalca - Miembro inferior,sedimentaria,1,FALSE,,2
+Formación Castrovirreyna - Miembro inferior,volcanosedimentaria,1,FALSE,,2
+Formación Caudalosa - Secuencia 1,volcanica,1,FALSE,,2
+Formación Chaucha,sedimentaria,1,FALSE,,2
+Formación Cochapunta,,,FALSE,,2
+Formación Colorado Grande,volcanosedimentaria,1,FALSE,,2
+Formación Hornillos,sedimentaria,1,FALSE,,2
+Formación Huaracané,,,FALSE,,2
+Formación Jumasha - Miembro medio,sedimentaria,1,FALSE,,2
+Formación La Zorra,,,FALSE,,2
+Formación Lancones,,,FALSE,,2
+Formación Lloclla,sedimentaria,1,FALSE,,2
+"Formación Millotingo - Pariamachay - toba, andesita porfídica",,,FALSE,,2
+Formación Montera,sedimentaria,1,FALSE,,2
+Formación Moquegua - Miembro superior,sedimentaria,0.888,FALSE,,2
+Formación Pacococha - Miembro 2,volcanica,1,FALSE,,2
+Formación Pampachacra,sedimentaria,1,FALSE,,2
+Formación Puente,,,FALSE,,2
+Formación Punacancha - Miembro 1,sedimentaria,1,FALSE,,2
+Formación Pusa,volcanica,1,FALSE,,2
+Formación Rumichaca - Miembro Superior,volcanosedimentaria,1,FALSE,,2
+Formación San Juan,sedimentaria,1,FALSE,,2
+Formación Talara,,,FALSE,,2
+Formación Tortuga,sedimentaria,1,FALSE,,2
+Formación Vilquechico - Miembro Patachi,sedimentaria,1,FALSE,,2
+Formación Yanacancha,,,FALSE,,2
+Formación Yangas,,,FALSE,,2
+Formación Yauli,sedimentaria,1,FALSE,,2
+Grupo Barroso - dacita,,,FALSE,,2
+Grupo Barroso - lava vesicular,,,FALSE,,2
+Grupo Calipuy - Caldera Raura - Etapa 2,volcanica,1,FALSE,,2
+Grupo Calipuy - Centro Volcánica Colorado - Etapa 3,volcanica,1,FALSE,,2
+Grupo Chicama - Miembro Inferior.,sedimentaria,1,FALSE,,2
+Grupo Jauja,sedimentaria,1,FALSE,,2
+"Grupo Ollantaytambo - esquisto, pizarra",,,FALSE,,2
+Grupo Sillapaca,volcanica,1,FALSE,,2
+Laguna Tipishira,,,FALSE,,2
+Pueblo,,,FALSE,,2
+Secuencia Volcánica Actapa - Evento 2,volcanica,1,FALSE,,2
+Secuencia Volcánica Angasmaca - Evento 1,volcanica,1,FALSE,,2
+Secuencia Volcánica San Pablo - Evento 1,volcanica,1,FALSE,,2
+Secuencia Volcánica Santa Rosa - Evento 1,volcanica,1,FALSE,,2
+Uchco,volcanica,1,FALSE,,2
+Andesita Tunga,volcanica,1,FALSE,,1
+Andesita porfirítica,,,FALSE,,1
+Arco Volcánico Barroso - Centro Volcánico Apacheta - Evento 1,volcanica,1,FALSE,,1
+Arco Volcánico Barroso-Centro Volcánico Queñuta Evento 1,volcanica,1,FALSE,,1
+Arco Volcánico Palca - Centro Volcánico Luli - Evento 2,volcanica,1,FALSE,,1
+Catchane - dacita,,,FALSE,,1
+Centro Volcánico  Chinchecca - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Acos - Evento 1a,volcanica,1,FALSE,,1
+Centro Volcánico Acos - Evento 1c,volcanica,1,FALSE,,1
+Centro Volcánico Ajana - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Ajopichaca - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Ana Sumi - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Ancaray-Jatun Jenhua - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Antajave,volcanica,1,FALSE,,1
+Centro Volcánico Arichua - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Buarahuarani - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Cacachara - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Calamarca - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Camaquishque Hercules - Evento 1a,volcanica,1,FALSE,,1
+Centro Volcánico Camaquishque Hercules - Evento 3c,volcanica,1,FALSE,,1
+Centro Volcánico Camaquishque Hercules - Evento 7,volcanica,1,FALSE,,1
+Centro Volcánico Carhuac - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Carhuac - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Catán - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Catán - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Cayco - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Cañariaco - Evento 3b,volcanica,1,FALSE,,1
+Centro Volcánico Ccorihuiri - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Ccorihuiri - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Centinela - Evento 2b,volcanica,1,FALSE,,1
+Centro Volcánico Chancahuaña - Evento 6,volcanica,1,FALSE,,1
+Centro Volcánico Chicche - Hueco Grande - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Chocco - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Chojochojone - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Choquepirhua - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Choquepirhua - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Chuaña,volcanica,1,FALSE,,1
+Centro Volcánico Chuañuma - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Chuño - Chinchin - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Chuño - Chinchin - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Chuño - Chinchin - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Colancajasa - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Collunco - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Concayllo - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Condorillo - Evento 7,volcanica,1,FALSE,,1
+Centro Volcánico Coropuna - Evento 10,volcanica,1,FALSE,,1
+Centro Volcánico Cotacota - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Cruz Grande - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Cunya Pinta - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Curahuara - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Cururupa - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Ecma - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Ecma - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Ecma - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico El Fraile - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Enquellusa - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Enquellusa - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Fierro Chumpi - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Finahui - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Higuerón - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Higuerón - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Huajrahuire - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Huajrahuire - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Huancane - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Huancure - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Huancure - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Huaripampa - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Huaura - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Huicnoc Alto Ruri - Evento 1a,volcanica,1,FALSE,,1
+Centro Volcánico Infiernillo - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Iscu Orcco - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Iscu Orcco - Evento 6,volcanica,1,FALSE,,1
+Centro Volcánico Itaniyayoc - Evento 6,volcanica,1,FALSE,,1
+Centro Volcánico Jaruma - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Jatun Huaychahui - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Jatuncunca - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Jello Jasa - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Juculla - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Juculla - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Jucure - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Julcani,volcanica,1,FALSE,,1
+Centro Volcánico Kerhuanta - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Kerhuanta - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico León Huactan - Evento 3,volcanica,1,FALSE,,1
+"Centro Volcánico López Extraña, Ichurasi - Evento 1",volcanica,1,FALSE,,1
+"Centro Volcánico López Extraña, Ichurasi - Evento 5",volcanica,1,FALSE,,1
+Centro Volcánico Mesacalani - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Minasa - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Minatas - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Misti - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Misti - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Nazaparco - Evento 4,volcanica,1,FALSE,,1
+Centro Volcánico Nazaparco - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Niepos - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Otocuro - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Palla Palla - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Parcachata - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Pasto Grande - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Pauccaray -  Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Piedra Grande - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Piedra Grande - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Piedra Grande - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Pollailla - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Pumaranra - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 2e,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 3d,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 3e1,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 3f,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 5a,volcanica,1,FALSE,,1
+Centro Volcánico Pupanday - Evento 5c,volcanica,1,FALSE,,1
+Centro Volcánico Quesquenda,volcanica,1,FALSE,,1
+Centro Volcánico Regalado - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Rumillana,volcanica,1,FALSE,,1
+"Centro Volcánico San Francisco Ccallanave, Yllimani - Evento 3",volcanica,1,FALSE,,1
+Centro Volcánico San Francisco de Pataqueña - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico San Lorenzo - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico San Pedro - Evento 10,volcanica,1,FALSE,,1
+Centro Volcánico Santa Cruz - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Santa Cruz - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Sapajajuana,volcanica,1,FALSE,,1
+Centro Volcánico Sillana - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Sun Jillpa - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Tablacocha - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Taipacahua - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Tantachual - Evento 5,volcanica,1,FALSE,,1
+Centro Volcánico Tantachual - Evento 7,volcanica,1,FALSE,,1
+Centro Volcánico Tantahuatay,volcanica,1,FALSE,,1
+Centro Volcánico Tirane,volcanica,1,FALSE,,1
+Centro Volcánico Tutupaca - Evento 2,volcanica,1,FALSE,,1
+Centro Volcánico Ulto Cruz Ticas - Evento 1,volcanica,1,FALSE,,1
+Centro Volcánico Yanahuanga,volcanica,1,FALSE,,1
+Centro Volcánico Yanahuara - Evento 3,volcanica,1,FALSE,,1
+Centro Volcánico Yucamane-Yucamane Chico - Evento 7,volcanica,1,FALSE,,1
+Centro Volcánico Yulaca - Evento 5,volcanica,1,FALSE,,1
+Centro poblado,,,FALSE,,1
+Centro volcánico Jello Jasa,,,FALSE,,1
+Complejo Fisural Barroso - Evento 2,volcanica,1,FALSE,,1
+Complejo Olmos,,,FALSE,,1
+Complejo Volcán Pichu Pichu - Evento 6,volcanica,1,FALSE,,1
+Complejo Volcánico Ampato,,,FALSE,,1
+Complejo Volcánico Ananta - Evento 8,volcanica,1,FALSE,,1
+Complejo Volcánico Ananta - Evento 9,volcanica,1,FALSE,,1
+Complejo Volcánico Auquihuato - Evento 1,volcanica,1,FALSE,,1
+Complejo Volcánico Auquihuato - Evento 2,volcanica,1,FALSE,,1
+Complejo Volcánico Carabaya - Evento 3,volcanica,1,FALSE,,1
+Complejo Volcánico Huancara - Evento 4,volcanica,1,FALSE,,1
+Complejo Volcánico Sulluma - Evento 3,volcanica,1,FALSE,,1
+Complejo Volcánico Sulluma - Evento 5,volcanica,1,FALSE,,1
+Complejo Volcánico Tacume-Huayatambo - Evento 3,volcanica,1,FALSE,,1
+Complejo Volcánico Ticsani - Evento 7,volcanica,1,FALSE,,1
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Rushos - Evento 3,volcanica,1,FALSE,,1
+Complejo Volcánico Urpillao - Rushos - Centro Volcánico Urpillao - Evento 8,volcanica,1,FALSE,,1
+Complejo volcánico Aldabas Condori - Centro volcánico Condori - Evento 5,volcanica,1,FALSE,,1
+Depósito Glaciar,sedimento,1,FALSE,,1
+Depósito coluvial - deluvial,,,FALSE,,1
+Depósito volcánico - ceniza,,,FALSE,,1
+Depósito volcánico - piroclastos,,,FALSE,,1
+Diabasa,,,FALSE,,1
+Domo Carhuarazo - Domo andesítico,,,FALSE,,1
+Domo Volcánico Marcapunta,volcanica,1,FALSE,,1
+Domo de sal,,,FALSE,,1
+Etapa Volcánica Miracosta - Evento 2,volcanica,1,FALSE,,1
+Formación Alpabamba - Miembro Nahua Alta - toba lapilli,,,FALSE,,1
+Formación Ancón,,,FALSE,,1
+Formación Andamarca - Miembro 3,volcanosedimentaria,1,FALSE,,1
+Formación Apacheta - Miembro superior,,,FALSE,,1
+Formación Cachíos,,,FALSE,,1
+Formación Calera - Miembro medio,sedimentaria,1,FALSE,,1
+Formación Castrovirreyna - Miembro superior,volcanosedimentaria,1,FALSE,,1
+Formación Caudalosa - Dacita porfídica,volcanica,1,FALSE,,1
+Formación Caudalosa - Miembro inferior,volcanosedimentaria,0.894,FALSE,,1
+Formación Chacra,sedimentaria,1,FALSE,,1
+Formación Chahuarma,,,FALSE,,1
+Formación Chambará - Miembro superior,,,FALSE,,1
+Formación Chicama - Miembro Superior,sedimentaria,1,FALSE,,1
+Formación Chilca,,,FALSE,,1
+Formación Chilcane,sedimentaria,1,FALSE,,1
+Formación Chonta - Miembro 2,,,FALSE,,1
+Formación Colca,sedimentaria,1,FALSE,,1
+Formación Copara,,,FALSE,,1
+Formación Copuma,sedimentaria,1,FALSE,,1
+Formación Huamaní,sedimentaria,1,FALSE,,1
+Formación Huambutío,sedimentaria,1,FALSE,,1
+Formación Huaylillas - Miembro inferior,volcanosedimentaria,0.925,FALSE,,1
+Formación Juanjui,,,FALSE,,1
+Formación Kayra,,,FALSE,,1
+Formación La Bocana,,,FALSE,,1
+Formación La Zorra - Miembro Los Morros,,,FALSE,,1
+Formación Lurín,sedimentaria,1,FALSE,,1
+"Formación Muerto, Pananga",,,FALSE,,1
+Formación Muni - Miembro Sipín,sedimentaria,1,FALSE,,1
+Formación Muñani - Miembro superior,sedimentaria,1,FALSE,,1
+Formación Málaga - Miembro Medio,metasedimentaria,1,FALSE,,1
+Formación Pachatusán,,,FALSE,,1
+Formación Pampamarca,sedimentaria,1,FALSE,,1
+Formación Paralaque,,,FALSE,,1
+Formación Paucarbamba,,,FALSE,,1
+Formación Pocobamba - Miembro Quispe,sedimentaria,1,FALSE,,1
+Formación Portachuelo,sedimentaria,1,FALSE,,1
+Formación Quellaveco - Miembro Tinajones,,,FALSE,,1
+Formación Quenamari- Miembro Chacacuniza,,,FALSE,,1
+Formación Redondos,sedimentaria,1,FALSE,,1
+Formación Rumichaca - Miembro Medio,volcanosedimentaria,1,FALSE,,1
+Formación Rumihuasi - Miembro 1,volcanosedimentaria,1,FALSE,,1
+Formación San Pablo,,,FALSE,,1
+Formación Santo Domingo,volcanosedimentaria,1,FALSE,,1
+Formación Sotillo - Miembro Superior,sedimentaria,1,FALSE,,1
+Formación Tantará - Miembro 2,volcanosedimentaria,1,FALSE,,1
+Formación Timpia,sedimentaria,1,FALSE,,1
+Formación Umachulco - Miembro Inferior,volcanica,1,FALSE,,1
+Formación Vilquechico - Miembro inferior,sedimentaria,1,FALSE,,1
+Formación Yacotinco,,,FALSE,,1
+Formación Yungay,,,FALSE,,1
+Formación Yungay - Miembro Superior,volcanosedimentaria,1,FALSE,,1
+Formación Zapallal - Miembro Inferior,sedimentaria,1,FALSE,,1
+Grupo Andagua,,,FALSE,,1
+Grupo Barroso - andesita basáltica,,,FALSE,,1
+Grupo Barroso - andesita porfídica vesicular,,,FALSE,,1
+"Grupo Barroso - andesita, dacita porfídica",,,FALSE,,1
+Grupo Barroso - domo,,,FALSE,,1
+Grupo Barroso - flujo andesítico,,,FALSE,,1
+Grupo Barroso - flujo andesítico afanítico,,,FALSE,,1
+Grupo Barroso - flujo andesítico porfídico,,,FALSE,,1
+Grupo Barroso - flujo de escombros,,,FALSE,,1
+"Grupo Barroso - toba, lava andesítica",,,FALSE,,1
+Grupo Calipuy - Caldera Sanjo,volcanica,1,FALSE,,1
+Grupo Calipuy - Caldera Sanjo - Etapa 3,volcanica,1,FALSE,,1
+Grupo Calipuy - Centro Volcánica Colorado,volcanica,1,FALSE,,1
+Grupo Goyllarisquizga - Indiferenciado,,,FALSE,,1
+"Grupo Ollantaytambo - metavolcánico, cuarcita, mármol, esquisto",,,FALSE,,1
+Grupo Palca,,,FALSE,,1
+Grupo Puente Piedra,volcanosedimentaria,1,FALSE,,1
+Grupo San Pedro,,,FALSE,,1
+Grupo Tacaza - Formación Santa Rosa - Toba,volcanica,1,FALSE,,1
+Grupo Tacaza Inferior,,,FALSE,,1
+Lago,,,FALSE,,1
+Laguna Panduro,,,FALSE,,1
+Laguna Vaca,,,FALSE,,1
+Pisa - andesita,,,FALSE,,1
+Secuencia Volcánica Condorhuaín - Evento 1,volcanica,1,FALSE,,1
+Secuencia Volcánica Río Chilli - Evento 3,volcanica,1,FALSE,,1
+Secuencia Volcánico Tablapata - Evento 2,volcanica,1,FALSE,,1
+Unidad Totora - dacita,,,FALSE,,1
+Yayamari - andesita,,,FALSE,,1
+río,sedimento,1,FALSE,,1

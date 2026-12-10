@@ -7,7 +7,7 @@
 # other and writes the table used in the supplementary material.
 # ============================================================
 suppressPackageStartupMessages({library(data.table); library(terra)})
-RUTA <- path.expand("~/Desktop/dinos")
+source(file.path(if (dir.exists("R")) "R" else ".", "00_config.R"))   # defines RUTA
 PROJ <- "+proj=laea +lat_0=-10 +lon_0=-75 +datum=WGS84 +units=m"
 
 occ  <- fread(file.path(RUTA, "datos/procesados/ocurrencias_final.csv"))       # 11 140

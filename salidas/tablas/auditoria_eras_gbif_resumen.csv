@@ -1,0 +1,12 @@
+motivo_era,era,es_cuaternario,registros
+gbif_periodo,Cenozoico,TRUE,1308
+gbif_era,Cenozoico,FALSE,1081
+gbif_epoca,Cenozoico,FALSE,921
+campo_ausente,,FALSE,607
+gbif_era,Mesozoico,FALSE,248
+gbif_era,Cenozoico,TRUE,162
+gbif_periodo,Mesozoico,FALSE,60
+gbif_periodo,Paleozoico,FALSE,49
+gbif_periodo,Cenozoico,FALSE,25
+gbif_epoca,Cenozoico,TRUE,2
+gbif_piso,Mesozoico,FALSE,2
