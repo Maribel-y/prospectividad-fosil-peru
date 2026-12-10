@@ -57,6 +57,7 @@ paso 32  R 32_controles_datos_reales.R   # precision, main roads, Quaternary, Me
 paso 33  R 33_tabla_covariables.R        # table of the 12 covariates
 paso 34  R 34_simulacion.R               # synthetic simulation, 27 scenarios x 50 reps (checkpoints in bloque3_trabajo/)
 paso 35  R 37_simulacion_auc_emparejado.R  # distance-matched AUC inside the simulation (same seeds; added after the protocol)
+paso 35b R 38_simulacion_interaccion.R     # added scenario: detection bias that depends on rock exposure (600 runs; after the protocol)
 paso 36  R 27_gbif_derived_dataset.R      # datasetKey counts for the GBIF derived dataset
 paso 38  R 17b_figuras_compuestas_en.R    # composite figures (English; comp2 is Fig. S3)
 paso 39  R 36_figuras_cageo_q1.R        # main Figs. 1-5 and Fig. S1 (English, 300 dpi PNG + PDF)

@@ -23,7 +23,7 @@ authors:
     given-names: "Adderly"
     orcid: "https://orcid.org/0000-0002-5141-1366"
     affiliation: "Department of Anthropology, Universidad Nacional del Altiplano (UNAP), Av. Floral 1153, Puno, 21001, Peru"
-version: "1.2.0"
+version: "1.3.0"
 date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/Maribel-y/prospectividad-fosil-peru"

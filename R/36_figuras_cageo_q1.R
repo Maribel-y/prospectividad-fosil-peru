@@ -231,7 +231,7 @@ p2a <- ggplot(esq, aes(A, s, colour = sitio)) +
   facet_wrap(~forma) +
   scale_colour_manual(values = SCOL, guide = "none") +
   scale_x_continuous(limits = c(0, 36), breaks = seq(0, 30, 10)) + coord_cartesian(ylim = c(-4.6, 2.6)) +
-  labs(tag = "A", title = "      Fixing access A at a constant c ranks sites by geology G only if A enters additively",
+  labs(tag = "A", title = "      Fixing access A at a constant c ranks sites by geology G if A enters additively",
        x = "Access covariate A (e.g. distance to roads, km)", y = "Score (logit)") + theme_q1 +
   theme(panel.spacing = unit(6, "mm"))
 
@@ -414,7 +414,7 @@ p3c <- ggplot(pe, aes(dif_neu_menos_obs, dis)) +
   scale_fill_manual(values = c(`TRUE` = C[["burnt"]], `FALSE` = C[["sky"]]), guide = "none") +
   scale_x_continuous(limits = c(-0.14, 0.062), breaks = c(-0.12, -0.08, -0.04, 0)) +
   scale_y_discrete(expand = expansion(add = c(0.6, 1.0))) +
-  labs(tag = "C", title = "      Peru: the AUC penalty is mostly a bias artefact",
+  labs(tag = "C", title = "      Peru: most of the AUC penalty is tied to road distance",
        subtitle = "Neutralised minus observational XGBoost, 25 folds (mean \u00B1 SD)",
        x = expression(Delta * " AUC (neutralised - observational)"), y = NULL) + theme_q1 +
   theme(panel.grid.major.y = element_blank(), axis.line.y = element_blank(), axis.ticks.y = element_blank())

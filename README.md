@@ -2,7 +2,7 @@
 
 Code and derived products for national-scale paleontological prospectivity modelling in Peru (2 km grid), with an explicit treatment of sampling bias: when fixing an access covariate to a constant removes the bias from a map, and why standard spatial-block validation prefers the biased map.
 
-Version **1.2.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Vladimiro Ibañez-Quispe, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
+Version **1.3.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Vladimiro Ibañez-Quispe, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
 
 Companion manuscript: submitted to *Computers & Geosciences*. The pre-specified simulation protocol is `PROTOCOLO_v5.md`.
 
@@ -59,6 +59,8 @@ DINOS_SIM_MODO=banco Rscript R/34_simulacion.R
 Rscript R/34_simulacion.R
 
 ```
+
+`R/38_simulacion_interaccion.R` adds 600 runs in which the detection bias depends on rock exposure (the bias exponent is multiplied by 0.5 in cells with exposed rock and by 1.5 elsewhere). It was added after the protocol, reuses the code of `R/34_simulacion.R` and writes `salidas/tablas/simulacion_interaccion_corridas.csv`, `_resumen.csv`, `_engano.csv` and `_invariancia.csv` (Table S8).
 
 Outputs: `salidas/tablas/simulacion_corridas.csv`, `simulacion_resumen.csv`, `simulacion_engano_auc.csv`, `simulacion_invariancia.csv`, `bloque3_trabajo/simulacion_engano_por_corrida.csv`. The simulation panels of Figs. 2 and 3 are drawn by `R/36_figuras_cageo_q1.R` together with the Peruvian panels, so that script runs after the whole pipeline (step 4). Per-scenario checkpoints are kept in `bloque3_trabajo/checkpoints/`, so an interrupted full run resumes where it stopped. `R/37_simulacion_auc_emparejado.R` repeats the same runs with the same seeds and adds the distance-matched AUC in every held-out fold (about 16 minutes; checkpoints in `bloque3_trabajo/checkpoints_emparejado/`); it was added after the protocol and writes `simulacion_auc_emparejado_corridas.csv` and `simulacion_auc_emparejado_engano.csv` without touching the other outputs. The shipped `salidas/tablas/simulacion_*.csv` hold the values reported in the manuscript and are overwritten by the full run; keep a copy first (or use `git diff`) to compare your run with them.
 
@@ -127,6 +129,7 @@ Figure and table numbers follow the companion manuscript. Paths are relative to 
 | Sect. 3.6 Sensitivity controls | `32_controles_datos_reales.R` | `tabla_32a_*.csv` (precision), `tabla_32b_*.csv` (roads, collection year), `tabla_32c_*.csv` (Quaternary) |
 | Sect. 3.7 Transfer and ablation | `19_ablacion.R`, `20_validacion_regional.R`, `26_pliegue_debil.R` | `tabla_ablacion*.csv`, `tabla_validacion_regional*.csv`, `tabla_validacion_departamento*.csv`, `tabla_rendimiento_por_pliegue.csv` |
 | Sect. 3.9, Tables 5-6 (simulation) | `34_simulacion.R`, `37_simulacion_auc_emparejado.R` | `simulacion_resumen.csv` (Table 5), `simulacion_engano_auc.csv` and `simulacion_auc_emparejado_engano.csv` (Table 6), `simulacion_corridas.csv`, `simulacion_auc_emparejado_corridas.csv`, `simulacion_invariancia.csv` |
+| Table S8 (exposure-dependent detection) | `38_simulacion_interaccion.R` | `simulacion_interaccion_resumen.csv`, `simulacion_interaccion_engano.csv`, `simulacion_interaccion_invariancia.csv`, `simulacion_interaccion_corridas.csv` |
 | Fig. 1 (study area, inventory and sampling bias) | `36_figuras_cageo_q1.R` (inputs from `01`, `04`, `05b`, `07`) | `fig1_study_area_bias.pdf`, `.png` |
 | Fig. 2 (mechanism, Peru and simulation invariance) | `36_figuras_cageo_q1.R` (tables of `30`, `32` block d, `34`) | `fig2_invariance_mechanism.pdf`, `.png` |
 | Fig. 3 (biased AUC picks the worse map; Peru matched AUC) | `36_figuras_cageo_q1.R` (tables of `31`, `34`) | `fig3_auc_trap_simulation_peru.pdf`, `.png` |
@@ -159,4 +162,4 @@ Code: [MIT](LICENSE). Derived tables and figures follow the terms of their sourc
 
 Cite as (see `CITATION.cff`):
 
-Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.2.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25063570
+Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850
