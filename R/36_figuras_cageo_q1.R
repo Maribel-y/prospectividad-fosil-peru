@@ -427,7 +427,7 @@ componer("fig3_auc_trap_simulation_peru", list(
 # ============================================================
 # Figure 4. National prospectivity, rank shift and model comparison
 # ============================================================
-# Map shown: final national XGBoost of script 10 (unconstrained, random background),
+# Map shown: final national XGBoost of script 10 (interaction-constrained, random background),
 # access fixed at the median of the presences; the operational map behind the priority sets.
 rn <- rast(file.path(PRO, "prospectividad_nacional.tif"))
 obs <- values(rn$prospectividad)[tierra]; neu <- values(rn$prospectividad_sin_sesgo)[tierra]
@@ -450,7 +450,7 @@ p4a <- ggplot() + geom_raster(data = m4, aes(x, y, fill = pr)) +
                        limits = c(0, 100), breaks = c(0, 25, 50, 75, 90, 100),
                        name = "Percentile rank of the neutralised score") +
   mapa() + leg_bottom + labs(tag = "A", title = "      Prospectivity with access neutralised",
-                             subtitle = "Unconstrained XGBoost, access fixed at the presence median")
+                             subtitle = "Constrained XGBoost; the ranking is the same for any access constant")
 
 DIV <- colorRampPalette(c("#163E6B", "#4F7FAF", "#B7CCE0", "#F7F3EA", "#E6B79F", "#C46A4A", "#8E2424"))(256)
 p4b <- ggplot() + geom_raster(data = m4, aes(x, y, fill = pmax(pmin(shift, 60), -60))) +
@@ -514,7 +514,7 @@ p5a <- ggplot() + geom_raster(data = m5, aes(x, y, fill = pr)) +
   scale_shape_manual(values = 21, name = NULL) +
   guides(fill = guide_colourbar(order = 1), shape = guide_legend(order = 2, override.aes = list(size = 1.8))) +
   mapa() + leg_bottom + labs(tag = "A", title = "      Mesozoic model, access neutralised",
-                             subtitle = "Unconstrained XGBoost, target-group background;\naccess fixed at the median of the Mesozoic presences")
+                             subtitle = "Constrained XGBoost, target-group background;\nthe ranking is the same for any access constant")
 
 rob <- fread(file.path(TAB, "tabla_priorizacion_robusta.csv"))$celda
 mes <- fread(file.path(TAB, "tabla_priorizacion_mesozoico.csv"))$celda
@@ -525,8 +525,9 @@ cat(sprintf("priority sets: robust national %d, national single-projection %d, M
 reg <- fread(file.path(PRO, "region_natural.csv"))
 rg5 <- rdf(reg$celda, reg$region, "region")
 rg5[, region := factor(region, c("Costa", "Sierra", "Selva"), c("Coast", "Andes (Sierra)", "Amazon (Selva)"))]
-sets <- rbind(rdf(rob, "National robust set (2 089 cells)", "set"), rdf(mes, "Mesozoic set (808 cells)", "set"))
-sets[, set := factor(set, c("National robust set (2 089 cells)", "Mesozoic set (808 cells)"))]
+etq <- sprintf(c("National set (%s cells)", "Mesozoic set (%s cells)"), format(c(length(rob), length(mes)), big.mark = " ", trim = TRUE))
+sets <- rbind(rdf(rob, etq[1], "set"), rdf(mes, etq[2], "set"))
+sets[, set := factor(set, etq)]
 sh <- rdf(intersect(rob, mes), "shared", "set")
 SETCOL <- setNames(c(C[["burnt"]], C[["navy"]]), levels(sets$set))
 p5b <- ggplot() +
@@ -535,15 +536,12 @@ p5b <- ggplot() +
   geom_raster(data = hsd, aes(x, y, alpha = 1 - hs), fill = "black", show.legend = FALSE) +
   scale_alpha(range = c(0, 0.18)) +
   geom_point(data = sets, aes(x, y, colour = set), size = 0.75, alpha = 0.85, stroke = 0) +
-  { if (nrow(sh)) list(geom_point(data = sh, aes(x, y), shape = 21, size = 4.5, colour = C[["carmine"]], fill = NA, stroke = 0.8),
-                       geom_segment(data = sh, aes(x = x - 60e3, xend = x - 230e3, y = y, yend = y), colour = C[["carmine"]], linewidth = 0.3),
-                       geom_text(data = sh, aes(x = x - 240e3, y = y, label = "shared\ncell"), hjust = 1, size = 2.4,
-                                 colour = C[["carmine"]], fontface = "bold", lineheight = 0.85)) } +
+  { if (nrow(sh)) list(geom_point(data = sh, aes(x, y), shape = 21, size = 3, colour = "black", fill = NA, stroke = 0.6)) } +
   scale_colour_manual(values = SETCOL, name = "Priority set") +
   guides(colour = guide_legend(order = 1, override.aes = list(size = 2.2)), fill = guide_legend(order = 2)) +
   mapa() + leg_cat +
   labs(tag = "B", title = "      Two different sets of field targets",
-       subtitle = sprintf("Cells shared with the Mesozoic set: %d of %d (robust national set);\n%d of %d (national top set of equal size)",
+       subtitle = sprintf("Shared with the Mesozoic set (black rings): %d of %d (national set);\n%d of %d (national subset of equal size)",
                           sh_rob, length(mes), sh_nac, length(nac)))
 
 pr5 <- rbind(data.table(celda = rob, set = levels(sets$set)[1]), data.table(celda = mes, set = levels(sets$set)[2]))

@@ -2,7 +2,7 @@
 
 Code and derived products for national-scale paleontological prospectivity modelling in Peru (2 km grid), with an explicit treatment of sampling bias: when fixing an access covariate to a constant removes the bias from a map, and why standard spatial-block validation prefers the biased map.
 
-Version **1.3.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Vladimiro Ibañez-Quispe, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
+Version **1.4.0** · Zenodo concept DOI (always resolves to the latest version): [10.5281/zenodo.22947850](https://doi.org/10.5281/zenodo.22947850) · MIT licence · Authors: Dina Maribel Yana-Yucra (corresponding), Fred Torres-Cruz, Vladimiro Ibañez-Quispe, Richar Andre Vilca-Solorzano and Adderly Mamani-Flores (Universidad Nacional del Altiplano).
 
 Companion manuscript: submitted to *Computers & Geosciences*. The pre-specified simulation protocol is `PROTOCOLO_v5.md`.
 
@@ -142,6 +142,10 @@ Figure and table numbers follow the companion manuscript. Paths are relative to 
 | Supplement: localities vs presence cells | `22_localidades_vs_celdas.R` | `tabla_localidades_vs_celdas.csv` |
 | Supplement: protocol vs results (Sect. 5.8) | `34_simulacion.R`, `PROTOCOLO_v5.md` | `PROTOCOLO_v5.md` |
 
+## Changes in version 1.4.0
+
+The final national and Mesozoic maps, their uncertainty and the priority sets now come from XGBoost with interaction constraints (`R/10_prediccion_final.R`), so they do not depend on the constant at which access is fixed. Versions up to 1.3.0 used unconstrained XGBoost for these maps. The model comparisons and the simulation are unchanged.
+
 ## Tests
 
 `tests/test_funciones_criticas.R` uses base-R assertions only and builds its own synthetic inputs; it reads no project data. It covers:
@@ -162,4 +166,4 @@ Code: [MIT](LICENSE). Derived tables and figures follow the terms of their sourc
 
 Cite as (see `CITATION.cff`):
 
-Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.3.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25073648
+Yana-Yucra, D. M., Torres-Cruz, F., Ibañez-Quispe, V., Vilca-Solorzano, R. A., & Mamani-Flores, A. (2026). *prospectividad-fosil-peru* (v1.4.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.22947850

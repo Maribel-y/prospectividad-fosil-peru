@@ -1,6 +1,6 @@
 escenario,valor_vias_km,cor_con_adoptado,solapamiento_1pct,cor_con_dist_vias
-Cero (acceso inmediato),0,0.829,76.5,0.158
-Percentil 25 de las presencias,0,0.819,84.6,0.278
-Mediana de las presencias,2,1,100,0.053
-Percentil 75 de las presencias,6.3,0.911,88.9,0.21
-Mediana del territorio,12.7,0.914,87.2,0.179
+Cero (acceso inmediato),0,1,100,0.088
+Percentil 25 de las presencias,0,1,100,0.088
+Mediana de las presencias,2,1,100,0.088
+Percentil 75 de las presencias,6.3,1,100,0.088
+Mediana del territorio,12.7,1,100,0.088

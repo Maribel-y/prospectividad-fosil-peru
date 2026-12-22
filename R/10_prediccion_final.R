@@ -1,8 +1,8 @@
 # ============================================================
 # Phase 5 — Prediction, uncertainty and prioritisation
 #
-# The prospectivity map is obtained with the winning model
-# (Gradient Boosting). The uncertainty is the standard deviation
+# The prospectivity map is obtained with Gradient Boosting under
+# interaction constraints (access kept apart from the rest). The uncertainty is the standard deviation
 # among the five models trained in the spatially blocked
 # validation: it measures how much the prediction changes depending on which region of the
 # country was used for training.
@@ -31,10 +31,17 @@ entrenar_gb <- function(tr, resp, diseno) {
     rbind(tr[pres == 1 & get(resp) == 0 & pres_sin_era == 0], tr[pres == 0][sample(.N, min(.N, 2000))])
   else tr[get(resp) == 0][sample(.N, min(.N, N_FONDO))]
   ent <- rbind(presencias, fondo); y <- ent[[resp]]
+  X <- model.matrix(FORM, ent)
+  # The three access distances form their own interaction group: the model is
+  # additive between access and the rest, so the ranking of the neutralised map
+  # does not depend on the constant (same as "XGBoost restringido" in script 30).
+  ia <- which(colnames(X) %in% c("dist_vias_km","dist_poblados_km","dist_rios_km")) - 1L
+  stopifnot(length(ia) == 3)
   xgb.train(params = list(objective="binary:logistic", max_depth=5, eta=0.05,
                           subsample=0.8, colsample_bytree=0.8,
-                          scale_pos_weight=sum(y==0)/sum(y==1), nthread=8),
-            data = xgb.DMatrix(model.matrix(FORM, ent), label = y),
+                          scale_pos_weight=sum(y==0)/sum(y==1), nthread=8,
+                          interaction_constraints = list(ia, setdiff(seq_len(ncol(X)) - 1L, ia))),
+            data = xgb.DMatrix(X, label = y),
             nrounds = 300, verbose = 0)
 }
 
